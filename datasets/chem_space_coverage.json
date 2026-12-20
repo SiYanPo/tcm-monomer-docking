@@ -1,0 +1,435 @@
+{
+ "n_pool": 190,
+ "n_actives": 8,
+ "reference_scaffolds": [
+  "C(=C\\c1ccccc1)/c1ccccc1",
+  "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+  "O=C1c2ccccc2C(=O)c2ccccc21",
+  "O=c1c(-c2ccccc2)coc2ccccc12",
+  "O=c1cc(-c2ccccc2)oc2ccccc12"
+ ],
+ "signals": {
+  "ECFP4": {
+   "top": [
+    {
+     "topn": 10,
+     "n_scaffolds": 4,
+     "max_scaffold_share": 0.7,
+     "scaffold_entropy": 0.408,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+       "n": 7
+      },
+      {
+       "smiles": "O=C(O[C@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1c2ccccc2C(=O)c2ccccc21",
+       "n": 1
+      }
+     ],
+     "members": [
+      "gallocatechin_gallate",
+      "ecg",
+      "galangin",
+      "kaempferol",
+      "quercetin",
+      "apigenin",
+      "luteolin",
+      "myricetin",
+      "isorhamnetin",
+      "physcion"
+     ],
+     "novel_scaffolds_vs_refs": 1
+    },
+    {
+     "topn": 20,
+     "n_scaffolds": 9,
+     "max_scaffold_share": 0.45,
+     "scaffold_entropy": 0.601,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+       "n": 9
+      },
+      {
+       "smiles": "O=C1c2ccccc2C(=O)c2ccccc21",
+       "n": 2
+      },
+      {
+       "smiles": "O=c1cc(-c2cccc(-c3cccc4c(=O)cc(-c5ccccc5)oc34)c2)oc2ccccc12",
+       "n": 2
+      },
+      {
+       "smiles": "O=c1c(-c2ccccc2)coc2ccccc12",
+       "n": 2
+      },
+      {
+       "smiles": "O=C(O[C@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "C(=C\\c1ccccc1)/c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "c1ccc([C@@H]2CCc3ccccc3O2)cc1",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1c(O[C@H]2CCCCO2)c(-c2ccccc2)oc2ccccc12",
+       "n": 1
+      }
+     ],
+     "members": [
+      "gallocatechin_gallate",
+      "ecg",
+      "galangin",
+      "kaempferol",
+      "quercetin",
+      "apigenin",
+      "luteolin",
+      "myricetin",
+      "isorhamnetin",
+      "physcion",
+      "amentoflavone",
+      "chrysophanol",
+      "fisetin",
+      "piceatannol",
+      "daidzein",
+      "egc",
+      "genistein",
+      "baicalein",
+      "hyperoside",
+      "ginkgetin"
+     ],
+     "novel_scaffolds_vs_refs": 4
+    }
+   ]
+  },
+  "CNN": {
+   "top": [
+    {
+     "topn": 10,
+     "n_scaffolds": 9,
+     "max_scaffold_share": 0.2,
+     "scaffold_entropy": 0.94,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+       "n": 2
+      },
+      {
+       "smiles": "O=c1c(O[C@H]2CCCCO2)c(-c2ccccc2)oc2cc(O[C@H]3CCCCO3)ccc12",
+       "n": 1
+      },
+      {
+       "smiles": "C(=C\\c1ccccc1)/c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1c(-c2ccccc2)coc2ccccc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2c3c(ccc12)O[C@H](c1ccccc1)CO3",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C[C@@H](c2ccccc2)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1CC(c2ccc3c(c2)OC(c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccc([C@H]3CCCCO3)cc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1c(O[C@H]2CCCCO2)c(-c2ccccc2)oc2ccccc12",
+       "n": 1
+      }
+     ],
+     "members": [
+      "icariin",
+      "resveratrol",
+      "calycosin",
+      "rhodiolin",
+      "naringenin",
+      "silymarin",
+      "swertisin",
+      "kaempferol",
+      "hyperoside",
+      "fisetin"
+     ],
+     "novel_scaffolds_vs_refs": 6
+    },
+    {
+     "topn": 20,
+     "n_scaffolds": 14,
+     "max_scaffold_share": 0.2,
+     "scaffold_entropy": 0.838,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+       "n": 4
+      },
+      {
+       "smiles": "C(=C\\c1ccccc1)/c1ccccc1",
+       "n": 2
+      },
+      {
+       "smiles": "O=C1C[C@@H](c2ccccc2)Oc2ccccc21",
+       "n": 2
+      },
+      {
+       "smiles": "c1ccccc1",
+       "n": 2
+      },
+      {
+       "smiles": "O=c1c(O[C@H]2CCCCO2)c(-c2ccccc2)oc2cc(O[C@H]3CCCCO3)ccc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1c(-c2ccccc2)coc2ccccc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2c3c(ccc12)O[C@H](c1ccccc1)CO3",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1CC(c2ccc3c(c2)OC(c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccc([C@H]3CCCCO3)cc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1c(O[C@H]2CCCCO2)c(-c2ccccc2)oc2ccccc12",
+       "n": 1
+      },
+      {
+       "smiles": "C1CCCCC1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C=CC(=O)c2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "c1ccc2c(c1)c[nH+]c1c3cc4c(cc3ccc21)OCO4",
+       "n": 1
+      },
+      {
+       "smiles": "(acyclic)",
+       "n": 1
+      }
+     ],
+     "members": [
+      "icariin",
+      "resveratrol",
+      "calycosin",
+      "rhodiolin",
+      "naringenin",
+      "silymarin",
+      "swertisin",
+      "kaempferol",
+      "hyperoside",
+      "fisetin",
+      "piceatannol",
+      "isoeugenol",
+      "isorhamnetin",
+      "galangin",
+      "menthol",
+      "shikonin",
+      "hesperetin",
+      "protocatechuic_acid",
+      "chelerythrine",
+      "linalool"
+     ],
+     "novel_scaffolds_vs_refs": 11
+    }
+   ]
+  },
+  "Vina": {
+   "top": [
+    {
+     "topn": 10,
+     "n_scaffolds": 10,
+     "max_scaffold_share": 0.1,
+     "scaffold_entropy": 1.0,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2cccc(-c3cccc4c(=O)cc(-c5ccccc5)oc34)c2)oc2ccccc12",
+       "n": 1
+      },
+      {
+       "smiles": "C1=C2CCCCC2[C@H]2CCC3[C@@H](C[C@@H]4O[C@]5(CCCCO5)C[C@H]34)[C@@H]2C1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1CC(c2ccc3c(c2)OC(c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "c1cc2c(c[nH+]c3c4cc5c(cc4ccc23)OCO5)c2c1OCO2",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C=CC[C@H](C[C@H]2CC[C@@H]3C2CC[C@@H]2C4C(=O)C=CC[C@]45O[C@@H]5C[C@@H]32)O1",
+       "n": 1
+      },
+      {
+       "smiles": "C1CC[C@H](OC[C@H]2CCC3C4C[C@H](O[C@H]5CCCCO5)[C@H]5CCCCC5[C@H]4CC[C@@H]32)OC1",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2c([C@H]3CCCCO3)cccc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccc([C@H]3CCCCO3)cc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1c2ccccc2N[C@@H]2c3[nH]c4ccccc4c3CCN12",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C[C@@H](c2ccc3c(c2)O[C@H](c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      }
+     ],
+     "members": [
+      "amentoflavone",
+      "diosgenin",
+      "silymarin",
+      "sanguinarine",
+      "withanolide_d",
+      "ginsenoside_rg1",
+      "orientin",
+      "swertisin",
+      "evodiamine",
+      "silybin"
+     ],
+     "novel_scaffolds_vs_refs": 10
+    },
+    {
+     "topn": 20,
+     "n_scaffolds": 16,
+     "max_scaffold_share": 0.1,
+     "scaffold_entropy": 0.907,
+     "scaffolds": [
+      {
+       "smiles": "O=c1cc(-c2cccc(-c3cccc4c(=O)cc(-c5ccccc5)oc34)c2)oc2ccccc12",
+       "n": 2
+      },
+      {
+       "smiles": "O=C1C=CC[C@H](C[C@H]2CC[C@@H]3C2CC[C@@H]2C4C(=O)C=CC[C@]45O[C@@H]5C[C@@H]32)O1",
+       "n": 2
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2ccc([C@H]3CCCCO3)cc12",
+       "n": 2
+      },
+      {
+       "smiles": "C1=C2CCCCC2[C@H]2CCC3CCC[C@H]3[C@@H]2C1",
+       "n": 2
+      },
+      {
+       "smiles": "C1=C2CCCCC2[C@H]2CCC3[C@@H](C[C@@H]4O[C@]5(CCCCO5)C[C@H]34)[C@@H]2C1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1CC(c2ccc3c(c2)OC(c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "c1cc2c(c[nH+]c3c4cc5c(cc4ccc23)OCO5)c2c1OCO2",
+       "n": 1
+      },
+      {
+       "smiles": "C1CC[C@H](OC[C@H]2CCC3C4C[C@H](O[C@H]5CCCCO5)[C@H]5CCCCC5[C@H]4CC[C@@H]32)OC1",
+       "n": 1
+      },
+      {
+       "smiles": "O=c1cc(-c2ccccc2)oc2c([C@H]3CCCCO3)cccc12",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1c2ccccc2N[C@@H]2c3[nH]c4ccccc4c3CCN12",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C[C@@H](c2ccc3c(c2)O[C@H](c2ccccc2)CO3)Oc2ccccc21",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C[C@@H](c2ccccc2)Oc2cc(O[C@H]3CCC[C@@H](CO[C@H]4CCCCO4)O3)ccc21",
+       "n": 1
+      },
+      {
+       "smiles": "O=C(O[C@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+       "n": 1
+      },
+      {
+       "smiles": "c1c2c(cc3c1OCO3)-c1cc3ccc4c(c3c[n+]1CC2)OCO4",
+       "n": 1
+      },
+      {
+       "smiles": "C1=C2C[C@@H](O[C@@H]3OC[C@@H](O[C@H]4CCCCO4)C[C@H]3O[C@H]3CCCCO3)CCC2[C@H]2CCC3[C@@H](C[C@@H]4O[C@]5(CCCCO5)C[C@H]34)[C@@H]2C1",
+       "n": 1
+      },
+      {
+       "smiles": "O=C1C(=O)c2c(ccc3ccccc23)-c2occc21",
+       "n": 1
+      }
+     ],
+     "members": [
+      "amentoflavone",
+      "diosgenin",
+      "silymarin",
+      "sanguinarine",
+      "withanolide_d",
+      "ginsenoside_rg1",
+      "orientin",
+      "swertisin",
+      "evodiamine",
+      "silybin",
+      "hesperidin",
+      "isovitexin",
+      "gallocatechin_gallate",
+      "withaferin_a",
+      "campesterol",
+      "stigmasterol",
+      "coptisine",
+      "dioscin",
+      "ginkgetin",
+      "tanshinone_i"
+     ],
+     "novel_scaffolds_vs_refs": 16
+    }
+   ]
+  }
+ },
+ "headline": {
+  "ecfp4_top10_scaffolds": 4,
+  "cnn_top10_scaffolds": 9,
+  "interpretation": "ECFP4 Top10 仅 4 个骨架（最大占比 70%），CNN Top10 9 个骨架。ECFP4 适合同系列类似物精修，CNN 适合挑新骨架——购买清单应显式混用两者。",
+  "caveat": "① EGFR 阳性 7/8 在 PDBbind 训练集有同一分子（见 cnn_train_leak_check.json），CNN Top10 的骨架多样性可能部分来自训练集记忆，而非真正的骨架跃迁。② **骨架多 ≠ 信号好**：Vina Top10 是 10/10 全不同骨架，但 Vina EF5=0——随机的最大多样性恰恰说明它无区分力。多样性必须与 EF5 同看：好信号 = 高 EF5 + 中等以上骨架数；ECFP4 是'高精度低多样性'，Vina 是'零精度高多样性'，两者不能混为一谈。"
+ }
+}

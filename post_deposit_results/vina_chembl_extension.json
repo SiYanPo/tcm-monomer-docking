@@ -1,0 +1,194 @@
+{
+ "purpose": "Vina 物理臂扩展到 ChEMBL 三靶（评审 C1 遗留项）",
+ "design": {
+  "n_pos": 18,
+  "decoys_per_bin": 30,
+  "topn": 10,
+  "exhaustiveness": 2,
+  "seed": 42,
+  "receptor": "RCSB 共晶结构，去水/去糖，仅保留目标链；盒心 = 共晶配体质心",
+  "prep": "obabel -xr 受体制备；配体 RDKit ETKDG + MMFF + meeko PDBQTWriterLegacy（obabel --gen3d 写的扭转树在 Vina 中报 tree.h(101)）"
+ },
+ "targets": {
+  "BACE1": {
+   "n_pos": 18,
+   "n_pos_scored": 17,
+   "box_center": [
+    13.534,
+    -2.82,
+    0.504
+   ],
+   "tau5": -0.778,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy_scored": 27,
+     "hits": 17
+    },
+    {
+     "bin": 1,
+     "n_decoy_scored": 28,
+     "hits": 15
+    },
+    {
+     "bin": 2,
+     "n_decoy_scored": 30,
+     "hits": 15
+    },
+    {
+     "bin": 3,
+     "n_decoy_scored": 27,
+     "hits": 11
+    },
+    {
+     "bin": 4,
+     "n_decoy_scored": 24,
+     "hits": 15
+    },
+    {
+     "bin": 5,
+     "n_decoy_scored": 29,
+     "hits": 11
+    },
+    {
+     "bin": 6,
+     "n_decoy_scored": 30,
+     "hits": 7
+    },
+    {
+     "bin": 7,
+     "n_decoy_scored": 30,
+     "hits": 8
+    },
+    {
+     "bin": 8,
+     "n_decoy_scored": 30,
+     "hits": 4
+    }
+   ],
+   "n_docked": 272,
+   "n_prep_fail": 1,
+   "seconds": 5851.0
+  },
+  "AChE": {
+   "n_pos": 18,
+   "n_pos_scored": 14,
+   "box_center": [
+    -14.108,
+    -43.833,
+    27.67
+   ],
+   "tau5": -0.75,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy_scored": 25,
+     "hits": 13
+    },
+    {
+     "bin": 1,
+     "n_decoy_scored": 27,
+     "hits": 11
+    },
+    {
+     "bin": 2,
+     "n_decoy_scored": 29,
+     "hits": 7
+    },
+    {
+     "bin": 3,
+     "n_decoy_scored": 28,
+     "hits": 9
+    },
+    {
+     "bin": 4,
+     "n_decoy_scored": 29,
+     "hits": 6
+    },
+    {
+     "bin": 5,
+     "n_decoy_scored": 28,
+     "hits": 9
+    },
+    {
+     "bin": 6,
+     "n_decoy_scored": 29,
+     "hits": 6
+    },
+    {
+     "bin": 7,
+     "n_decoy_scored": 28,
+     "hits": 5
+    },
+    {
+     "bin": 8,
+     "n_decoy_scored": 26,
+     "hits": 5
+    }
+   ],
+   "n_docked": 263,
+   "n_prep_fail": 3,
+   "seconds": 484.5
+  },
+  "DPP4": {
+   "n_pos": 18,
+   "n_pos_scored": 13,
+   "box_center": [
+    41.184,
+    51.045,
+    35.629
+   ],
+   "tau5": -0.139,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy_scored": 21,
+     "hits": 13
+    },
+    {
+     "bin": 1,
+     "n_decoy_scored": 25,
+     "hits": 5
+    },
+    {
+     "bin": 2,
+     "n_decoy_scored": 30,
+     "hits": 3
+    },
+    {
+     "bin": 3,
+     "n_decoy_scored": 30,
+     "hits": 1
+    },
+    {
+     "bin": 4,
+     "n_decoy_scored": 30,
+     "hits": 1
+    },
+    {
+     "bin": 5,
+     "n_decoy_scored": 28,
+     "hits": 3
+    },
+    {
+     "bin": 6,
+     "n_decoy_scored": 26,
+     "hits": 7
+    },
+    {
+     "bin": 7,
+     "n_decoy_scored": 23,
+     "hits": 7
+    },
+    {
+     "bin": 8,
+     "n_decoy_scored": 18,
+     "hits": 2
+    }
+   ],
+   "n_docked": 244,
+   "n_prep_fail": 4,
+   "seconds": 1825.7
+  }
+ }
+}

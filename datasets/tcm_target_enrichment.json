@@ -1,0 +1,125 @@
+{
+ "targets": {
+  "COX-2": {
+   "n_active": 9,
+   "n_library": 195,
+   "auc": 0.816,
+   "ef5": 4.33,
+   "ef10": 5.42,
+   "bedroc": 0.39,
+   "hits_top10pct": 5,
+   "n_top10pct": 20,
+   "pdb": "5KIR",
+   "note": "黄连素/黄芩苷/槲皮素/姜黄素等抗炎机制经典报道",
+   "missing": [
+    "curcumin"
+   ]
+  },
+  "EGFR": {
+   "n_active": 8,
+   "n_library": 195,
+   "auc": 0.87,
+   "ef5": 9.75,
+   "ef10": 6.09,
+   "bedroc": 0.477,
+   "hits_top10pct": 5,
+   "n_top10pct": 20,
+   "pdb": "1M17",
+   "note": "黄酮类 EGFR 抑制报道最多",
+   "missing": [
+    "curcumin"
+   ]
+  },
+  "PI3K-Akt": {
+   "n_active": 6,
+   "n_library": 195,
+   "auc": 0.534,
+   "ef5": 0.0,
+   "ef10": 3.25,
+   "bedroc": 0.097,
+   "hits_top10pct": 2,
+   "n_top10pct": 20,
+   "pdb": "3R7Q",
+   "note": "PI3K/Akt 通路抑制",
+   "missing": [
+    "curcumin"
+   ]
+  },
+  "NF-kB": {
+   "n_active": 7,
+   "n_library": 195,
+   "auc": 0.595,
+   "ef5": 0.0,
+   "ef10": 2.79,
+   "bedroc": 0.087,
+   "hits_top10pct": 2,
+   "n_top10pct": 20,
+   "pdb": "4KIK",
+   "note": "穿心莲内酯/小白菊内酯/姜黄素抑制 NF-κB 活化",
+   "missing": [
+    "curcumin"
+   ]
+  }
+ },
+ "caveat": "阳性=文献报道的中药活性物（库内）；阴性=库内其余分子（假定非活性，可能含未知活性物 → EF 偏低）。这是库内富集，非真诱饵富集。",
+ "target_map": {
+  "COX-2": {
+   "pdb": "5KIR",
+   "actives": [
+    "berberine",
+    "baicalin",
+    "baicalein",
+    "quercetin",
+    "luteolin",
+    "apigenin",
+    "curcumin",
+    "resveratrol",
+    "emodin",
+    "wogonin"
+   ],
+   "note": "黄连素/黄芩苷/槲皮素/姜黄素等抗炎机制经典报道"
+  },
+  "EGFR": {
+   "pdb": "1M17",
+   "actives": [
+    "quercetin",
+    "luteolin",
+    "curcumin",
+    "resveratrol",
+    "EGCG",
+    "emodin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "note": "黄酮类 EGFR 抑制报道最多"
+  },
+  "PI3K-Akt": {
+   "pdb": "3R7Q",
+   "actives": [
+    "curcumin",
+    "resveratrol",
+    "quercetin",
+    "berberine",
+    "andrographolide",
+    "emodin",
+    "luteolin"
+   ],
+   "note": "PI3K/Akt 通路抑制"
+  },
+  "NF-kB": {
+   "pdb": "4KIK",
+   "actives": [
+    "andrographolide",
+    "curcumin",
+    "parthenolide",
+    "luteolin",
+    "berberine",
+    "resveratrol",
+    "quercetin",
+    "emodin"
+   ],
+   "note": "穿心莲内酯/小白菊内酯/姜黄素抑制 NF-κB 活化"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "method": "joint bin-label permutation across the three fingerprint targets sharing one decoy source; statistic = sum of Spearman rho; 5 bins, all 5!=120 joint permutations, exact",
+ "targets": [
+  "EGFR",
+  "VEGFR2",
+  "CDK2"
+ ],
+ "n_bins": 5,
+ "n_permutations": 120,
+ "obs_sum_rho": -2.496,
+ "p_one_sided": 0.05785,
+ "p_two_sided": 0.10744,
+ "note": "Fisher combination of per-target p values is not used; it assumes independence that the shared decoy pool violates"
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "positive-subsample redraw sensitivity",
+ "pos_cap": 8,
+ "method": "same decoy pool, cut-points and scoring; only the positive subsample seed changes (--pos-seed)",
+ "targets": {
+  "AChE": {
+   "2027": -0.722,
+   "2028": -0.861,
+   "2029": -0.893,
+   "2030": -0.833,
+   "2031": -0.556,
+   "2026": -0.857
+  },
+  "DPP4": {
+   "2027": -0.806,
+   "2028": -0.786,
+   "2029": -0.643,
+   "2030": -0.929,
+   "2031": -0.786,
+   "2026": -0.75
+  },
+  "BACE1": {
+   "2027": -0.806,
+   "2028": -0.75,
+   "2029": -0.821,
+   "2030": -0.806,
+   "2031": -0.806,
+   "2026": -0.889
+  }
+ },
+ "n_redraws": 5,
+ "all_negative": true,
+ "created_utc": "2026-12-11T09:40:00+08:00"
+}

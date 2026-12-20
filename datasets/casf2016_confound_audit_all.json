@@ -1,0 +1,121 @@
+{
+ "n_included": 270,
+ "n_excluded": 15,
+ "n_total_labels": 285,
+ "selection_bias": {
+  "included_mean": 6.464,
+  "included_sd": 2.161,
+  "excluded_mean": 6.889,
+  "excluded_sd": 2.447,
+  "welch_t_p": 0.5204,
+  "mannwhitney_p": 0.4991,
+  "verdict": "无系统性差异"
+ },
+ "overall": {
+  "n": 270,
+  "r_score_vs_logka": -0.5866,
+  "r_score_vs_nha": -0.5089,
+  "r_logka_vs_nha": 0.4903,
+  "partial_r_given_nha": -0.4493,
+  "note": "r_score_vs_logka 为负，表示 Vina 越负 ↔ logKa 越大；取负号即常规 scoring power"
+ },
+ "outliers_top10": [
+  {
+   "code": "3ag9",
+   "score": -5.42,
+   "logka": 8.05,
+   "nha": 67,
+   "resid_vs_size": 7.11
+  },
+  {
+   "code": "2yki",
+   "score": -15.31,
+   "logka": 9.46,
+   "nha": 34,
+   "resid_vs_size": -6.42
+  },
+  {
+   "code": "3uri",
+   "score": -7.14,
+   "logka": 9.0,
+   "nha": 65,
+   "resid_vs_size": 5.16
+  },
+  {
+   "code": "2p15",
+   "score": -13.74,
+   "logka": 10.3,
+   "nha": 32,
+   "resid_vs_size": -5.08
+  },
+  {
+   "code": "3e92",
+   "score": -12.59,
+   "logka": 8.0,
+   "nha": 26,
+   "resid_vs_size": -4.59
+  },
+  {
+   "code": "4j21",
+   "score": -11.67,
+   "logka": 7.41,
+   "nha": 20,
+   "resid_vs_size": -4.33
+  },
+  {
+   "code": "1e66",
+   "score": -11.69,
+   "logka": 9.89,
+   "nha": 21,
+   "resid_vs_size": -4.24
+  },
+  {
+   "code": "4kzu",
+   "score": -11.35,
+   "logka": 6.5,
+   "nha": 18,
+   "resid_vs_size": -4.22
+  },
+  {
+   "code": "3e93",
+   "score": -13.33,
+   "logka": 8.85,
+   "nha": 37,
+   "resid_vs_size": -4.12
+  },
+  {
+   "code": "1nvq",
+   "score": -13.2,
+   "logka": 8.25,
+   "nha": 36,
+   "resid_vs_size": -4.09
+  }
+ ],
+ "by_prep_tier": {
+  "allow_bad_res": {
+   "n": 149,
+   "r": -0.7214,
+   "partial_r_given_nha": -0.5929,
+   "logka_sd": 2.16,
+   "nha_mean": 24.7
+  },
+  "strict": {
+   "n": 81,
+   "r": -0.217,
+   "partial_r_given_nha": -0.0512,
+   "logka_sd": 2.172,
+   "nha_mean": 24.6
+  },
+  "strict+stripH": {
+   "n": 22,
+   "r": -0.6769,
+   "partial_r_given_nha": -0.6181,
+   "logka_sd": 2.313,
+   "nha_mean": 22.7
+  }
+ },
+ "heterogeneity": {
+  "range_of_r": 0.5044,
+  "flag": "分层后 r 差异 >0.2，整体 r 不可作为单一结论"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "library": "tcm_library_2d.sdf",
+ "n_molecules_3d": 194,
+ "background": {
+  "n_pairs": 18721,
+  "usrcat_p50": 0.1335,
+  "usrcat_p95": 0.2559,
+  "usrcat_p99": 0.3847,
+  "usrcat_max": 1.0,
+  "ecfp4_p50": 0.0909,
+  "ecfp4_p95": 0.2623
+ },
+ "controls": [
+  {
+   "pair": "identical: quercetin vs same (re-embedded)",
+   "ecfp4": 1.0,
+   "usrcat": 1.0
+  },
+  {
+   "pair": "one OH: quercetin vs kaempferol",
+   "ecfp4": 0.7838,
+   "usrcat": 0.5392
+  },
+  {
+   "pair": "B-ring: quercetin vs luteolin",
+   "ecfp4": 0.5952,
+   "usrcat": 0.5188
+  },
+  {
+   "pair": "bioisostere COOH/SO2NH2 vs benzenesulfonamide",
+   "ecfp4": 0.3043,
+   "usrcat": 0.2466
+  },
+  {
+   "pair": "bioisostere OH/NH2 vs aniline",
+   "ecfp4": 0.375,
+   "usrcat": 0.3363
+  },
+  {
+   "pair": "bioisostere CH/N vs pyridine",
+   "ecfp4": 0.3333,
+   "usrcat": 0.4192
+  },
+  {
+   "pair": "scaffold isomer vs isoflavone",
+   "ecfp4": 0.4054,
+   "usrcat": 0.6221
+  }
+ ],
+ "blind_spot_candidates_2d_lt_0.30": [
+  {
+   "a": "myrcene",
+   "b": "beta-caryophyllene",
+   "ecfp4": 0.0417,
+   "usrcat": 0.714,
+   "same_scaffold": false
+  },
+  {
+   "a": "beta-elemene",
+   "b": "myrcene",
+   "ecfp4": 0.1707,
+   "usrcat": 0.6892,
+   "same_scaffold": false
+  },
+  {
+   "a": "quercetin",
+   "b": "epicatechin",
+   "ecfp4": 0.2545,
+   "usrcat": 0.6021,
+   "same_scaffold": false
+  },
+  {
+   "a": "beta-elemene",
+   "b": "beta-caryophyllene",
+   "ecfp4": 0.1373,
+   "usrcat": 0.5878,
+   "same_scaffold": false
+  },
+  {
+   "a": "beta-elemene",
+   "b": "limonene",
+   "ecfp4": 0.2683,
+   "usrcat": 0.5742,
+   "same_scaffold": false
+  },
+  {
+   "a": "limonene",
+   "b": "myrcene",
+   "ecfp4": 0.1282,
+   "usrcat": 0.557,
+   "same_scaffold": false
+  },
+  {
+   "a": "myricetin",
+   "b": "catechin",
+   "ecfp4": 0.1786,
+   "usrcat": 0.5465,
+   "same_scaffold": false
+  },
+  {
+   "a": "alpha-pinene",
+   "b": "beta-caryophyllene",
+   "ecfp4": 0.2093,
+   "usrcat": 0.5328,
+   "same_scaffold": false
+  }
+ ],
+ "verdict": "BLIND_SPOT_CONFIRMED_ONLY_AT_EMPIRICAL_P99",
+ "verdict_text": "**没有任何 2D<0.30 的对达到 USRCAT 0.80**（最高 0.714）。但 8 对超过背景 p99（0.3847）→ 3D 仍能提供**相对**排序信息，只是不能用 0.80 这个绝对值。**结论：0.8 是未经标定的阈值，必须改为「本库 p99 = 0.3847」或按分子量级另行标定。**",
+ "method": "RDKit ETKDGv3（seed 42）+ MMFF 优化 → rdMolDescriptors.GetUSRCAT → GetUSRScore（归一化 0–1）",
+ "caveat": "USRCAT 是矩不变量描述符，对**小分子**区分度有限；同分子的不同构象也可能只有 0.9 左右，因此「>0.8 = 形状相同」在小分子上过于宽松/过于严格都可能。本脚本只检验「能否抓到 2D<0.30 的真实对」，不构成 3D 审计的替代方案。"
+}

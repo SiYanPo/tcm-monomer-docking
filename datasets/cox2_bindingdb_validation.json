@@ -1,0 +1,29 @@
+{
+ "source": "BindingDB",
+ "target": "COX-2 (P35354)",
+ "n_clean": 42,
+ "internal_sim_median": 0.121,
+ "rho": {
+  "5": {
+   "rho": 0.219,
+   "p": 0.1925,
+   "n": 37
+  },
+  "10": {
+   "rho": 0.191,
+   "p": 0.2955,
+   "n": 32
+  },
+  "20": {
+   "rho": -0.337,
+   "p": 0.1251,
+   "n": 22
+  }
+ },
+ "chembl": {
+  "rho_ref20": 0.66,
+  "internal_sim": 0.22
+ },
+ "note": "已排除 IC50<=0 的异常记录",
+ "delta_vs_chembl": 0.997
+}

@@ -1,0 +1,114 @@
+{
+ "n_included": 155,
+ "n_excluded": 21,
+ "n_total_labels": 176,
+ "selection_bias": {
+  "included_mean": 6.348,
+  "included_sd": 2.318,
+  "excluded_mean": 5.964,
+  "excluded_sd": 2.935,
+  "welch_t_p": 0.5703,
+  "mannwhitney_p": 0.2744,
+  "verdict": "无系统性差异"
+ },
+ "overall": {
+  "n": 155,
+  "r_score_vs_logka": -0.5897,
+  "r_score_vs_nha": -0.2768,
+  "r_logka_vs_nha": 0.4063,
+  "partial_r_given_nha": -0.5435,
+  "note": "r_score_vs_logka 为负，表示 Vina 越负 ↔ logKa 越大；取负号即常规 scoring power"
+ },
+ "outliers_top10": [
+  {
+   "code": "1fd0",
+   "score": -15.39,
+   "logka": 8.4,
+   "nha": 30,
+   "resid_vs_size": -8.25
+  },
+  {
+   "code": "1fcx",
+   "score": -15.09,
+   "logka": 7.19,
+   "nha": 29,
+   "resid_vs_size": -8.0
+  },
+  {
+   "code": "1fcz",
+   "score": -14.13,
+   "logka": 9.22,
+   "nha": 27,
+   "resid_vs_size": -7.12
+  },
+  {
+   "code": "1jq9",
+   "score": -1.27,
+   "logka": 8.45,
+   "nha": 47,
+   "resid_vs_size": 6.61
+  },
+  {
+   "code": "3std",
+   "score": -12.86,
+   "logka": 11.11,
+   "nha": 28,
+   "resid_vs_size": -5.81
+  },
+  {
+   "code": "1flr",
+   "score": -12.32,
+   "logka": 10.0,
+   "nha": 25,
+   "resid_vs_size": -5.4
+  },
+  {
+   "code": "2baj",
+   "score": -11.4,
+   "logka": 8.4,
+   "nha": 27,
+   "resid_vs_size": -4.39
+  },
+  {
+   "code": "2ayr",
+   "score": -10.88,
+   "logka": 9.29,
+   "nha": 37,
+   "resid_vs_size": -3.44
+  },
+  {
+   "code": "1d7j",
+   "score": -2.8,
+   "logka": 3.3,
+   "nha": 6,
+   "resid_vs_size": 3.3
+  },
+  {
+   "code": "1pz5",
+   "score": -5.64,
+   "logka": 5.4,
+   "nha": 67,
+   "resid_vs_size": 3.1
+  }
+ ],
+ "by_prep_tier": {
+  "allow_bad_res+normElem": {
+   "n": 52,
+   "r": -0.7063,
+   "partial_r_given_nha": -0.6513,
+   "logka_sd": 2.478,
+   "nha_mean": 24.1
+  },
+  "strict+normElem": {
+   "n": 103,
+   "r": -0.5488,
+   "partial_r_given_nha": -0.5038,
+   "logka_sd": 2.197,
+   "nha_mean": 27.4
+  }
+ },
+ "heterogeneity": {
+  "range_of_r": 0.1575,
+  "flag": "分层一致"
+ }
+}

@@ -1,0 +1,5503 @@
+{
+ "n": 687,
+ "auc": 0.466,
+ "rows": [
+  {
+   "e_pose": 53.38,
+   "e_min": 33.35,
+   "e_strain": 20.03,
+   "rmsd": 0.29,
+   "code": "1e66_1gpk",
+   "kind": "active"
+  },
+  {
+   "e_pose": 57.4,
+   "e_min": 35.52,
+   "e_strain": 21.88,
+   "rmsd": 0.31,
+   "code": "1e66_1gpn",
+   "kind": "active"
+  },
+  {
+   "e_pose": 117.94,
+   "e_min": 54.2,
+   "e_strain": 63.74,
+   "rmsd": 0.71,
+   "code": "1e66_1e66",
+   "kind": "active"
+  },
+  {
+   "e_pose": 129.73,
+   "e_min": 98.67,
+   "e_strain": 31.06,
+   "rmsd": 0.64,
+   "code": "1e66_1e66_2p15",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 46.0,
+   "e_min": 25.07,
+   "e_strain": 20.93,
+   "rmsd": 0.66,
+   "code": "1e66_1e66_3g31",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 183.66,
+   "e_min": 124.27,
+   "e_strain": 59.39,
+   "rmsd": 0.9,
+   "code": "1e66_1e66_3e93",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.87,
+   "e_min": -7.41,
+   "e_strain": 67.28,
+   "rmsd": 2.24,
+   "code": "1e66_1e66_3cj4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.1,
+   "e_min": 15.38,
+   "e_strain": 149.71,
+   "rmsd": 1.45,
+   "code": "1e66_1h22",
+   "kind": "active"
+  },
+  {
+   "e_pose": 183.04,
+   "e_min": 20.75,
+   "e_strain": 162.3,
+   "rmsd": 1.63,
+   "code": "1e66_1h23",
+   "kind": "active"
+  },
+  {
+   "e_pose": 123.68,
+   "e_min": -2.31,
+   "e_strain": 125.99,
+   "rmsd": 1.07,
+   "code": "1e66_1e66_1z9g",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.04,
+   "e_min": 29.28,
+   "e_strain": 55.76,
+   "rmsd": 1.17,
+   "code": "1e66_1e66_2w4x",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 140.52,
+   "e_min": 48.63,
+   "e_strain": 91.9,
+   "rmsd": 0.8,
+   "code": "1e66_1e66_2fxs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.36,
+   "e_min": 48.28,
+   "e_strain": 56.09,
+   "rmsd": 1.42,
+   "code": "1e66_1e66_1nc3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 55.14,
+   "e_min": 17.28,
+   "e_strain": 37.86,
+   "rmsd": 0.92,
+   "code": "1e66_1e66_2brb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.58,
+   "e_min": -1.18,
+   "e_strain": 38.77,
+   "rmsd": 2.06,
+   "code": "1e66_1e66_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 19.15,
+   "e_min": -3.58,
+   "e_strain": 22.73,
+   "rmsd": 0.81,
+   "code": "1e66_1e66_4lzs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 219.23,
+   "e_min": 64.27,
+   "e_strain": 154.96,
+   "rmsd": 2.01,
+   "code": "1e66_1e66_3b68",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 232.44,
+   "e_min": 80.82,
+   "e_strain": 151.63,
+   "rmsd": 3.55,
+   "code": "1e66_1e66_4crc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 78.6,
+   "e_min": 43.95,
+   "e_strain": 34.66,
+   "rmsd": 0.94,
+   "code": "1e66_1e66_3ao4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 3.83,
+   "e_min": -8.74,
+   "e_strain": 12.57,
+   "rmsd": 0.13,
+   "code": "1e66_1e66_4cr9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 89.15,
+   "e_min": 68.4,
+   "e_strain": 20.75,
+   "rmsd": 0.48,
+   "code": "1e66_1e66_3bgz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -115.63,
+   "e_min": -151.9,
+   "e_strain": 36.27,
+   "rmsd": 0.52,
+   "code": "1e66_1e66_3gc5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 64.1,
+   "e_min": 0.17,
+   "e_strain": 63.93,
+   "rmsd": 0.79,
+   "code": "1e66_1e66_4eo8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 77.59,
+   "e_min": -41.38,
+   "e_strain": 118.97,
+   "rmsd": 3.13,
+   "code": "1e66_1e66_1mq6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 121.83,
+   "e_min": 73.16,
+   "e_strain": 48.67,
+   "rmsd": 0.24,
+   "code": "1e66_1e66_3pxf",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 88.82,
+   "e_min": 50.33,
+   "e_strain": 38.5,
+   "rmsd": 0.95,
+   "code": "1e66_1e66_4owm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.36,
+   "e_min": 32.69,
+   "e_strain": 58.67,
+   "rmsd": 1.25,
+   "code": "1e66_1e66_2wtv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 124.75,
+   "e_min": 88.54,
+   "e_strain": 36.21,
+   "rmsd": 0.99,
+   "code": "1e66_1e66_3b65",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 210.21,
+   "e_min": 81.2,
+   "e_strain": 129.01,
+   "rmsd": 3.63,
+   "code": "1e66_1e66_4w9l",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 17.64,
+   "e_min": -38.21,
+   "e_strain": 55.85,
+   "rmsd": 2.32,
+   "code": "1e66_1e66_1p1q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 171.89,
+   "e_min": 99.18,
+   "e_strain": 72.71,
+   "rmsd": 0.9,
+   "code": "1e66_1e66_1ps3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 81.82,
+   "e_min": 14.94,
+   "e_strain": 66.88,
+   "rmsd": 2.09,
+   "code": "1e66_1e66_4x6p",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 98.61,
+   "e_min": 68.44,
+   "e_strain": 30.17,
+   "rmsd": 0.41,
+   "code": "1e66_1e66_4mgd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.3,
+   "e_min": 16.67,
+   "e_strain": 89.62,
+   "rmsd": 0.54,
+   "code": "1e66_1e66_2xys",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 40.85,
+   "e_min": 6.95,
+   "e_strain": 33.89,
+   "rmsd": 0.38,
+   "code": "1e66_1e66_3kr8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 294.84,
+   "e_min": 150.34,
+   "e_strain": 144.5,
+   "rmsd": 1.75,
+   "code": "1e66_1e66_2v7a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 101.63,
+   "e_min": 86.97,
+   "e_strain": 14.65,
+   "rmsd": 0.35,
+   "code": "1e66_1e66_3zt2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 148.37,
+   "e_min": 92.16,
+   "e_strain": 56.21,
+   "rmsd": 1.41,
+   "code": "1e66_1e66_3u5j",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 105.44,
+   "e_min": 82.44,
+   "e_strain": 23.0,
+   "rmsd": 0.67,
+   "code": "1e66_1e66_3d4z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.16,
+   "e_min": 19.13,
+   "e_strain": 42.03,
+   "rmsd": 1.54,
+   "code": "1e66_1e66_3g0w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -75.87,
+   "e_min": -87.31,
+   "e_strain": 11.43,
+   "rmsd": 0.08,
+   "code": "1e66_1e66_1s38",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 295.52,
+   "e_min": 75.16,
+   "e_strain": 220.36,
+   "rmsd": 1.25,
+   "code": "1e66_1e66_2yge",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 64.28,
+   "e_min": -48.85,
+   "e_strain": 113.13,
+   "rmsd": 2.55,
+   "code": "1e66_1e66_3prs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 389.35,
+   "e_min": 44.49,
+   "e_strain": 344.86,
+   "rmsd": 1.94,
+   "code": "1e66_1e66_3gbb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -64.1,
+   "e_min": -78.39,
+   "e_strain": 14.29,
+   "rmsd": 0.15,
+   "code": "1e66_1e66_2weg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 347.83,
+   "e_min": 211.77,
+   "e_strain": 136.06,
+   "rmsd": 1.1,
+   "code": "1e66_1e66_2zcr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 211.44,
+   "e_min": 127.06,
+   "e_strain": 84.38,
+   "rmsd": 1.54,
+   "code": "1e66_1e66_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 98.88,
+   "e_min": 65.15,
+   "e_strain": 33.73,
+   "rmsd": 1.36,
+   "code": "1e66_1e66_3mss",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 94.52,
+   "e_min": 63.67,
+   "e_strain": 30.85,
+   "rmsd": 0.74,
+   "code": "1e66_1e66_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 197.26,
+   "e_min": 48.07,
+   "e_strain": 149.19,
+   "rmsd": 3.01,
+   "code": "1e66_1e66_4gid",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 132.4,
+   "e_min": 48.94,
+   "e_strain": 83.46,
+   "rmsd": 1.17,
+   "code": "1e66_1e66_4de2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.85,
+   "e_min": -44.98,
+   "e_strain": 130.83,
+   "rmsd": 3.25,
+   "code": "1e66_1e66_4cig",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.18,
+   "e_min": 64.57,
+   "e_strain": 35.61,
+   "rmsd": 0.87,
+   "code": "1e66_1e66_2cbv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -101.72,
+   "e_min": -136.22,
+   "e_strain": 34.5,
+   "rmsd": 0.42,
+   "code": "1e66_1e66_3rr4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 39.82,
+   "e_min": 20.12,
+   "e_strain": 19.7,
+   "rmsd": 0.52,
+   "code": "1e66_1e66_4j21",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 158.26,
+   "e_min": 37.69,
+   "e_strain": 120.58,
+   "rmsd": 0.52,
+   "code": "1e66_1e66_2yki",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 122.02,
+   "e_min": 7.91,
+   "e_strain": 114.11,
+   "rmsd": 1.95,
+   "code": "1e66_1e66_1o0h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 23.62,
+   "e_min": -26.68,
+   "e_strain": 50.3,
+   "rmsd": 2.73,
+   "code": "1e66_1e66_3up2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 224.49,
+   "e_min": 154.29,
+   "e_strain": 70.2,
+   "rmsd": 3.02,
+   "code": "1e66_1e66_3ozs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.85,
+   "e_min": 88.56,
+   "e_strain": 77.29,
+   "rmsd": 1.35,
+   "code": "1e66_1e66_2wca",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 248.39,
+   "e_min": 140.66,
+   "e_strain": 107.73,
+   "rmsd": 0.85,
+   "code": "1e66_1e66_2p4y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.95,
+   "e_min": 33.97,
+   "e_strain": 18.97,
+   "rmsd": 0.78,
+   "code": "1e66_1e66_4ddk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 81.33,
+   "e_min": 36.72,
+   "e_strain": 44.61,
+   "rmsd": 0.96,
+   "code": "1e66_1e66_2pog",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -53.97,
+   "e_min": -90.13,
+   "e_strain": 36.17,
+   "rmsd": 0.93,
+   "code": "1e66_1e66_1pxn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.49,
+   "e_min": 3.15,
+   "e_strain": 34.33,
+   "rmsd": 1.46,
+   "code": "1e66_1e66_4k77",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 147.51,
+   "e_min": 82.17,
+   "e_strain": 65.34,
+   "rmsd": 2.96,
+   "code": "1e66_1e66_5a7b",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.49,
+   "e_min": -71.29,
+   "e_strain": 130.79,
+   "rmsd": 3.36,
+   "code": "1e66_1e66_3coz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 29.87,
+   "e_min": 7.8,
+   "e_strain": 22.07,
+   "rmsd": 1.27,
+   "code": "1e66_1e66_2ymd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 180.1,
+   "e_min": 87.28,
+   "e_strain": 92.82,
+   "rmsd": 1.59,
+   "code": "1e66_1e66_3n86",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 113.47,
+   "e_min": 33.02,
+   "e_strain": 80.45,
+   "rmsd": 1.87,
+   "code": "1e66_1e66_4gr0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 144.03,
+   "e_min": 58.36,
+   "e_strain": 85.67,
+   "rmsd": 1.24,
+   "code": "1e66_1e66_2zb1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 160.12,
+   "e_min": 127.12,
+   "e_strain": 33.0,
+   "rmsd": 1.18,
+   "code": "1e66_1e66_2hb1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 32.06,
+   "e_min": -13.95,
+   "e_strain": 46.01,
+   "rmsd": 1.1,
+   "code": "1e66_1e66_1ydt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 146.0,
+   "e_min": 65.7,
+   "e_strain": 80.29,
+   "rmsd": 1.5,
+   "code": "1e66_1e66_2yfe",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 55.57,
+   "e_min": 47.32,
+   "e_strain": 8.24,
+   "rmsd": 0.77,
+   "code": "1e66_1e66_3rlr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 98.28,
+   "e_min": 67.06,
+   "e_strain": 31.22,
+   "rmsd": 0.68,
+   "code": "1e66_1e66_3p5o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.07,
+   "e_min": -16.11,
+   "e_strain": 68.18,
+   "rmsd": 0.89,
+   "code": "1e66_1e66_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.3,
+   "e_min": 38.04,
+   "e_strain": 54.25,
+   "rmsd": 0.8,
+   "code": "1e66_1e66_3nx7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 844.65,
+   "e_min": 269.24,
+   "e_strain": 575.41,
+   "rmsd": 3.65,
+   "code": "1e66_1e66_3kwa",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 160.68,
+   "e_min": 111.07,
+   "e_strain": 49.61,
+   "rmsd": 0.47,
+   "code": "1e66_1e66_4ciw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 203.65,
+   "e_min": 83.58,
+   "e_strain": 120.08,
+   "rmsd": 1.89,
+   "code": "1e66_1e66_3fv2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 101.02,
+   "e_min": 55.96,
+   "e_strain": 45.05,
+   "rmsd": 1.54,
+   "code": "1e66_1e66_1z95",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 119.67,
+   "e_min": 76.9,
+   "e_strain": 42.77,
+   "rmsd": 0.77,
+   "code": "1e66_1e66_4ivd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 82.04,
+   "e_min": 23.58,
+   "e_strain": 58.47,
+   "rmsd": 1.83,
+   "code": "1e66_1e66_4bkt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 67.57,
+   "e_min": -10.86,
+   "e_strain": 78.43,
+   "rmsd": 1.36,
+   "code": "1e66_1e66_3d6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 209.86,
+   "e_min": 166.75,
+   "e_strain": 43.11,
+   "rmsd": 1.67,
+   "code": "1e66_1e66_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -24.2,
+   "e_min": -55.32,
+   "e_strain": 31.12,
+   "rmsd": 0.3,
+   "code": "1e66_1e66_4jsz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57.0,
+   "e_min": 1.72,
+   "e_strain": 55.27,
+   "rmsd": 0.73,
+   "code": "1e66_1e66_3nq9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 62.87,
+   "e_min": 26.99,
+   "e_strain": 35.88,
+   "rmsd": 0.4,
+   "code": "1e66_1e66_2vvn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -3.4,
+   "e_min": -18.58,
+   "e_strain": 15.18,
+   "rmsd": 0.29,
+   "code": "1e66_1e66_4m0y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 321.74,
+   "e_min": 244.1,
+   "e_strain": 77.64,
+   "rmsd": 1.21,
+   "code": "1e66_1e66_2j7h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 10.83,
+   "e_min": -74.78,
+   "e_strain": 85.61,
+   "rmsd": 1.32,
+   "code": "1e66_1e66_3qgy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -0.76,
+   "e_min": -13.41,
+   "e_strain": 12.65,
+   "rmsd": 0.21,
+   "code": "1e66_1e66_3pyy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 213.47,
+   "e_min": 60.53,
+   "e_strain": 152.94,
+   "rmsd": 2.51,
+   "code": "1e66_1e66_1nc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.51,
+   "e_min": -0.09,
+   "e_strain": 65.6,
+   "rmsd": 1.93,
+   "code": "1mq6_2y5h",
+   "kind": "active"
+  },
+  {
+   "e_pose": 216.52,
+   "e_min": 27.28,
+   "e_strain": 189.24,
+   "rmsd": 2.18,
+   "code": "1e66_1e66_2xbv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 149.57,
+   "e_min": 34.9,
+   "e_strain": 114.67,
+   "rmsd": 1.88,
+   "code": "1e66_1e66_2vkm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 176.67,
+   "e_min": 30.72,
+   "e_strain": 145.96,
+   "rmsd": 2.05,
+   "code": "1mq6_2xbv",
+   "kind": "active"
+  },
+  {
+   "e_pose": 208.61,
+   "e_min": 104.85,
+   "e_strain": 103.76,
+   "rmsd": 2.81,
+   "code": "1mq6_1z6e",
+   "kind": "active"
+  },
+  {
+   "e_pose": 211.54,
+   "e_min": 64.3,
+   "e_strain": 147.24,
+   "rmsd": 4.69,
+   "code": "1mq6_1lpg",
+   "kind": "active"
+  },
+  {
+   "e_pose": 150.38,
+   "e_min": 69.31,
+   "e_strain": 81.07,
+   "rmsd": 1.57,
+   "code": "1mq6_1mq6_3d4z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 172.02,
+   "e_min": 98.6,
+   "e_strain": 73.42,
+   "rmsd": 0.65,
+   "code": "1mq6_1mq6_3n7a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 149.19,
+   "e_min": 68.26,
+   "e_strain": 80.93,
+   "rmsd": 0.59,
+   "code": "1mq6_1mq6_1nvq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 50.62,
+   "e_min": 17.89,
+   "e_strain": 32.72,
+   "rmsd": 0.58,
+   "code": "1mq6_1mq6_3g0w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.4,
+   "e_min": -52.05,
+   "e_strain": 101.45,
+   "rmsd": 1.89,
+   "code": "1mq6_1mq6",
+   "kind": "active"
+  },
+  {
+   "e_pose": -76.97,
+   "e_min": -101.56,
+   "e_strain": 24.59,
+   "rmsd": 0.39,
+   "code": "1mq6_1mq6_1syi",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -143.62,
+   "e_min": -159.76,
+   "e_strain": 16.14,
+   "rmsd": 0.65,
+   "code": "1mq6_1mq6_3b27",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -17.25,
+   "e_min": -70.29,
+   "e_strain": 53.04,
+   "rmsd": 1.22,
+   "code": "1mq6_1mq6_3zsx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.09,
+   "e_min": 39.92,
+   "e_strain": 12.18,
+   "rmsd": 0.22,
+   "code": "1mq6_1mq6_4kzq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -21.66,
+   "e_min": -61.78,
+   "e_strain": 40.12,
+   "rmsd": 1.68,
+   "code": "1mq6_1mq6_5c2h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 98.35,
+   "e_min": 77.31,
+   "e_strain": 21.04,
+   "rmsd": 0.93,
+   "code": "1mq6_1mq6_4f9w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 76.7,
+   "e_min": 18.33,
+   "e_strain": 58.37,
+   "rmsd": 2.16,
+   "code": "1mq6_1mq6_4x6p",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 118.18,
+   "e_min": 5.17,
+   "e_strain": 113.01,
+   "rmsd": 1.41,
+   "code": "1mq6_1mq6_2wbg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 153.56,
+   "e_min": -5.63,
+   "e_strain": 159.19,
+   "rmsd": 1.84,
+   "code": "1mq6_1mq6_3fv1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57.58,
+   "e_min": 9.45,
+   "e_strain": 48.14,
+   "rmsd": 3.07,
+   "code": "1mq6_1mq6_3wz8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 75.83,
+   "e_min": 34.11,
+   "e_strain": 41.72,
+   "rmsd": 0.76,
+   "code": "1mq6_1mq6_2w4x",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 107.76,
+   "e_min": 69.22,
+   "e_strain": 38.55,
+   "rmsd": 0.53,
+   "code": "1mq6_1mq6_3ebp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 83.3,
+   "e_min": 38.13,
+   "e_strain": 45.16,
+   "rmsd": 1.36,
+   "code": "1mq6_1mq6_4de1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.48,
+   "e_min": 25.22,
+   "e_strain": 34.26,
+   "rmsd": 1.35,
+   "code": "1mq6_1mq6_3fur",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 47.25,
+   "e_min": 12.8,
+   "e_strain": 34.44,
+   "rmsd": 0.86,
+   "code": "1mq6_1mq6_3twp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.2,
+   "e_min": 68.4,
+   "e_strain": 16.8,
+   "rmsd": 0.49,
+   "code": "1mq6_1mq6_3bgz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 29.87,
+   "e_min": -17.5,
+   "e_strain": 47.36,
+   "rmsd": 0.99,
+   "code": "1mq6_1mq6_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 142.26,
+   "e_min": 104.1,
+   "e_strain": 38.15,
+   "rmsd": 0.87,
+   "code": "1mq6_1mq6_4k18",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 105.32,
+   "e_min": 22.96,
+   "e_strain": 82.37,
+   "rmsd": 0.95,
+   "code": "1mq6_1mq6_2br1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 170.07,
+   "e_min": 92.48,
+   "e_strain": 77.59,
+   "rmsd": 1.0,
+   "code": "1mq6_1mq6_1ps3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 296.51,
+   "e_min": 238.94,
+   "e_strain": 57.57,
+   "rmsd": 1.48,
+   "code": "1mq6_1mq6_2j7h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.03,
+   "e_min": 40.4,
+   "e_strain": 65.62,
+   "rmsd": 1.42,
+   "code": "1mq6_1mq6_2wnc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 95.2,
+   "e_min": -29.63,
+   "e_strain": 124.83,
+   "rmsd": 0.92,
+   "code": "1mq6_1mq6_3zso",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 158.18,
+   "e_min": 27.49,
+   "e_strain": 130.69,
+   "rmsd": 1.09,
+   "code": "1mq6_1mq6_2vw5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 19.11,
+   "e_min": -19.95,
+   "e_strain": 39.06,
+   "rmsd": 1.74,
+   "code": "1mq6_1mq6_3k5v",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 161.79,
+   "e_min": 78.15,
+   "e_strain": 83.64,
+   "rmsd": 2.34,
+   "code": "1mq6_1mq6_4crc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 145.02,
+   "e_min": 72.69,
+   "e_strain": 72.33,
+   "rmsd": 0.57,
+   "code": "1mq6_1mq6_2x00",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 168.97,
+   "e_min": 43.01,
+   "e_strain": 125.96,
+   "rmsd": 1.38,
+   "code": "1mq6_1mq6_4kz6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 140.35,
+   "e_min": 107.81,
+   "e_strain": 32.54,
+   "rmsd": 1.49,
+   "code": "1mq6_1mq6_5dwr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 36.2,
+   "e_min": -1.33,
+   "e_strain": 37.54,
+   "rmsd": 1.41,
+   "code": "1mq6_1mq6_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 98.62,
+   "e_min": 10.91,
+   "e_strain": 87.71,
+   "rmsd": 0.96,
+   "code": "1mq6_1mq6_2zy1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 116.9,
+   "e_min": 39.64,
+   "e_strain": 77.26,
+   "rmsd": 1.11,
+   "code": "1mq6_1mq6_3gbb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.98,
+   "e_min": 48.91,
+   "e_strain": 56.07,
+   "rmsd": 1.62,
+   "code": "1mq6_1mq6_4de2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 154.22,
+   "e_min": 90.91,
+   "e_strain": 63.31,
+   "rmsd": 1.05,
+   "code": "1mq6_1mq6_4ih7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 141.79,
+   "e_min": 65.1,
+   "e_strain": 76.69,
+   "rmsd": 3.3,
+   "code": "1mq6_1mq6_4ty7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 123.99,
+   "e_min": 73.16,
+   "e_strain": 50.84,
+   "rmsd": 0.88,
+   "code": "1mq6_1mq6_3pxf",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 340.13,
+   "e_min": 284.09,
+   "e_strain": 56.04,
+   "rmsd": 0.85,
+   "code": "1mq6_1mq6_1bzc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 83.22,
+   "e_min": 58.41,
+   "e_strain": 24.82,
+   "rmsd": 0.31,
+   "code": "1mq6_1mq6_1qkt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.09,
+   "e_min": 75.34,
+   "e_strain": 30.75,
+   "rmsd": 0.68,
+   "code": "1mq6_1mq6_4ivb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.96,
+   "e_min": -17.28,
+   "e_strain": 83.24,
+   "rmsd": 3.15,
+   "code": "1mq6_1mq6_2qnq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.07,
+   "e_min": 63.67,
+   "e_strain": 28.4,
+   "rmsd": 0.33,
+   "code": "1mq6_1mq6_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.87,
+   "e_min": 60.15,
+   "e_strain": 44.73,
+   "rmsd": 1.08,
+   "code": "1mq6_1mq6_5aba",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 71.1,
+   "e_min": 8.11,
+   "e_strain": 62.99,
+   "rmsd": 1.72,
+   "code": "1mq6_1mq6_3uev",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 34.74,
+   "e_min": -5.99,
+   "e_strain": 40.73,
+   "rmsd": 1.38,
+   "code": "1mq6_1mq6_3uo4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 84.56,
+   "e_min": -30.67,
+   "e_strain": 115.23,
+   "rmsd": 1.05,
+   "code": "1mq6_1mq6_3tsk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.43,
+   "e_min": 42.42,
+   "e_strain": 50.02,
+   "rmsd": 1.83,
+   "code": "1mq6_1mq6_2xnb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 194.13,
+   "e_min": 98.32,
+   "e_strain": 95.81,
+   "rmsd": 1.95,
+   "code": "1mq6_1mq6_3nw9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -55.12,
+   "e_min": -74.08,
+   "e_strain": 18.97,
+   "rmsd": 1.67,
+   "code": "1mq6_1mq6_2weg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 238.61,
+   "e_min": 89.6,
+   "e_strain": 149.02,
+   "rmsd": 1.38,
+   "code": "1mq6_1mq6_1qf1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.75,
+   "e_min": 68.36,
+   "e_strain": 29.38,
+   "rmsd": 0.71,
+   "code": "1mq6_1mq6_1ydr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 173.4,
+   "e_min": 63.42,
+   "e_strain": 109.98,
+   "rmsd": 1.46,
+   "code": "1mq6_1mq6_3b68",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 185.91,
+   "e_min": 28.34,
+   "e_strain": 157.57,
+   "rmsd": 5.17,
+   "code": "1mq6_1mq6_2vkm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 10.52,
+   "e_min": -80.63,
+   "e_strain": 91.15,
+   "rmsd": 0.98,
+   "code": "1mq6_1mq6_3coz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 136.93,
+   "e_min": 76.61,
+   "e_strain": 60.32,
+   "rmsd": 0.94,
+   "code": "1mq6_1mq6_4ivd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 76.06,
+   "e_min": 10.94,
+   "e_strain": 65.12,
+   "rmsd": 1.24,
+   "code": "1mq6_1mq6_4dli",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 129.14,
+   "e_min": 84.94,
+   "e_strain": 44.2,
+   "rmsd": 1.32,
+   "code": "1mq6_1mq6_4e5w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 157.56,
+   "e_min": -54.53,
+   "e_strain": 212.09,
+   "rmsd": 1.95,
+   "code": "1mq6_1mq6_1a30",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 143.63,
+   "e_min": 100.93,
+   "e_strain": 42.71,
+   "rmsd": 0.55,
+   "code": "1mq6_1mq6_3ui7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 238.58,
+   "e_min": 156.39,
+   "e_strain": 82.19,
+   "rmsd": 2.14,
+   "code": "1mq6_1mq6_3ejr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -38.23,
+   "e_min": -75.22,
+   "e_strain": 36.99,
+   "rmsd": 1.65,
+   "code": "1mq6_1mq6_2al5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 44.42,
+   "e_min": 4.04,
+   "e_strain": 40.38,
+   "rmsd": 2.65,
+   "code": "1mq6_1mq6_3f3a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 297.4,
+   "e_min": 153.02,
+   "e_strain": 144.37,
+   "rmsd": 1.54,
+   "code": "1mq6_1mq6_2v7a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 206.97,
+   "e_min": 128.51,
+   "e_strain": 78.45,
+   "rmsd": 1.26,
+   "code": "1mq6_1mq6_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.71,
+   "e_min": 28.78,
+   "e_strain": 39.93,
+   "rmsd": 0.61,
+   "code": "1mq6_1mq6_1q8u",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 116.94,
+   "e_min": 3.89,
+   "e_strain": 113.05,
+   "rmsd": 0.94,
+   "code": "1mq6_1mq6_3nq9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 47.47,
+   "e_min": 33.97,
+   "e_strain": 13.5,
+   "rmsd": 0.13,
+   "code": "1mq6_1mq6_4ddk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 499.3,
+   "e_min": 273.23,
+   "e_strain": 226.07,
+   "rmsd": 2.79,
+   "code": "1mq6_1mq6_3kwa",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 151.35,
+   "e_min": 103.02,
+   "e_strain": 48.33,
+   "rmsd": 2.01,
+   "code": "1mq6_1mq6_2cet",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 140.17,
+   "e_min": 61.4,
+   "e_strain": 78.77,
+   "rmsd": 0.66,
+   "code": "1mq6_1mq6_2wer",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.38,
+   "e_min": 20.11,
+   "e_strain": 17.27,
+   "rmsd": 0.38,
+   "code": "1mq6_1mq6_4j21",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.65,
+   "e_min": 12.25,
+   "e_strain": 53.4,
+   "rmsd": 0.77,
+   "code": "1mq6_1mq6_1yc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 244.75,
+   "e_min": 212.72,
+   "e_strain": 32.02,
+   "rmsd": 1.71,
+   "code": "1mq6_1mq6_2zcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 145.56,
+   "e_min": 103.23,
+   "e_strain": 42.34,
+   "rmsd": 0.66,
+   "code": "1mq6_1mq6_4jfs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 108.59,
+   "e_min": 76.98,
+   "e_strain": 31.61,
+   "rmsd": 1.42,
+   "code": "1mq6_1mq6_3g2n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 38.96,
+   "e_min": -14.84,
+   "e_strain": 53.8,
+   "rmsd": 0.47,
+   "code": "1mq6_1mq6_3kgp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 63.15,
+   "e_min": -9.73,
+   "e_strain": 72.88,
+   "rmsd": 0.99,
+   "code": "1mq6_1mq6_1ydt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 153.66,
+   "e_min": 105.23,
+   "e_strain": 48.43,
+   "rmsd": 0.69,
+   "code": "1mq6_1mq6_2xb8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 115.03,
+   "e_min": 54.17,
+   "e_strain": 60.85,
+   "rmsd": 0.6,
+   "code": "1mq6_1mq6_1e66",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.9,
+   "e_min": 55.84,
+   "e_strain": 42.07,
+   "rmsd": 0.38,
+   "code": "1mq6_1mq6_4f09",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 180.26,
+   "e_min": 119.54,
+   "e_strain": 60.72,
+   "rmsd": 1.62,
+   "code": "1mq6_1mq6_3e93",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -85.05,
+   "e_min": -90.32,
+   "e_strain": 5.27,
+   "rmsd": 0.22,
+   "code": "1mq6_1mq6_4llx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 159.72,
+   "e_min": 36.66,
+   "e_strain": 123.06,
+   "rmsd": 1.24,
+   "code": "1mq6_1mq6_2yki",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 265.21,
+   "e_min": 182.54,
+   "e_strain": 82.68,
+   "rmsd": 1.68,
+   "code": "1mq6_1mq6_2qbq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 237.42,
+   "e_min": 55.05,
+   "e_strain": 182.37,
+   "rmsd": 2.25,
+   "code": "1mq6_1mq6_1nc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 78.9,
+   "e_min": 13.69,
+   "e_strain": 65.22,
+   "rmsd": 1.03,
+   "code": "1mq6_1mq6_3gr2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 103.8,
+   "e_min": 53.44,
+   "e_strain": 50.37,
+   "rmsd": 1.5,
+   "code": "1mq6_1mq6_4agn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 131.01,
+   "e_min": 90.22,
+   "e_strain": 40.79,
+   "rmsd": 0.97,
+   "code": "1mq6_1mq6_3u8k",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 134.39,
+   "e_min": 67.78,
+   "e_strain": 66.61,
+   "rmsd": 0.49,
+   "code": "1mq6_1mq6_3e92",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 150.94,
+   "e_min": 20.99,
+   "e_strain": 129.94,
+   "rmsd": 2.28,
+   "code": "1mq6_1mq6_4gr0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 284.58,
+   "e_min": 83.4,
+   "e_strain": 201.19,
+   "rmsd": 1.71,
+   "code": "1mq6_1mq6_3fv2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 47.6,
+   "e_min": 21.28,
+   "e_strain": 26.32,
+   "rmsd": 0.93,
+   "code": "1nvq_2brb",
+   "kind": "active"
+  },
+  {
+   "e_pose": 155.77,
+   "e_min": 24.36,
+   "e_strain": 131.41,
+   "rmsd": 2.12,
+   "code": "1mq6_1mq6_1o0h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 42.01,
+   "e_min": -19.78,
+   "e_strain": 61.78,
+   "rmsd": 2.74,
+   "code": "1nvq_3jvr",
+   "kind": "active"
+  },
+  {
+   "e_pose": 99.4,
+   "e_min": 22.79,
+   "e_strain": 76.61,
+   "rmsd": 0.75,
+   "code": "1nvq_2br1",
+   "kind": "active"
+  },
+  {
+   "e_pose": 150.22,
+   "e_min": 62.91,
+   "e_strain": 87.32,
+   "rmsd": 0.67,
+   "code": "1nvq_1nvq",
+   "kind": "active"
+  },
+  {
+   "e_pose": 190.83,
+   "e_min": 102.05,
+   "e_strain": 88.78,
+   "rmsd": 1.78,
+   "code": "1nvq_3jvs",
+   "kind": "active"
+  },
+  {
+   "e_pose": -7.67,
+   "e_min": -61.57,
+   "e_strain": 53.91,
+   "rmsd": 0.53,
+   "code": "1nvq_1nvq_5c28",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 131.78,
+   "e_min": 76.84,
+   "e_strain": 54.93,
+   "rmsd": 0.94,
+   "code": "1nvq_1nvq_4ivc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 43.69,
+   "e_min": 25.99,
+   "e_strain": 17.7,
+   "rmsd": 0.62,
+   "code": "1nvq_1nvq_2xdl",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 138.0,
+   "e_min": 119.75,
+   "e_strain": 18.25,
+   "rmsd": 0.66,
+   "code": "1nvq_1nvq_2r9w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 151.9,
+   "e_min": -5.63,
+   "e_strain": 157.53,
+   "rmsd": 2.24,
+   "code": "1nvq_1nvq_3fv1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 93.3,
+   "e_min": 55.12,
+   "e_strain": 38.19,
+   "rmsd": 1.12,
+   "code": "1nvq_1nvq_4twp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -127.26,
+   "e_min": -159.76,
+   "e_strain": 32.5,
+   "rmsd": 1.17,
+   "code": "1nvq_1nvq_3b27",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 142.83,
+   "e_min": 79.15,
+   "e_strain": 63.67,
+   "rmsd": 1.63,
+   "code": "1nvq_1nvq_4crc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 305.12,
+   "e_min": 189.43,
+   "e_strain": 115.69,
+   "rmsd": 3.08,
+   "code": "1nvq_1nvq_3arp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 234.21,
+   "e_min": 58.25,
+   "e_strain": 175.96,
+   "rmsd": 1.57,
+   "code": "1nvq_1nvq_3myg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 167.05,
+   "e_min": 5.53,
+   "e_strain": 161.52,
+   "rmsd": 1.35,
+   "code": "1nvq_1nvq_3ueu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 213.22,
+   "e_min": 78.88,
+   "e_strain": 134.35,
+   "rmsd": 2.76,
+   "code": "1nvq_1nvq_4w9l",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.25,
+   "e_min": 50.33,
+   "e_strain": 34.93,
+   "rmsd": 0.57,
+   "code": "1nvq_1nvq_4owm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.73,
+   "e_min": 10.94,
+   "e_strain": 57.8,
+   "rmsd": 0.94,
+   "code": "1nvq_1nvq_4dli",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 87.35,
+   "e_min": 55.84,
+   "e_strain": 31.52,
+   "rmsd": 0.33,
+   "code": "1nvq_1nvq_4f09",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 125.33,
+   "e_min": 82.63,
+   "e_strain": 42.7,
+   "rmsd": 0.54,
+   "code": "1nvq_1nvq_3ebp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 244.69,
+   "e_min": 180.83,
+   "e_strain": 63.86,
+   "rmsd": 2.9,
+   "code": "1nvq_1nvq_2qbq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 73.41,
+   "e_min": -44.52,
+   "e_strain": 117.93,
+   "rmsd": 1.62,
+   "code": "1nvq_1nvq_3zso",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 70.79,
+   "e_min": -78.56,
+   "e_strain": 149.34,
+   "rmsd": 2.7,
+   "code": "1nvq_1nvq_3coy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 114.18,
+   "e_min": 77.15,
+   "e_strain": 37.04,
+   "rmsd": 0.72,
+   "code": "1nvq_1nvq_3d4z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 87.14,
+   "e_min": 68.4,
+   "e_strain": 18.73,
+   "rmsd": 0.7,
+   "code": "1nvq_1nvq_3bgz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 141.87,
+   "e_min": -40.45,
+   "e_strain": 182.32,
+   "rmsd": 2.27,
+   "code": "1nvq_1nvq_1vso",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -78.35,
+   "e_min": -105.31,
+   "e_strain": 26.95,
+   "rmsd": 0.32,
+   "code": "1nvq_1nvq_1r5y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 66.27,
+   "e_min": 20.96,
+   "e_strain": 45.31,
+   "rmsd": 0.57,
+   "code": "1nvq_1nvq_4mme",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 340.22,
+   "e_min": 25.41,
+   "e_strain": 314.81,
+   "rmsd": 3.84,
+   "code": "1nvq_1nvq_1h23",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 314.23,
+   "e_min": 109.87,
+   "e_strain": 204.35,
+   "rmsd": 3.72,
+   "code": "1nvq_1nvq_3pww",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 151.54,
+   "e_min": 62.91,
+   "e_strain": 88.63,
+   "rmsd": 0.67,
+   "code": "1nvq_1nvq_1nvq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 107.05,
+   "e_min": 49.53,
+   "e_strain": 57.53,
+   "rmsd": 1.28,
+   "code": "1nvq_1nvq_4de2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 23.91,
+   "e_min": -11.62,
+   "e_strain": 35.53,
+   "rmsd": 1.39,
+   "code": "1nvq_1nvq_3f3d",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -3.01,
+   "e_min": -61.38,
+   "e_strain": 58.36,
+   "rmsd": 1.85,
+   "code": "1nvq_1nvq_5c2h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 197.9,
+   "e_min": 140.04,
+   "e_strain": 57.85,
+   "rmsd": 2.2,
+   "code": "1nvq_1nvq_2qbp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 87.76,
+   "e_min": 31.39,
+   "e_strain": 56.37,
+   "rmsd": 0.86,
+   "code": "1nvq_1nvq_2w4x",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 138.82,
+   "e_min": 67.65,
+   "e_strain": 71.17,
+   "rmsd": 1.01,
+   "code": "1nvq_1nvq_3e92",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 110.93,
+   "e_min": 67.99,
+   "e_strain": 42.94,
+   "rmsd": 0.85,
+   "code": "1nvq_1nvq_3p5o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 113.05,
+   "e_min": 74.17,
+   "e_strain": 38.88,
+   "rmsd": 1.29,
+   "code": "1nvq_1nvq_3g2n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -60.9,
+   "e_min": -101.19,
+   "e_strain": 40.29,
+   "rmsd": 2.59,
+   "code": "1nvq_1nvq_1syi",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.01,
+   "e_min": 12.8,
+   "e_strain": 36.2,
+   "rmsd": 1.06,
+   "code": "1nvq_1nvq_3twp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 158.2,
+   "e_min": 86.27,
+   "e_strain": 71.93,
+   "rmsd": 1.25,
+   "code": "1nvq_1nvq_4hge",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 268.01,
+   "e_min": 56.45,
+   "e_strain": 211.56,
+   "rmsd": 0.86,
+   "code": "1nvq_1nvq_2iwx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 217.77,
+   "e_min": 26.8,
+   "e_strain": 190.97,
+   "rmsd": 3.03,
+   "code": "1nvq_1nvq_1u1b",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 43.19,
+   "e_min": -7.38,
+   "e_strain": 50.56,
+   "rmsd": 0.98,
+   "code": "1nvq_1nvq_3gv9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 259.28,
+   "e_min": 70.95,
+   "e_strain": 188.34,
+   "rmsd": 0.87,
+   "code": "1nvq_1nvq_3dx2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 139.64,
+   "e_min": 85.27,
+   "e_strain": 54.38,
+   "rmsd": 1.63,
+   "code": "1nvq_1nvq_4e5w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 211.33,
+   "e_min": 175.02,
+   "e_strain": 36.31,
+   "rmsd": 0.45,
+   "code": "1nvq_1nvq_3uuo",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 101.48,
+   "e_min": 86.97,
+   "e_strain": 14.51,
+   "rmsd": 0.25,
+   "code": "1nvq_1nvq_3zt2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 213.36,
+   "e_min": 168.56,
+   "e_strain": 44.81,
+   "rmsd": 1.9,
+   "code": "1nvq_1nvq_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -90.88,
+   "e_min": -120.21,
+   "e_strain": 29.33,
+   "rmsd": 0.9,
+   "code": "1nvq_1nvq_3aru",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 105.75,
+   "e_min": 25.89,
+   "e_strain": 79.86,
+   "rmsd": 1.03,
+   "code": "1nvq_1nvq_2c3i",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 174.58,
+   "e_min": 92.48,
+   "e_strain": 82.1,
+   "rmsd": 0.8,
+   "code": "1nvq_1nvq_1ps3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 192.28,
+   "e_min": 90.71,
+   "e_strain": 101.57,
+   "rmsd": 2.07,
+   "code": "1nvq_1nvq_3oe5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 137.44,
+   "e_min": 90.87,
+   "e_strain": 46.57,
+   "rmsd": 1.45,
+   "code": "1nvq_1nvq_3b65",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 95.74,
+   "e_min": 9.92,
+   "e_strain": 85.82,
+   "rmsd": 3.66,
+   "code": "1nvq_1nvq_4gr0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 8570.54,
+   "e_min": 77.78,
+   "e_strain": 8492.77,
+   "rmsd": 0.87,
+   "code": "1nvq_1nvq_3arv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 120.13,
+   "e_min": 67.0,
+   "e_strain": 53.14,
+   "rmsd": 1.55,
+   "code": "1nvq_1nvq_2yfe",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.96,
+   "e_min": 0.76,
+   "e_strain": 37.2,
+   "rmsd": 1.68,
+   "code": "1nvq_1nvq_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 122.35,
+   "e_min": 92.16,
+   "e_strain": 30.19,
+   "rmsd": 0.85,
+   "code": "1nvq_1nvq_3u5j",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 87.08,
+   "e_min": 43.93,
+   "e_strain": 43.15,
+   "rmsd": 1.19,
+   "code": "1nvq_1nvq_4de3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 502.08,
+   "e_min": 37.92,
+   "e_strain": 464.16,
+   "rmsd": 3.16,
+   "code": "1nvq_1nvq_4tmn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57.71,
+   "e_min": -41.04,
+   "e_strain": 98.76,
+   "rmsd": 0.96,
+   "code": "1nvq_1nvq_1mq6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 163.76,
+   "e_min": 89.0,
+   "e_strain": 74.77,
+   "rmsd": 2.39,
+   "code": "1nvq_1nvq_3oe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 93.26,
+   "e_min": 38.98,
+   "e_strain": 54.27,
+   "rmsd": 1.61,
+   "code": "1nvq_1nvq_3nx7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -59.69,
+   "e_min": -90.67,
+   "e_strain": 30.98,
+   "rmsd": 0.98,
+   "code": "1nvq_1nvq_1pxn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 102.14,
+   "e_min": 42.2,
+   "e_strain": 59.93,
+   "rmsd": 1.02,
+   "code": "1nvq_1nvq_1nc3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -3.7,
+   "e_min": -37.49,
+   "e_strain": 33.78,
+   "rmsd": 1.16,
+   "code": "1nvq_1nvq_4djv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 125.9,
+   "e_min": 72.72,
+   "e_strain": 53.18,
+   "rmsd": 1.68,
+   "code": "1nvq_1nvq_2xj7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 234.7,
+   "e_min": 87.69,
+   "e_strain": 147.01,
+   "rmsd": 2.38,
+   "code": "1nvq_1nvq_3arq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 112.08,
+   "e_min": 46.67,
+   "e_strain": 65.42,
+   "rmsd": 1.25,
+   "code": "1nvq_1nvq_4w9c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 64.81,
+   "e_min": 27.85,
+   "e_strain": 36.96,
+   "rmsd": 0.82,
+   "code": "1nvq_1nvq_1q8u",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 70.53,
+   "e_min": 43.04,
+   "e_strain": 27.49,
+   "rmsd": 1.19,
+   "code": "1nvq_1nvq_2qe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 96.44,
+   "e_min": 68.0,
+   "e_strain": 28.45,
+   "rmsd": 0.75,
+   "code": "1nvq_1nvq_2cbv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 20.61,
+   "e_min": -50.53,
+   "e_strain": 71.15,
+   "rmsd": 0.66,
+   "code": "1nvq_1nvq_4f2w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.09,
+   "e_min": 20.43,
+   "e_strain": 40.66,
+   "rmsd": 0.61,
+   "code": "1nvq_1nvq_3g0w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 51.16,
+   "e_min": 26.11,
+   "e_strain": 25.05,
+   "rmsd": 0.92,
+   "code": "1nvq_1nvq_1uto",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 83.24,
+   "e_min": -14.58,
+   "e_strain": 97.82,
+   "rmsd": 1.86,
+   "code": "1nvq_1nvq_3cj4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 93.51,
+   "e_min": 63.67,
+   "e_strain": 29.84,
+   "rmsd": 0.53,
+   "code": "1nvq_1nvq_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57.15,
+   "e_min": -46.74,
+   "e_strain": 103.89,
+   "rmsd": 3.21,
+   "code": "1nvq_1nvq_3prs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.08,
+   "e_min": -8.02,
+   "e_strain": 112.1,
+   "rmsd": 1.5,
+   "code": "1nvq_1nvq_3d6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.21,
+   "e_min": 22.79,
+   "e_strain": 77.43,
+   "rmsd": 1.18,
+   "code": "1nvq_1nvq_2br1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 199.12,
+   "e_min": 67.89,
+   "e_strain": 131.23,
+   "rmsd": 1.37,
+   "code": "1nvq_1nvq_4agq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 40.69,
+   "e_min": 25.07,
+   "e_strain": 15.62,
+   "rmsd": 0.43,
+   "code": "1nvq_1nvq_3g31",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 90.13,
+   "e_min": 44.93,
+   "e_strain": 45.2,
+   "rmsd": 0.37,
+   "code": "1nvq_1nvq_4ddh",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.64,
+   "e_min": 20.12,
+   "e_strain": 17.52,
+   "rmsd": 0.52,
+   "code": "1nvq_1nvq_4j21",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 28.98,
+   "e_min": -17.41,
+   "e_strain": 46.38,
+   "rmsd": 1.28,
+   "code": "1nvq_1nvq_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 21.25,
+   "e_min": -38.21,
+   "e_strain": 59.45,
+   "rmsd": 1.6,
+   "code": "1nvq_1nvq_1p1q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -25.64,
+   "e_min": -58.64,
+   "e_strain": 32.99,
+   "rmsd": 0.8,
+   "code": "1nvq_1nvq_4jsz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 160.47,
+   "e_min": -11.55,
+   "e_strain": 172.02,
+   "rmsd": 1.81,
+   "code": "1nvq_1nvq_3o9i",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 204.65,
+   "e_min": 94.31,
+   "e_strain": 110.34,
+   "rmsd": 3.29,
+   "code": "1nvq_1nvq_1z6e",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 81.93,
+   "e_min": 34.99,
+   "e_strain": 46.94,
+   "rmsd": 0.84,
+   "code": "1nvq_1nvq_4j3l",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 28.42,
+   "e_min": -52.22,
+   "e_strain": 80.64,
+   "rmsd": 2.06,
+   "code": "1nvq_1nvq_4f3c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 121.17,
+   "e_min": 66.98,
+   "e_strain": 54.19,
+   "rmsd": 1.81,
+   "code": "1nvq_1nvq_4j28",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 41.83,
+   "e_min": 30.65,
+   "e_strain": 11.18,
+   "rmsd": 0.52,
+   "code": "1o3f_1uto",
+   "kind": "active"
+  },
+  {
+   "e_pose": 173.33,
+   "e_min": 143.22,
+   "e_strain": 30.11,
+   "rmsd": 0.64,
+   "code": "1o3f_4abg",
+   "kind": "active"
+  },
+  {
+   "e_pose": 146.9,
+   "e_min": 35.49,
+   "e_strain": 111.41,
+   "rmsd": 1.91,
+   "code": "1nvq_1nvq_3e5a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -7.1,
+   "e_min": -14.01,
+   "e_strain": 6.92,
+   "rmsd": 0.34,
+   "code": "1o3f_3gy4",
+   "kind": "active"
+  },
+  {
+   "e_pose": 282.71,
+   "e_min": -24.03,
+   "e_strain": 306.74,
+   "rmsd": 2.23,
+   "code": "1nvq_1nvq_3bv9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.64,
+   "e_min": 32.16,
+   "e_strain": 65.48,
+   "rmsd": 1.12,
+   "code": "1o3f_1o3f",
+   "kind": "active"
+  },
+  {
+   "e_pose": -70.23,
+   "e_min": -105.31,
+   "e_strain": 35.07,
+   "rmsd": 0.46,
+   "code": "1o3f_1o3f_1r5y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 48.87,
+   "e_min": 17.23,
+   "e_strain": 31.65,
+   "rmsd": 0.7,
+   "code": "1o3f_1o3f_2xdl",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -15.27,
+   "e_min": -74.04,
+   "e_strain": 58.76,
+   "rmsd": 3.23,
+   "code": "1o3f_1o3f_3zsx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 454.85,
+   "e_min": 8.28,
+   "e_strain": 446.57,
+   "rmsd": 3.01,
+   "code": "1o3f_1o3f_3uex",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 48.22,
+   "e_min": 32.11,
+   "e_strain": 16.11,
+   "rmsd": 0.11,
+   "code": "1o3f_1o3f_1bcu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 79.89,
+   "e_min": -11.85,
+   "e_strain": 91.74,
+   "rmsd": 1.5,
+   "code": "1o3f_1k1i",
+   "kind": "active"
+  },
+  {
+   "e_pose": 179.79,
+   "e_min": 26.53,
+   "e_strain": 153.26,
+   "rmsd": 1.45,
+   "code": "1o3f_1o3f_3fv1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 2.46,
+   "e_min": -49.61,
+   "e_strain": 52.07,
+   "rmsd": 0.94,
+   "code": "1o3f_1o3f_4f2w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.15,
+   "e_min": -7.38,
+   "e_strain": 56.52,
+   "rmsd": 1.15,
+   "code": "1o3f_1o3f_3gv9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -14.23,
+   "e_min": -23.81,
+   "e_strain": 9.58,
+   "rmsd": 0.09,
+   "code": "1o3f_1o3f_3jya",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.66,
+   "e_min": 32.69,
+   "e_strain": 52.98,
+   "rmsd": 1.02,
+   "code": "1o3f_1o3f_2wtv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.13,
+   "e_min": 58.46,
+   "e_strain": 26.67,
+   "rmsd": 0.38,
+   "code": "1o3f_1o3f_1qkt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -68.3,
+   "e_min": -87.31,
+   "e_strain": 19.01,
+   "rmsd": 0.26,
+   "code": "1o3f_1o3f_1s38",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 185.22,
+   "e_min": 65.1,
+   "e_strain": 120.12,
+   "rmsd": 1.6,
+   "code": "1o3f_1o3f_3b68",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 224.06,
+   "e_min": 129.15,
+   "e_strain": 94.91,
+   "rmsd": 0.82,
+   "code": "1o3f_1o3f_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 149.32,
+   "e_min": 81.42,
+   "e_strain": 67.9,
+   "rmsd": 1.03,
+   "code": "1o3f_1o3f_4crc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -54.01,
+   "e_min": -90.67,
+   "e_strain": 36.67,
+   "rmsd": 1.18,
+   "code": "1o3f_1o3f_1pxn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -83.58,
+   "e_min": -90.32,
+   "e_strain": 6.74,
+   "rmsd": 0.25,
+   "code": "1o3f_1o3f_4llx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 118.75,
+   "e_min": 76.39,
+   "e_strain": 42.35,
+   "rmsd": 0.44,
+   "code": "1o3f_1o3f_4ivd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.72,
+   "e_min": 124.96,
+   "e_strain": 40.76,
+   "rmsd": 1.09,
+   "code": "1o3f_1o3f_2wvt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -33.33,
+   "e_min": -70.05,
+   "e_strain": 36.72,
+   "rmsd": 0.94,
+   "code": "1o3f_1o3f_4qac",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 39.24,
+   "e_min": -17.42,
+   "e_strain": 56.66,
+   "rmsd": 1.28,
+   "code": "1o3f_1o3f_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 262.58,
+   "e_min": 212.61,
+   "e_strain": 49.97,
+   "rmsd": 1.67,
+   "code": "1o3f_1o3f_2zcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 35.05,
+   "e_min": -14.67,
+   "e_strain": 49.72,
+   "rmsd": 1.19,
+   "code": "1o3f_1o3f_1ydt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 45.54,
+   "e_min": 30.65,
+   "e_strain": 14.89,
+   "rmsd": 0.74,
+   "code": "1o3f_1o3f_1uto",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 96.14,
+   "e_min": 56.85,
+   "e_strain": 39.29,
+   "rmsd": 1.11,
+   "code": "1o3f_1o3f_3dx1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 230.16,
+   "e_min": 33.47,
+   "e_strain": 196.69,
+   "rmsd": 4.37,
+   "code": "1o3f_1o3f_4tmn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 164.38,
+   "e_min": 110.77,
+   "e_strain": 53.61,
+   "rmsd": 1.46,
+   "code": "1o3f_1o3f_5dwr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 211.23,
+   "e_min": 87.69,
+   "e_strain": 123.54,
+   "rmsd": 1.16,
+   "code": "1o3f_1o3f_3arq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 164.53,
+   "e_min": 91.17,
+   "e_strain": 73.36,
+   "rmsd": 1.02,
+   "code": "1o3f_1o3f_4ih7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 89.83,
+   "e_min": 13.69,
+   "e_strain": 76.14,
+   "rmsd": 0.85,
+   "code": "1o3f_1o3f_3gr2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.48,
+   "e_min": 41.82,
+   "e_strain": 26.66,
+   "rmsd": 0.99,
+   "code": "1o3f_1o3f_2qe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 297.65,
+   "e_min": 142.3,
+   "e_strain": 155.36,
+   "rmsd": 1.07,
+   "code": "1o3f_1o3f_4ea2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 79.64,
+   "e_min": -12.18,
+   "e_strain": 91.82,
+   "rmsd": 1.54,
+   "code": "1o3f_1o3f_3ivg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 23.71,
+   "e_min": -19.99,
+   "e_strain": 43.69,
+   "rmsd": 1.81,
+   "code": "1o3f_1o3f_3k5v",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.78,
+   "e_min": 65.15,
+   "e_strain": 32.63,
+   "rmsd": 1.66,
+   "code": "1o3f_1o3f_3mss",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 147.19,
+   "e_min": 71.26,
+   "e_strain": 75.94,
+   "rmsd": 2.65,
+   "code": "1o3f_1o3f_3b1m",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 182.56,
+   "e_min": 13.71,
+   "e_strain": 168.85,
+   "rmsd": 4.0,
+   "code": "1o3f_1o3f_1h23",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 144.52,
+   "e_min": 84.72,
+   "e_strain": 59.8,
+   "rmsd": 1.02,
+   "code": "1o3f_1o3f_3oe5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 36.05,
+   "e_min": -22.6,
+   "e_strain": 58.65,
+   "rmsd": 1.92,
+   "code": "1o3f_1o3f_3jvr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 62.86,
+   "e_min": 43.91,
+   "e_strain": 18.94,
+   "rmsd": 1.03,
+   "code": "1o3f_1o3f_3fcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.57,
+   "e_min": 20.96,
+   "e_strain": 28.61,
+   "rmsd": 0.45,
+   "code": "1o3f_1o3f_4mme",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 199.55,
+   "e_min": 46.43,
+   "e_strain": 153.12,
+   "rmsd": 1.52,
+   "code": "1o3f_1o3f_1u1b",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -70.19,
+   "e_min": -101.25,
+   "e_strain": 31.06,
+   "rmsd": 1.27,
+   "code": "1o3f_1o3f_2v00",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 96.03,
+   "e_min": 66.58,
+   "e_strain": 29.45,
+   "rmsd": 0.7,
+   "code": "1o3f_1o3f_3p5o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 117.99,
+   "e_min": 31.01,
+   "e_strain": 86.98,
+   "rmsd": 1.62,
+   "code": "1o3f_1o3f_2fxs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.16,
+   "e_min": 25.91,
+   "e_strain": 26.25,
+   "rmsd": 0.39,
+   "code": "1o3f_1o3f_3syr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 247.36,
+   "e_min": 182.56,
+   "e_strain": 64.8,
+   "rmsd": 2.26,
+   "code": "1o3f_1o3f_2qbq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 293.11,
+   "e_min": 152.93,
+   "e_strain": 140.18,
+   "rmsd": 1.47,
+   "code": "1o3f_1o3f_2v7a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 73.07,
+   "e_min": 43.95,
+   "e_strain": 29.12,
+   "rmsd": 0.39,
+   "code": "1o3f_1o3f_3ao4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 86.04,
+   "e_min": 39.12,
+   "e_strain": 46.92,
+   "rmsd": 1.2,
+   "code": "1o3f_1o3f_4gfm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 108.71,
+   "e_min": 14.25,
+   "e_strain": 94.47,
+   "rmsd": 2.15,
+   "code": "1o3f_1o3f_4gr0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 94.12,
+   "e_min": 38.64,
+   "e_strain": 55.48,
+   "rmsd": 0.9,
+   "code": "1o3f_1o3f_3nx7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 190.52,
+   "e_min": 69.06,
+   "e_strain": 121.46,
+   "rmsd": 1.44,
+   "code": "1o3f_1o3f_3d4z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 200.87,
+   "e_min": 144.69,
+   "e_strain": 56.18,
+   "rmsd": 1.54,
+   "code": "1o3f_1o3f_3gnw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 258.92,
+   "e_min": -54.41,
+   "e_strain": 313.33,
+   "rmsd": 5.72,
+   "code": "1o3f_1o3f_4f3c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 132.28,
+   "e_min": 61.4,
+   "e_strain": 70.89,
+   "rmsd": 0.57,
+   "code": "1o3f_1o3f_2wer",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.93,
+   "e_min": 5.52,
+   "e_strain": 63.4,
+   "rmsd": 0.91,
+   "code": "1o3f_1o3f_3uev",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 137.02,
+   "e_min": 84.67,
+   "e_strain": 52.35,
+   "rmsd": 1.69,
+   "code": "1o3f_1o3f_4e5w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.41,
+   "e_min": 7.49,
+   "e_strain": 41.92,
+   "rmsd": 1.21,
+   "code": "1o3f_1o3f_4ih5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 362.17,
+   "e_min": 289.95,
+   "e_strain": 72.22,
+   "rmsd": 2.13,
+   "code": "1o3f_1o3f_1bzc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.41,
+   "e_min": 67.58,
+   "e_strain": 29.84,
+   "rmsd": 0.92,
+   "code": "1o3f_1o3f_4pcs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.47,
+   "e_min": 17.89,
+   "e_strain": 43.57,
+   "rmsd": 0.92,
+   "code": "1o3f_1o3f_3g0w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 193.01,
+   "e_min": 69.78,
+   "e_strain": 123.22,
+   "rmsd": 2.83,
+   "code": "1o3f_1o3f_3myg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -18.79,
+   "e_min": -40.09,
+   "e_strain": 21.29,
+   "rmsd": 1.42,
+   "code": "1o3f_1o3f_4djv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 84.07,
+   "e_min": 55.84,
+   "e_strain": 28.23,
+   "rmsd": 0.27,
+   "code": "1o3f_1o3f_4f09",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 36.87,
+   "e_min": 4.33,
+   "e_strain": 32.54,
+   "rmsd": 1.68,
+   "code": "1o3f_1o3f_3f3a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 102.65,
+   "e_min": 41.32,
+   "e_strain": 61.33,
+   "rmsd": 0.96,
+   "code": "1o3f_1o3f_4eo8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 181.42,
+   "e_min": 15.7,
+   "e_strain": 165.72,
+   "rmsd": 2.27,
+   "code": "1o3f_1o3f_2y5h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 212.26,
+   "e_min": 66.26,
+   "e_strain": 146.0,
+   "rmsd": 0.79,
+   "code": "1o3f_1o3f_2iwx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.25,
+   "e_min": 9.05,
+   "e_strain": 91.21,
+   "rmsd": 2.08,
+   "code": "1o3f_1o3f_1o0h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 138.92,
+   "e_min": 59.96,
+   "e_strain": 78.96,
+   "rmsd": 1.2,
+   "code": "1o3f_1o3f_2zb1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 224.11,
+   "e_min": 166.25,
+   "e_strain": 57.86,
+   "rmsd": 1.73,
+   "code": "1o3f_1o3f_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 96.22,
+   "e_min": 68.36,
+   "e_strain": 27.85,
+   "rmsd": 0.56,
+   "code": "1o3f_1o3f_1ydr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 41.58,
+   "e_min": 7.77,
+   "e_strain": 33.81,
+   "rmsd": 1.14,
+   "code": "1o3f_1o3f_3g2z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.64,
+   "e_min": 68.4,
+   "e_strain": 17.24,
+   "rmsd": 0.75,
+   "code": "1o3f_1o3f_3bgz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -73.4,
+   "e_min": -135.77,
+   "e_strain": 62.37,
+   "rmsd": 1.04,
+   "code": "1o3f_1o3f_3rr4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 99.67,
+   "e_min": 70.03,
+   "e_strain": 29.63,
+   "rmsd": 1.17,
+   "code": "1o3f_1o3f_2wn9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 294.92,
+   "e_min": 92.4,
+   "e_strain": 202.52,
+   "rmsd": 1.15,
+   "code": "1o3f_1o3f_2w66",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 29.17,
+   "e_min": -0.04,
+   "e_strain": 29.21,
+   "rmsd": 0.43,
+   "code": "1o3f_1o3f_3l7b",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.08,
+   "e_min": 43.93,
+   "e_strain": 41.15,
+   "rmsd": 1.44,
+   "code": "1o3f_1o3f_4de3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 168.38,
+   "e_min": 87.42,
+   "e_strain": 80.96,
+   "rmsd": 2.39,
+   "code": "1o3f_1o3f_3oe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 146.82,
+   "e_min": 85.23,
+   "e_strain": 61.59,
+   "rmsd": 0.57,
+   "code": "1o3f_1o3f_3ozt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.64,
+   "e_min": 44.49,
+   "e_strain": 121.15,
+   "rmsd": 1.16,
+   "code": "1o3f_1o3f_3gbb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 60.89,
+   "e_min": 15.31,
+   "e_strain": 45.58,
+   "rmsd": 1.28,
+   "code": "1o3f_1o3f_4x6p",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 102.23,
+   "e_min": 65.12,
+   "e_strain": 37.11,
+   "rmsd": 0.73,
+   "code": "1o3f_1o3f_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.55,
+   "e_min": 50.36,
+   "e_strain": 15.19,
+   "rmsd": 0.11,
+   "code": "1o3f_1o3f_4kzu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 62.2,
+   "e_min": 9.82,
+   "e_strain": 52.38,
+   "rmsd": 1.27,
+   "code": "1o3f_1o3f_1q8t",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.48,
+   "e_min": 68.75,
+   "e_strain": 31.72,
+   "rmsd": 0.51,
+   "code": "1o3f_1o3f_4mgd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 212.85,
+   "e_min": 148.7,
+   "e_strain": 64.15,
+   "rmsd": 2.8,
+   "code": "1o3f_1o3f_3ozs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 80.67,
+   "e_min": 39.11,
+   "e_strain": 41.56,
+   "rmsd": 0.51,
+   "code": "1o3f_1o3f_1q8u",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 140.46,
+   "e_min": 100.93,
+   "e_strain": 39.53,
+   "rmsd": 1.03,
+   "code": "1o3f_1o3f_3ui7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.02,
+   "e_min": 27.41,
+   "e_strain": 37.6,
+   "rmsd": 0.54,
+   "code": "1o3f_1o3f_2vvn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 22.48,
+   "e_min": -35.21,
+   "e_strain": 57.69,
+   "rmsd": 1.47,
+   "code": "1o3f_1o3f_4cig",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 64.65,
+   "e_min": 8.82,
+   "e_strain": 55.82,
+   "rmsd": 1.16,
+   "code": "1o3f_1o3f_1yc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -62.93,
+   "e_min": -123.96,
+   "e_strain": 61.03,
+   "rmsd": 2.03,
+   "code": "1u1b_3dxg",
+   "kind": "active"
+  },
+  {
+   "e_pose": 63.57,
+   "e_min": -10.86,
+   "e_strain": 74.43,
+   "rmsd": 1.78,
+   "code": "1u1b_3d6q",
+   "kind": "active"
+  },
+  {
+   "e_pose": 150.2,
+   "e_min": -136.12,
+   "e_strain": 286.32,
+   "rmsd": 1.56,
+   "code": "1u1b_1w4o",
+   "kind": "active"
+  },
+  {
+   "e_pose": 103.17,
+   "e_min": 8.79,
+   "e_strain": 94.38,
+   "rmsd": 1.56,
+   "code": "1u1b_1o0h",
+   "kind": "active"
+  },
+  {
+   "e_pose": 131.09,
+   "e_min": 60.73,
+   "e_strain": 70.36,
+   "rmsd": 0.96,
+   "code": "1u1b_1u1b_4w9h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 103.74,
+   "e_min": 60.86,
+   "e_strain": 42.88,
+   "rmsd": 1.98,
+   "code": "1u1b_1u1b_1nc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.91,
+   "e_min": 36.72,
+   "e_strain": 25.18,
+   "rmsd": 0.34,
+   "code": "1u1b_1u1b_2pog",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 62.47,
+   "e_min": 43.91,
+   "e_strain": 18.56,
+   "rmsd": 0.94,
+   "code": "1u1b_1u1b_3fcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 213.0,
+   "e_min": 155.11,
+   "e_strain": 57.89,
+   "rmsd": 2.93,
+   "code": "1u1b_1u1b_3ozs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 139.87,
+   "e_min": 22.45,
+   "e_strain": 117.41,
+   "rmsd": 1.82,
+   "code": "1u1b_1u1b_3fv1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 142.32,
+   "e_min": 95.53,
+   "e_strain": 46.79,
+   "rmsd": 1.22,
+   "code": "1u1b_1u1b_2j78",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -3.18,
+   "e_min": -37.51,
+   "e_strain": 34.33,
+   "rmsd": 0.98,
+   "code": "1u1b_1u1b_4djv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 3.21,
+   "e_min": -75.76,
+   "e_strain": 78.97,
+   "rmsd": 1.32,
+   "code": "1u1b_1u1b_3qgy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 220.29,
+   "e_min": 33.61,
+   "e_strain": 186.67,
+   "rmsd": 1.64,
+   "code": "1u1b_1u1b",
+   "kind": "active"
+  },
+  {
+   "e_pose": 218.02,
+   "e_min": 127.13,
+   "e_strain": 90.89,
+   "rmsd": 1.39,
+   "code": "1u1b_1u1b_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 95.01,
+   "e_min": 68.44,
+   "e_strain": 26.56,
+   "rmsd": 0.62,
+   "code": "1u1b_1u1b_4mgd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.57,
+   "e_min": -18.41,
+   "e_strain": 67.98,
+   "rmsd": 0.83,
+   "code": "1u1b_1u1b_4dld",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -8.79,
+   "e_min": -61.57,
+   "e_strain": 52.78,
+   "rmsd": 0.76,
+   "code": "1u1b_1u1b_5c28",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 37.6,
+   "e_min": 14.19,
+   "e_strain": 23.41,
+   "rmsd": 0.87,
+   "code": "1u1b_1u1b_3f3c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 56.79,
+   "e_min": -5.18,
+   "e_strain": 61.97,
+   "rmsd": 1.04,
+   "code": "1u1b_1u1b_1p1n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -126.65,
+   "e_min": -140.15,
+   "e_strain": 13.5,
+   "rmsd": 0.31,
+   "code": "1u1b_1u1b_4u4s",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 23.35,
+   "e_min": -29.07,
+   "e_strain": 52.42,
+   "rmsd": 2.13,
+   "code": "1u1b_1u1b_3up2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 265.82,
+   "e_min": 78.42,
+   "e_strain": 187.4,
+   "rmsd": 1.65,
+   "code": "1u1b_1u1b_2yge",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 77.56,
+   "e_min": -52.42,
+   "e_strain": 129.99,
+   "rmsd": 1.7,
+   "code": "1u1b_1u1b_1a30",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 116.94,
+   "e_min": 92.16,
+   "e_strain": 24.78,
+   "rmsd": 0.63,
+   "code": "1u1b_1u1b_3u5j",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 38.85,
+   "e_min": 30.65,
+   "e_strain": 8.21,
+   "rmsd": 0.25,
+   "code": "1u1b_1u1b_1uto",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.25,
+   "e_min": 50.73,
+   "e_strain": 55.52,
+   "rmsd": 1.2,
+   "code": "1u1b_1u1b_4de2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 162.09,
+   "e_min": 108.34,
+   "e_strain": 53.75,
+   "rmsd": 1.25,
+   "code": "1u1b_1u1b_5dwr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 118.82,
+   "e_min": 46.94,
+   "e_strain": 71.87,
+   "rmsd": 1.46,
+   "code": "1u1b_1u1b_4w9c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 44.86,
+   "e_min": -14.84,
+   "e_strain": 59.71,
+   "rmsd": 0.89,
+   "code": "1u1b_1u1b_3kgp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 70.66,
+   "e_min": 45.06,
+   "e_strain": 25.6,
+   "rmsd": 0.8,
+   "code": "1u1b_1u1b_2qe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.73,
+   "e_min": 64.89,
+   "e_strain": 41.84,
+   "rmsd": 2.94,
+   "code": "1u1b_1u1b_3mss",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -92.16,
+   "e_min": -120.34,
+   "e_strain": 28.18,
+   "rmsd": 0.99,
+   "code": "1u1b_1u1b_3aru",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 157.7,
+   "e_min": 93.05,
+   "e_strain": 64.65,
+   "rmsd": 2.9,
+   "code": "1u1b_1u1b_3ozt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 101.54,
+   "e_min": 26.82,
+   "e_strain": 74.72,
+   "rmsd": 1.63,
+   "code": "1u1b_1u1b_2xbv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 78.89,
+   "e_min": 52.21,
+   "e_strain": 26.68,
+   "rmsd": 0.73,
+   "code": "1u1b_1u1b_3r88",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -54.57,
+   "e_min": -74.08,
+   "e_strain": 19.52,
+   "rmsd": 1.66,
+   "code": "1u1b_1u1b_2weg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 108.52,
+   "e_min": 39.64,
+   "e_strain": 68.89,
+   "rmsd": 0.98,
+   "code": "1u1b_1u1b_3gbb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.66,
+   "e_min": 64.57,
+   "e_strain": 27.09,
+   "rmsd": 0.9,
+   "code": "1u1b_1u1b_2cbv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 184.78,
+   "e_min": 92.13,
+   "e_strain": 92.65,
+   "rmsd": 0.46,
+   "code": "1u1b_1u1b_3arq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.88,
+   "e_min": 48.53,
+   "e_strain": 117.34,
+   "rmsd": 0.56,
+   "code": "1u1b_1u1b_4kz6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.02,
+   "e_min": 7.94,
+   "e_strain": 51.08,
+   "rmsd": 1.12,
+   "code": "1u1b_1u1b_4ih5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 155.13,
+   "e_min": 67.5,
+   "e_strain": 87.63,
+   "rmsd": 1.05,
+   "code": "1u1b_1u1b_3b1m",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.31,
+   "e_min": 4.35,
+   "e_strain": 86.96,
+   "rmsd": 1.61,
+   "code": "1u1b_1u1b_4rfm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 120.64,
+   "e_min": 2.78,
+   "e_strain": 117.86,
+   "rmsd": 1.3,
+   "code": "1u1b_1u1b_3ueu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.17,
+   "e_min": 55.84,
+   "e_strain": 36.33,
+   "rmsd": 0.33,
+   "code": "1u1b_1u1b_4f09",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 113.24,
+   "e_min": 1.97,
+   "e_strain": 111.27,
+   "rmsd": 1.07,
+   "code": "1u1b_1u1b_1z9g",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -1.47,
+   "e_min": -51.15,
+   "e_strain": 49.68,
+   "rmsd": 0.88,
+   "code": "1u1b_1u1b_3lka",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 99.02,
+   "e_min": 14.18,
+   "e_strain": 84.83,
+   "rmsd": 1.23,
+   "code": "1u1b_1u1b_3gr2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 160.61,
+   "e_min": 68.93,
+   "e_strain": 91.69,
+   "rmsd": 1.77,
+   "code": "1u1b_1u1b_2wn9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.4,
+   "e_min": -3.77,
+   "e_strain": 56.17,
+   "rmsd": 1.45,
+   "code": "1u1b_1u1b_4jxs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 45.52,
+   "e_min": 25.07,
+   "e_strain": 20.45,
+   "rmsd": 0.45,
+   "code": "1u1b_1u1b_3g31",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 151.86,
+   "e_min": 101.6,
+   "e_strain": 50.26,
+   "rmsd": 1.03,
+   "code": "1u1b_1u1b_4ciw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 86.04,
+   "e_min": 50.33,
+   "e_strain": 35.72,
+   "rmsd": 0.71,
+   "code": "1u1b_1u1b_4owm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.34,
+   "e_min": 39.12,
+   "e_strain": 46.23,
+   "rmsd": 0.95,
+   "code": "1u1b_1u1b_4gfm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.67,
+   "e_min": -0.15,
+   "e_strain": 68.82,
+   "rmsd": 1.29,
+   "code": "1u1b_1u1b_2wbg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 188.28,
+   "e_min": 127.12,
+   "e_strain": 61.16,
+   "rmsd": 2.62,
+   "code": "1u1b_1u1b_2hb1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 345.83,
+   "e_min": 111.44,
+   "e_strain": 234.39,
+   "rmsd": 2.2,
+   "code": "1u1b_1u1b_3pww",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 134.54,
+   "e_min": 87.04,
+   "e_strain": 47.5,
+   "rmsd": 1.16,
+   "code": "1u1b_1u1b_3b65",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -12.17,
+   "e_min": -36.28,
+   "e_strain": 24.1,
+   "rmsd": 0.39,
+   "code": "1u1b_1u1b_3wtj",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 442.04,
+   "e_min": 274.92,
+   "e_strain": 167.12,
+   "rmsd": 2.17,
+   "code": "1u1b_1u1b_3kwa",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 73.93,
+   "e_min": -17.69,
+   "e_strain": 91.62,
+   "rmsd": 1.73,
+   "code": "1u1b_1u1b_3ivg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 169.97,
+   "e_min": 102.59,
+   "e_strain": 67.38,
+   "rmsd": 1.67,
+   "code": "1u1b_1u1b_2xb8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 32.82,
+   "e_min": 0.76,
+   "e_strain": 32.07,
+   "rmsd": 0.85,
+   "code": "1u1b_1u1b_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 156.15,
+   "e_min": 96.68,
+   "e_strain": 59.46,
+   "rmsd": 1.94,
+   "code": "1u1b_1u1b_3oe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 130.1,
+   "e_min": 61.51,
+   "e_strain": 68.59,
+   "rmsd": 4.47,
+   "code": "1u1b_1u1b_4ty7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 285.32,
+   "e_min": -25.95,
+   "e_strain": 311.26,
+   "rmsd": 3.01,
+   "code": "1u1b_1u1b_3bv9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 120.47,
+   "e_min": 53.3,
+   "e_strain": 67.18,
+   "rmsd": 0.99,
+   "code": "1u1b_1u1b_2iwx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 87.07,
+   "e_min": -28.33,
+   "e_strain": 115.4,
+   "rmsd": 1.88,
+   "code": "1u1b_1u1b_4qd6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 227.33,
+   "e_min": 64.3,
+   "e_strain": 163.03,
+   "rmsd": 2.0,
+   "code": "1u1b_1u1b_3dx2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 11.8,
+   "e_min": -38.28,
+   "e_strain": 50.08,
+   "rmsd": 0.8,
+   "code": "1u1b_1u1b_3zdg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -7.58,
+   "e_min": -20.54,
+   "e_strain": 12.96,
+   "rmsd": 0.32,
+   "code": "1u1b_1u1b_4cr9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 81.92,
+   "e_min": -44.95,
+   "e_strain": 126.87,
+   "rmsd": 3.93,
+   "code": "1u1b_1u1b_3prs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 143.44,
+   "e_min": 100.51,
+   "e_strain": 42.94,
+   "rmsd": 1.0,
+   "code": "1u1b_1u1b_3u8n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 135.83,
+   "e_min": 62.21,
+   "e_strain": 73.63,
+   "rmsd": 1.37,
+   "code": "1u1b_1u1b_1z95",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 142.1,
+   "e_min": 78.03,
+   "e_strain": 64.07,
+   "rmsd": 1.98,
+   "code": "1u1b_1u1b_3oe5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 178.8,
+   "e_min": 104.47,
+   "e_strain": 74.33,
+   "rmsd": 1.22,
+   "code": "1u1b_1u1b_2w66",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 26.59,
+   "e_min": -6.57,
+   "e_strain": 33.16,
+   "rmsd": 1.37,
+   "code": "1u1b_1u1b_3f3d",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 30.52,
+   "e_min": -6.02,
+   "e_strain": 36.53,
+   "rmsd": 1.19,
+   "code": "1u1b_1u1b_4m0y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 52.23,
+   "e_min": 39.96,
+   "e_strain": 12.27,
+   "rmsd": 0.46,
+   "code": "1u1b_1u1b_4kzq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 192.42,
+   "e_min": 97.58,
+   "e_strain": 94.84,
+   "rmsd": 1.31,
+   "code": "1u1b_1u1b_3n86",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 17.41,
+   "e_min": -23.48,
+   "e_strain": 40.89,
+   "rmsd": 1.58,
+   "code": "1u1b_1u1b_1p1q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 72.0,
+   "e_min": 6.4,
+   "e_strain": 65.61,
+   "rmsd": 1.46,
+   "code": "1u1b_1u1b_3uev",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 172.06,
+   "e_min": 121.17,
+   "e_strain": 50.88,
+   "rmsd": 0.88,
+   "code": "1u1b_1u1b_2xii",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 51.44,
+   "e_min": 33.97,
+   "e_strain": 17.46,
+   "rmsd": 0.57,
+   "code": "1u1b_1u1b_4ddk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.92,
+   "e_min": 34.41,
+   "e_strain": 57.52,
+   "rmsd": 1.24,
+   "code": "1u1b_1u1b_2wtv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 234.73,
+   "e_min": 137.8,
+   "e_strain": 96.93,
+   "rmsd": 1.74,
+   "code": "1u1b_1u1b_2qbp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 144.56,
+   "e_min": 98.98,
+   "e_strain": 45.58,
+   "rmsd": 0.64,
+   "code": "1u1b_1u1b_2p15",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 150.26,
+   "e_min": -136.12,
+   "e_strain": 286.38,
+   "rmsd": 1.54,
+   "code": "1u1b_1u1b_1w4o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 145.24,
+   "e_min": 104.0,
+   "e_strain": 41.24,
+   "rmsd": 1.16,
+   "code": "1u1b_1u1b_2cet",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 242.78,
+   "e_min": 166.25,
+   "e_strain": 76.52,
+   "rmsd": 2.95,
+   "code": "1u1b_1u1b_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 40.28,
+   "e_min": -6.51,
+   "e_strain": 46.79,
+   "rmsd": 1.47,
+   "code": "1u1b_1u1b_4cra",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 35.19,
+   "e_min": -4.7,
+   "e_strain": 39.89,
+   "rmsd": 0.76,
+   "code": "1u1b_1u1b_3l7b",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 66.33,
+   "e_min": 23.1,
+   "e_strain": 43.24,
+   "rmsd": 0.39,
+   "code": "1u1b_1u1b_3ary",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 163.5,
+   "e_min": 101.08,
+   "e_strain": 62.42,
+   "rmsd": 0.57,
+   "code": "1u1b_1u1b_3n7a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -102.31,
+   "e_min": -139.71,
+   "e_strain": 37.4,
+   "rmsd": 0.84,
+   "code": "2al5_4u4s",
+   "kind": "active"
+  },
+  {
+   "e_pose": -1.98,
+   "e_min": -38.21,
+   "e_strain": 36.23,
+   "rmsd": 0.58,
+   "code": "2al5_1p1q",
+   "kind": "active"
+  },
+  {
+   "e_pose": -74.97,
+   "e_min": -101.56,
+   "e_strain": 26.59,
+   "rmsd": 0.49,
+   "code": "2al5_1syi",
+   "kind": "active"
+  },
+  {
+   "e_pose": 48.38,
+   "e_min": -73.77,
+   "e_strain": 122.14,
+   "rmsd": 1.81,
+   "code": "1u1b_1u1b_3coz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -34.42,
+   "e_min": -75.22,
+   "e_strain": 40.79,
+   "rmsd": 2.07,
+   "code": "2al5_2al5",
+   "kind": "active"
+  },
+  {
+   "e_pose": 75.29,
+   "e_min": -5.18,
+   "e_strain": 80.47,
+   "rmsd": 2.05,
+   "code": "2al5_1p1n",
+   "kind": "active"
+  },
+  {
+   "e_pose": 144.35,
+   "e_min": 107.9,
+   "e_strain": 36.45,
+   "rmsd": 1.68,
+   "code": "2al5_2al5_3acw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 18.99,
+   "e_min": 2.58,
+   "e_strain": 16.41,
+   "rmsd": 0.82,
+   "code": "2al5_2al5_4k77",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 42.24,
+   "e_min": -9.58,
+   "e_strain": 51.82,
+   "rmsd": 2.03,
+   "code": "2al5_2al5_3uo4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 141.31,
+   "e_min": 67.31,
+   "e_strain": 74.0,
+   "rmsd": 1.49,
+   "code": "2al5_2al5_3e92",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -52.42,
+   "e_min": -74.62,
+   "e_strain": 22.2,
+   "rmsd": 1.55,
+   "code": "2al5_2al5_2weg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 350.34,
+   "e_min": 286.3,
+   "e_strain": 64.04,
+   "rmsd": 1.03,
+   "code": "2al5_2al5_1bzc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 54.52,
+   "e_min": -40.13,
+   "e_strain": 94.65,
+   "rmsd": 3.54,
+   "code": "1u1b_1u1b_1g2k",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 74.52,
+   "e_min": 44.93,
+   "e_strain": 29.59,
+   "rmsd": 0.83,
+   "code": "2al5_2al5_4ddh",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.73,
+   "e_min": 68.4,
+   "e_strain": 17.33,
+   "rmsd": 0.38,
+   "code": "2al5_2al5_3bgz",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 233.73,
+   "e_min": 55.41,
+   "e_strain": 178.32,
+   "rmsd": 0.85,
+   "code": "2al5_2al5_2iwx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 99.38,
+   "e_min": 67.02,
+   "e_strain": 32.37,
+   "rmsd": 0.46,
+   "code": "2al5_2al5_4pcs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 122.25,
+   "e_min": 72.49,
+   "e_strain": 49.76,
+   "rmsd": 1.35,
+   "code": "2al5_2al5_2yfe",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 187.18,
+   "e_min": 131.63,
+   "e_strain": 55.55,
+   "rmsd": 1.57,
+   "code": "2al5_2al5_4gkm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 47.26,
+   "e_min": -31.12,
+   "e_strain": 78.38,
+   "rmsd": 1.88,
+   "code": "2al5_2al5_3zso",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 63.19,
+   "e_min": 18.19,
+   "e_strain": 45.0,
+   "rmsd": 0.85,
+   "code": "2al5_2al5_3ehy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -60.71,
+   "e_min": -92.12,
+   "e_strain": 31.41,
+   "rmsd": 1.71,
+   "code": "2al5_2al5_1pxn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 21.85,
+   "e_min": -49.55,
+   "e_strain": 71.41,
+   "rmsd": 1.27,
+   "code": "2al5_2al5_4f3c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 229.18,
+   "e_min": 165.98,
+   "e_strain": 63.2,
+   "rmsd": 3.24,
+   "code": "2al5_2al5_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -104.11,
+   "e_min": -139.71,
+   "e_strain": 35.6,
+   "rmsd": 0.81,
+   "code": "2al5_2al5_4u4s",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 89.63,
+   "e_min": 63.67,
+   "e_strain": 25.96,
+   "rmsd": 0.23,
+   "code": "2al5_2al5_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 220.52,
+   "e_min": 93.41,
+   "e_strain": 127.11,
+   "rmsd": 1.83,
+   "code": "2al5_2al5_3n86",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 19.86,
+   "e_min": -4.63,
+   "e_strain": 24.49,
+   "rmsd": 1.0,
+   "code": "2al5_2al5_4lzs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 50.69,
+   "e_min": 33.97,
+   "e_strain": 16.72,
+   "rmsd": 0.46,
+   "code": "2al5_2al5_4ddk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 115.45,
+   "e_min": 26.33,
+   "e_strain": 89.12,
+   "rmsd": 1.18,
+   "code": "2al5_2al5_4eky",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 118.97,
+   "e_min": 76.65,
+   "e_strain": 42.32,
+   "rmsd": 1.22,
+   "code": "2al5_2al5_4ivc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 20.92,
+   "e_min": -82.76,
+   "e_strain": 103.68,
+   "rmsd": 1.55,
+   "code": "2al5_2al5_4eor",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 30.71,
+   "e_min": -2.25,
+   "e_strain": 32.96,
+   "rmsd": 0.86,
+   "code": "2al5_2al5_3f3e",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 172.11,
+   "e_min": 69.03,
+   "e_strain": 103.08,
+   "rmsd": 1.0,
+   "code": "2al5_2al5_2x00",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 138.3,
+   "e_min": 89.63,
+   "e_strain": 48.68,
+   "rmsd": 0.77,
+   "code": "2al5_2al5_3ebp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.89,
+   "e_min": 44.49,
+   "e_strain": 48.4,
+   "rmsd": 1.33,
+   "code": "2al5_2al5_3gbb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 62.38,
+   "e_min": 43.91,
+   "e_strain": 18.47,
+   "rmsd": 1.13,
+   "code": "2al5_2al5_3fcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.68,
+   "e_min": 55.26,
+   "e_strain": 49.42,
+   "rmsd": 1.41,
+   "code": "2al5_2al5_5aba",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 155.13,
+   "e_min": 119.89,
+   "e_strain": 35.24,
+   "rmsd": 0.91,
+   "code": "2al5_2al5_5dwr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 178.87,
+   "e_min": 29.83,
+   "e_strain": 149.04,
+   "rmsd": 2.27,
+   "code": "2al5_2al5_2vkm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 224.05,
+   "e_min": 128.84,
+   "e_strain": 95.21,
+   "rmsd": 1.15,
+   "code": "2al5_2al5_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 254.83,
+   "e_min": 180.83,
+   "e_strain": 74.0,
+   "rmsd": 1.47,
+   "code": "2al5_2al5_2qbq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 44.48,
+   "e_min": -15.36,
+   "e_strain": 59.83,
+   "rmsd": 2.63,
+   "code": "2al5_2al5_3ryj",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 210.69,
+   "e_min": 76.97,
+   "e_strain": 133.72,
+   "rmsd": 2.48,
+   "code": "2al5_2al5_4w9i",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 88.25,
+   "e_min": 2.53,
+   "e_strain": 85.72,
+   "rmsd": 2.22,
+   "code": "2al5_2al5_2wbg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 65.81,
+   "e_min": 24.18,
+   "e_strain": 41.63,
+   "rmsd": 0.41,
+   "code": "2al5_2al5_2vvn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 184.77,
+   "e_min": 117.98,
+   "e_strain": 66.79,
+   "rmsd": 1.22,
+   "code": "2al5_2al5_2xii",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 38.56,
+   "e_min": -16.11,
+   "e_strain": 54.67,
+   "rmsd": 1.03,
+   "code": "2al5_2al5_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 204.69,
+   "e_min": 139.58,
+   "e_strain": 65.12,
+   "rmsd": 3.31,
+   "code": "2al5_2al5_2qbp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.55,
+   "e_min": 68.44,
+   "e_strain": 32.1,
+   "rmsd": 0.7,
+   "code": "2al5_2al5_4mgd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 41.99,
+   "e_min": 26.11,
+   "e_strain": 15.88,
+   "rmsd": 0.76,
+   "code": "2al5_2al5_1uto",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57477960.22,
+   "e_min": 19.63,
+   "e_strain": 57477940.59,
+   "rmsd": 5.29,
+   "code": "2al5_2al5_2vw5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 110.54,
+   "e_min": 75.67,
+   "e_strain": 34.86,
+   "rmsd": 1.16,
+   "code": "2al5_2al5_3g2n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 57.78,
+   "e_min": 9.0,
+   "e_strain": 48.78,
+   "rmsd": 1.29,
+   "code": "2al5_2al5_1y6r",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.62,
+   "e_min": 35.52,
+   "e_strain": 26.1,
+   "rmsd": 0.34,
+   "code": "2al5_2al5_2pog",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 150.42,
+   "e_min": 129.13,
+   "e_strain": 21.28,
+   "rmsd": 1.3,
+   "code": "2al5_2al5_3qqs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -97.99,
+   "e_min": -136.22,
+   "e_strain": 38.23,
+   "rmsd": 0.53,
+   "code": "2al5_2al5_3rr4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 50.98,
+   "e_min": 13.21,
+   "e_strain": 37.77,
+   "rmsd": 1.49,
+   "code": "2al5_2al5_2zy1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 63.21,
+   "e_min": 16.16,
+   "e_strain": 47.06,
+   "rmsd": 0.71,
+   "code": "2al5_2al5_1yc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 61.17,
+   "e_min": 17.53,
+   "e_strain": 43.64,
+   "rmsd": 0.42,
+   "code": "2al5_2al5_3ary",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 133.61,
+   "e_min": 62.49,
+   "e_strain": 71.12,
+   "rmsd": 0.75,
+   "code": "2al5_2al5_1nvq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -69.85,
+   "e_min": -120.36,
+   "e_strain": 50.51,
+   "rmsd": 0.86,
+   "code": "2al5_2al5_3aru",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 42.36,
+   "e_min": 25.37,
+   "e_strain": 16.99,
+   "rmsd": 0.64,
+   "code": "2al5_2al5_2xdl",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 35.84,
+   "e_min": 3.54,
+   "e_strain": 32.3,
+   "rmsd": 0.86,
+   "code": "2al5_2al5_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 118.12,
+   "e_min": 42.55,
+   "e_strain": 75.57,
+   "rmsd": 1.52,
+   "code": "2al5_2al5_1nc3",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 363.75,
+   "e_min": 137.8,
+   "e_strain": 225.96,
+   "rmsd": 1.59,
+   "code": "2al5_2al5_4ea2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 191.61,
+   "e_min": 105.52,
+   "e_strain": 86.09,
+   "rmsd": 1.69,
+   "code": "2al5_2al5_4ciw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 127.71,
+   "e_min": 31.91,
+   "e_strain": 95.8,
+   "rmsd": 2.21,
+   "code": "2al5_2al5_2fxs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 147.38,
+   "e_min": 71.96,
+   "e_strain": 75.42,
+   "rmsd": 1.12,
+   "code": "2al5_2al5_3b1m",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 154.41,
+   "e_min": 29.58,
+   "e_strain": 124.83,
+   "rmsd": 3.14,
+   "code": "2al5_2al5_4gr0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 19.99,
+   "e_min": -26.68,
+   "e_strain": 46.67,
+   "rmsd": 3.33,
+   "code": "2al5_2al5_3up2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 183.43,
+   "e_min": 23.2,
+   "e_strain": 160.23,
+   "rmsd": 1.56,
+   "code": "2al5_2al5_5tmn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 41.58,
+   "e_min": -22.57,
+   "e_strain": 64.15,
+   "rmsd": 2.4,
+   "code": "2al5_2al5_3jvr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 71.78,
+   "e_min": 51.55,
+   "e_strain": 20.23,
+   "rmsd": 1.47,
+   "code": "2al5_2al5_3r88",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 149.37,
+   "e_min": 100.93,
+   "e_strain": 48.45,
+   "rmsd": 0.44,
+   "code": "2al5_2al5_3ui7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -71.16,
+   "e_min": -122.33,
+   "e_strain": 51.17,
+   "rmsd": 1.25,
+   "code": "2al5_2al5_3dxg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.04,
+   "e_min": 32.11,
+   "e_strain": 26.92,
+   "rmsd": 0.39,
+   "code": "2al5_2al5_1bcu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 128.61,
+   "e_min": 63.08,
+   "e_strain": 65.53,
+   "rmsd": 0.58,
+   "code": "2al5_2al5_2wer",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 132.03,
+   "e_min": 60.16,
+   "e_strain": 71.87,
+   "rmsd": 2.11,
+   "code": "2al5_2al5_4w9h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.01,
+   "e_min": 5.16,
+   "e_strain": 100.85,
+   "rmsd": 1.75,
+   "code": "2al5_2al5_3uev",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 46.97,
+   "e_min": 20.96,
+   "e_strain": 26.01,
+   "rmsd": 0.45,
+   "code": "2al5_2al5_4mme",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.57,
+   "e_min": 19.34,
+   "e_strain": 40.23,
+   "rmsd": 0.62,
+   "code": "2al5_2al5_3g0w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 119.13,
+   "e_min": 2.94,
+   "e_strain": 116.19,
+   "rmsd": 2.58,
+   "code": "2al5_2al5_3ueu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 130.96,
+   "e_min": 97.19,
+   "e_strain": 33.76,
+   "rmsd": 1.32,
+   "code": "2al5_2al5_3u8n",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 33.57,
+   "e_min": 7.76,
+   "e_strain": 25.82,
+   "rmsd": 0.61,
+   "code": "2al5_2al5_3g2z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 39.46,
+   "e_min": 6.95,
+   "e_strain": 32.51,
+   "rmsd": 0.33,
+   "code": "2al5_2al5_3kr8",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 302.61,
+   "e_min": 239.05,
+   "e_strain": 63.56,
+   "rmsd": 1.36,
+   "code": "2al5_2al5_2j7h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 50.99,
+   "e_min": -2.73,
+   "e_strain": 53.72,
+   "rmsd": 2.72,
+   "code": "2al5_2al5_4jxs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 185.11,
+   "e_min": 85.06,
+   "e_strain": 100.05,
+   "rmsd": 1.27,
+   "code": "2al5_2al5_4w9l",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.42,
+   "e_min": 75.24,
+   "e_strain": 31.18,
+   "rmsd": 1.14,
+   "code": "2al5_2al5_4ivb",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 299.92,
+   "e_min": 195.55,
+   "e_strain": 104.36,
+   "rmsd": 1.31,
+   "code": "2al5_2al5_1eby",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 165.04,
+   "e_min": 47.07,
+   "e_strain": 117.97,
+   "rmsd": 0.98,
+   "code": "2al5_2al5_4kz6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 58.15,
+   "e_min": 33.35,
+   "e_strain": 24.81,
+   "rmsd": 0.44,
+   "code": "2al5_2al5_1gpk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -2.37,
+   "e_min": -61.57,
+   "e_strain": 59.2,
+   "rmsd": 0.61,
+   "code": "2al5_2al5_5c28",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 187.61,
+   "e_min": 80.9,
+   "e_strain": 106.71,
+   "rmsd": 2.39,
+   "code": "2al5_2al5_4crc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 136.5,
+   "e_min": 90.48,
+   "e_strain": 46.02,
+   "rmsd": 1.39,
+   "code": "2al5_2al5_2xj7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 198.21,
+   "e_min": 65.66,
+   "e_strain": 132.55,
+   "rmsd": 2.27,
+   "code": "2al5_2al5_3b68",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 106.85,
+   "e_min": 67.06,
+   "e_strain": 39.8,
+   "rmsd": 1.03,
+   "code": "2al5_2al5_3p5o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 47.18,
+   "e_min": 12.8,
+   "e_strain": 34.38,
+   "rmsd": 1.01,
+   "code": "2al5_2al5_3twp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.77,
+   "e_min": 1.67,
+   "e_strain": 91.1,
+   "rmsd": 1.34,
+   "code": "2cet_2wbg",
+   "kind": "active"
+  },
+  {
+   "e_pose": 199.58,
+   "e_min": 87.69,
+   "e_strain": 111.89,
+   "rmsd": 1.86,
+   "code": "2al5_2al5_3arq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 102.28,
+   "e_min": 68.0,
+   "e_strain": 34.28,
+   "rmsd": 0.57,
+   "code": "2cet_2cbv",
+   "kind": "active"
+  },
+  {
+   "e_pose": 302.92,
+   "e_min": 259.61,
+   "e_strain": 43.32,
+   "rmsd": 0.72,
+   "code": "2cet_2j7h",
+   "kind": "active"
+  },
+  {
+   "e_pose": 120.43,
+   "e_min": 95.53,
+   "e_strain": 24.9,
+   "rmsd": 0.83,
+   "code": "2cet_2j78",
+   "kind": "active"
+  },
+  {
+   "e_pose": 39.16,
+   "e_min": 17.23,
+   "e_strain": 21.93,
+   "rmsd": 0.52,
+   "code": "2cet_2cet_2xdl",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 134.2,
+   "e_min": 97.54,
+   "e_strain": 36.67,
+   "rmsd": 1.99,
+   "code": "2cet_2cet",
+   "kind": "active"
+  },
+  {
+   "e_pose": 162.46,
+   "e_min": 93.99,
+   "e_strain": 68.47,
+   "rmsd": 2.43,
+   "code": "2cet_2cet_4hge",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 204.02,
+   "e_min": 123.61,
+   "e_strain": 80.42,
+   "rmsd": 0.89,
+   "code": "2cet_2cet_2r9w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 134.08,
+   "e_min": 46.94,
+   "e_strain": 87.14,
+   "rmsd": 1.69,
+   "code": "2cet_2cet_4w9c",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -11.64,
+   "e_min": -35.53,
+   "e_strain": 23.88,
+   "rmsd": 0.65,
+   "code": "2cet_2cet_3wtj",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 108.64,
+   "e_min": 59.74,
+   "e_strain": 48.9,
+   "rmsd": 1.26,
+   "code": "2cet_2cet_5aba",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 46.98,
+   "e_min": -41.38,
+   "e_strain": 88.35,
+   "rmsd": 1.27,
+   "code": "2cet_2cet_1mq6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 83.08,
+   "e_min": 35.58,
+   "e_strain": 47.5,
+   "rmsd": 0.94,
+   "code": "2cet_2cet_4de1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 70.45,
+   "e_min": 18.69,
+   "e_strain": 51.75,
+   "rmsd": 1.15,
+   "code": "2cet_2cet_2vvn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 207.55,
+   "e_min": 101.72,
+   "e_strain": 105.83,
+   "rmsd": 1.68,
+   "code": "2cet_2cet_1z6e",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 39.2,
+   "e_min": 10.95,
+   "e_strain": 28.25,
+   "rmsd": 1.17,
+   "code": "2cet_2cet_2ymd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 337.34,
+   "e_min": 111.11,
+   "e_strain": 226.24,
+   "rmsd": 4.56,
+   "code": "2al5_2al5_3pww",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -53.9,
+   "e_min": -91.93,
+   "e_strain": 38.03,
+   "rmsd": 0.94,
+   "code": "2cet_2cet_1pxn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 67.23,
+   "e_min": 47.06,
+   "e_strain": 20.17,
+   "rmsd": 0.75,
+   "code": "2cet_2cet_3fcq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 412.28,
+   "e_min": 8.95,
+   "e_strain": 403.33,
+   "rmsd": 1.44,
+   "code": "2cet_2cet_3uex",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -129.16,
+   "e_min": -158.86,
+   "e_strain": 29.71,
+   "rmsd": 0.88,
+   "code": "2cet_2cet_3b27",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 154.18,
+   "e_min": 95.89,
+   "e_strain": 58.3,
+   "rmsd": 1.16,
+   "code": "2cet_2cet_3oe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -0.87,
+   "e_min": -50.12,
+   "e_strain": 49.25,
+   "rmsd": 1.67,
+   "code": "2cet_2cet_4f2w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 311.66,
+   "e_min": 48.64,
+   "e_strain": 263.02,
+   "rmsd": 1.46,
+   "code": "2cet_2cet_4tmn",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 285.59,
+   "e_min": 37.36,
+   "e_strain": 248.23,
+   "rmsd": 2.56,
+   "code": "2cet_2cet_4gid",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -116.38,
+   "e_min": -151.23,
+   "e_strain": 34.85,
+   "rmsd": 0.48,
+   "code": "2cet_2cet_3gc5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.84,
+   "e_min": 54.21,
+   "e_strain": 37.63,
+   "rmsd": 0.94,
+   "code": "2cet_2cet_4twp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 46.15,
+   "e_min": 4.18,
+   "e_strain": 41.97,
+   "rmsd": 1.79,
+   "code": "2cet_2cet_3f3a",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 21.76,
+   "e_min": -13.42,
+   "e_strain": 35.18,
+   "rmsd": 0.82,
+   "code": "2cet_2cet_1ydt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 59.05,
+   "e_min": 7.94,
+   "e_strain": 51.11,
+   "rmsd": 1.26,
+   "code": "2cet_2cet_4ih5",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 55.11,
+   "e_min": -9.65,
+   "e_strain": 64.77,
+   "rmsd": 2.03,
+   "code": "2cet_2cet_4cra",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 71.38,
+   "e_min": 9.82,
+   "e_strain": 61.56,
+   "rmsd": 1.09,
+   "code": "2cet_2cet_1q8t",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 58.51,
+   "e_min": 47.87,
+   "e_strain": 10.63,
+   "rmsd": 0.26,
+   "code": "2cet_2cet_3rlr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 66.97,
+   "e_min": -10.17,
+   "e_strain": 77.13,
+   "rmsd": 1.26,
+   "code": "2cet_2cet_3cj4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 313.23,
+   "e_min": 14.68,
+   "e_strain": 298.55,
+   "rmsd": 2.57,
+   "code": "2cet_2cet_1h22",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 48.74,
+   "e_min": -38.69,
+   "e_strain": 87.43,
+   "rmsd": 1.73,
+   "code": "2cet_2cet_3prs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 105.17,
+   "e_min": 7.38,
+   "e_strain": 97.79,
+   "rmsd": 1.97,
+   "code": "2cet_2cet_1o0h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 28.75,
+   "e_min": 20.11,
+   "e_strain": 8.65,
+   "rmsd": 0.19,
+   "code": "2cet_2cet_4j21",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 166.43,
+   "e_min": 47.89,
+   "e_strain": 118.54,
+   "rmsd": 1.57,
+   "code": "2cet_2cet_4kz6",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 142.41,
+   "e_min": 2.08,
+   "e_strain": 140.33,
+   "rmsd": 2.34,
+   "code": "2cet_2cet_3o9i",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 151.0,
+   "e_min": 3.98,
+   "e_strain": 147.02,
+   "rmsd": 3.28,
+   "code": "2cet_2cet_3uew",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 66.05,
+   "e_min": 33.35,
+   "e_strain": 32.71,
+   "rmsd": 0.45,
+   "code": "2cet_2cet_1gpk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 116.9,
+   "e_min": 76.79,
+   "e_strain": 40.11,
+   "rmsd": 0.75,
+   "code": "2cet_2cet_4ivc",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 70.24,
+   "e_min": 41.82,
+   "e_strain": 28.42,
+   "rmsd": 0.97,
+   "code": "2cet_2cet_2qe4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -11.73,
+   "e_min": -20.54,
+   "e_strain": 8.81,
+   "rmsd": 0.13,
+   "code": "2cet_2cet_4cr9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -43.78,
+   "e_min": -111.99,
+   "e_strain": 68.21,
+   "rmsd": 2.54,
+   "code": "2cet_2cet_2fvd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 178.94,
+   "e_min": 19.32,
+   "e_strain": 159.62,
+   "rmsd": 2.25,
+   "code": "2cet_2cet_1h23",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 221.46,
+   "e_min": 75.5,
+   "e_strain": 145.97,
+   "rmsd": 1.65,
+   "code": "2cet_2cet_3myg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 67.94,
+   "e_min": 9.45,
+   "e_strain": 58.49,
+   "rmsd": 1.62,
+   "code": "2cet_2cet_1yc1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 161.49,
+   "e_min": 70.95,
+   "e_strain": 90.54,
+   "rmsd": 1.36,
+   "code": "2cet_2cet_3dx2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 261.42,
+   "e_min": 189.05,
+   "e_strain": 72.37,
+   "rmsd": 1.78,
+   "code": "2cet_2cet_2qbq",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 80.75,
+   "e_min": 59.15,
+   "e_strain": 21.59,
+   "rmsd": 0.24,
+   "code": "2cet_2cet_1qkt",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 108.78,
+   "e_min": 69.23,
+   "e_strain": 39.55,
+   "rmsd": 1.09,
+   "code": "2cet_2cet_3p5o",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 127.35,
+   "e_min": 95.53,
+   "e_strain": 31.82,
+   "rmsd": 0.6,
+   "code": "2cet_2cet_2j78",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 32.9,
+   "e_min": -1.33,
+   "e_strain": 34.24,
+   "rmsd": 1.33,
+   "code": "2cet_2cet_3dd0",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 68.31,
+   "e_min": 50.36,
+   "e_strain": 17.95,
+   "rmsd": 0.57,
+   "code": "2cet_2cet_4kzu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 348.67,
+   "e_min": 214.59,
+   "e_strain": 134.09,
+   "rmsd": 2.36,
+   "code": "2cet_2cet_1eby",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -20.36,
+   "e_min": -59.61,
+   "e_strain": 39.25,
+   "rmsd": 2.2,
+   "code": "2cet_2cet_5c2h",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 40.4,
+   "e_min": -9.58,
+   "e_strain": 49.98,
+   "rmsd": 2.29,
+   "code": "2cet_2cet_3uo4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 131.11,
+   "e_min": 60.19,
+   "e_strain": 70.92,
+   "rmsd": 0.67,
+   "code": "2cet_2cet_2zb1",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 97.9,
+   "e_min": 63.67,
+   "e_strain": 34.23,
+   "rmsd": 0.71,
+   "code": "2cet_2cet_4e6q",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 435.96,
+   "e_min": 263.89,
+   "e_strain": 172.07,
+   "rmsd": 2.74,
+   "code": "2cet_2cet_3kwa",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 301.98,
+   "e_min": 4.48,
+   "e_strain": 297.51,
+   "rmsd": 2.05,
+   "code": "2cet_2cet_3ueu",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 67.34,
+   "e_min": 25.38,
+   "e_strain": 41.96,
+   "rmsd": 1.19,
+   "code": "2cet_2cet_3syr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 85.63,
+   "e_min": 39.13,
+   "e_strain": 46.49,
+   "rmsd": 0.94,
+   "code": "2cet_2cet_4gfm",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 128.24,
+   "e_min": 92.51,
+   "e_strain": 35.73,
+   "rmsd": 0.59,
+   "code": "2cet_2cet_4k18",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 31.48,
+   "e_min": -4.21,
+   "e_strain": 35.69,
+   "rmsd": 1.37,
+   "code": "2cet_2cet_4m0z",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 719.19,
+   "e_min": 86.45,
+   "e_strain": 632.75,
+   "rmsd": 1.64,
+   "code": "2cet_2cet_4agp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 90.72,
+   "e_min": 34.41,
+   "e_strain": 56.31,
+   "rmsd": 0.81,
+   "code": "2cet_2cet_2wtv",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 63.44,
+   "e_min": 28.78,
+   "e_strain": 34.66,
+   "rmsd": 0.43,
+   "code": "2cet_2cet_1q8u",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 217.95,
+   "e_min": 141.6,
+   "e_strain": 76.35,
+   "rmsd": 2.41,
+   "code": "2cet_2cet_3gnw",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 49.67,
+   "e_min": 33.97,
+   "e_strain": 15.7,
+   "rmsd": 0.4,
+   "code": "2cet_2cet_4ddk",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 71.34,
+   "e_min": -8.25,
+   "e_strain": 79.59,
+   "rmsd": 0.76,
+   "code": "2cet_2cet_3ivg",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 284.86,
+   "e_min": 215.57,
+   "e_strain": 69.29,
+   "rmsd": 1.64,
+   "code": "2cet_2cet_2zcr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 75.41,
+   "e_min": 44.38,
+   "e_strain": 31.03,
+   "rmsd": 0.59,
+   "code": "2cet_2cet_3ao4",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.68,
+   "e_min": 3.98,
+   "e_strain": 87.7,
+   "rmsd": 1.42,
+   "code": "2cet_2cet_4dld",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 143.56,
+   "e_min": 98.67,
+   "e_strain": 44.89,
+   "rmsd": 2.12,
+   "code": "2cet_2cet_2cet",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -14.27,
+   "e_min": -23.81,
+   "e_strain": 9.53,
+   "rmsd": 0.09,
+   "code": "2cet_2cet_3jya",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -9.36,
+   "e_min": -78.08,
+   "e_strain": 68.73,
+   "rmsd": 0.76,
+   "code": "2cet_2cet_3qgy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 197.97,
+   "e_min": 129.56,
+   "e_strain": 68.41,
+   "rmsd": 0.85,
+   "code": "2cet_2cet_3n76",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 229.33,
+   "e_min": 166.75,
+   "e_strain": 62.58,
+   "rmsd": 3.0,
+   "code": "2cet_2cet_2qbr",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -84.96,
+   "e_min": -90.32,
+   "e_strain": 5.35,
+   "rmsd": 0.23,
+   "code": "2cet_2cet_4llx",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 364.85,
+   "e_min": 115.91,
+   "e_strain": 248.94,
+   "rmsd": 2.1,
+   "code": "2cet_2cet_3pww",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 80.79,
+   "e_min": 51.44,
+   "e_strain": 29.35,
+   "rmsd": 1.8,
+   "code": "2cet_2cet_3r88",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 91.63,
+   "e_min": 70.53,
+   "e_strain": 21.1,
+   "rmsd": 0.51,
+   "code": "2cet_2cet_2wn9",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 15.2,
+   "e_min": -28.16,
+   "e_strain": 43.37,
+   "rmsd": 1.95,
+   "code": "2cet_2cet_3up2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 44.19,
+   "e_min": -14.84,
+   "e_strain": 59.03,
+   "rmsd": 0.69,
+   "code": "2cet_2cet_3kgp",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 1.44,
+   "e_min": -12.13,
+   "e_strain": 13.57,
+   "rmsd": 0.43,
+   "code": "2cet_2cet_3pyy",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": -78.03,
+   "e_min": -105.31,
+   "e_strain": 27.28,
+   "rmsd": 0.46,
+   "code": "2cet_2cet_1r5y",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 94.3,
+   "e_min": 77.27,
+   "e_strain": 17.03,
+   "rmsd": 0.82,
+   "code": "2cet_2cet_4f9w",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 104.99,
+   "e_min": 20.82,
+   "e_strain": 84.17,
+   "rmsd": 0.47,
+   "code": "2cet_2cet_2xys",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 158.38,
+   "e_min": 83.26,
+   "e_strain": 75.12,
+   "rmsd": 1.05,
+   "code": "2cet_2cet_3fv2",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 150.36,
+   "e_min": 80.17,
+   "e_strain": 70.2,
+   "rmsd": 2.2,
+   "code": "2cet_2cet_3b5r",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 115.48,
+   "e_min": 18.42,
+   "e_strain": 97.07,
+   "rmsd": 0.95,
+   "code": "2cet_2cet_4eky",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 82.24,
+   "e_min": -37.04,
+   "e_strain": 119.27,
+   "rmsd": 2.04,
+   "code": "2cet_2cet_1g2k",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 16.0,
+   "e_min": 3.15,
+   "e_strain": 12.85,
+   "rmsd": 0.71,
+   "code": "2cet_2cet_4k77",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 215.84,
+   "e_min": 157.06,
+   "e_strain": 58.78,
+   "rmsd": 1.41,
+   "code": "2cet_2cet_3ozs",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 95.32,
+   "e_min": 68.72,
+   "e_strain": 26.6,
+   "rmsd": 0.51,
+   "code": "2cet_2cet_4mgd",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 100.06,
+   "e_min": 41.56,
+   "e_strain": 58.51,
+   "rmsd": 1.32,
+   "code": "2cet_2cet_3nx7",
+   "kind": "decoy"
+  },
+  {
+   "e_pose": 92.94,
+   "e_min": 42.45,
+   "e_strain": 50.49,
+   "rmsd": 1.79,
+   "code": "2cet_2cet_2xnb",
+   "kind": "decoy"
+  }
+ ],
+ "note": "E_strain = MMFF94(口袋位姿) − MMFF94(真空极小)；越大表示内部应变越高"
+}

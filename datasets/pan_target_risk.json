@@ -1,0 +1,274 @@
+{
+ "n_library": 195,
+ "pan_target_risk": [
+  {
+   "name": "harmaline",
+   "n_targets": 7,
+   "median_pct": 0.84,
+   "top20_frac": 0.714,
+   "mean_sim": 0.126,
+   "pains": ""
+  },
+  {
+   "name": "rutaecarpine",
+   "n_targets": 7,
+   "median_pct": 0.892,
+   "top20_frac": 0.714,
+   "mean_sim": 0.149,
+   "pains": ""
+  },
+  {
+   "name": "camptothecin",
+   "n_targets": 7,
+   "median_pct": 0.866,
+   "top20_frac": 0.714,
+   "mean_sim": 0.141,
+   "pains": ""
+  }
+ ],
+ "selective": [
+  {
+   "name": "chlorogenic acid",
+   "n_targets": 7,
+   "median_pct": 0.5,
+   "top20_frac": 0.0,
+   "mean_sim": 0.114,
+   "pains": ""
+  },
+  {
+   "name": "beta-sitosterol",
+   "n_targets": 7,
+   "median_pct": 0.381,
+   "top20_frac": 0.0,
+   "mean_sim": 0.103,
+   "pains": ""
+  },
+  {
+   "name": "cucurbitacin B",
+   "n_targets": 7,
+   "median_pct": 0.34,
+   "top20_frac": 0.0,
+   "mean_sim": 0.1,
+   "pains": ""
+  },
+  {
+   "name": "glycyrrhizin",
+   "n_targets": 7,
+   "median_pct": 0.314,
+   "top20_frac": 0.0,
+   "mean_sim": 0.1,
+   "pains": ""
+  },
+  {
+   "name": "deoxyschizandrin",
+   "n_targets": 7,
+   "median_pct": 0.387,
+   "top20_frac": 0.0,
+   "mean_sim": 0.093,
+   "pains": ""
+  },
+  {
+   "name": "campesterol",
+   "n_targets": 7,
+   "median_pct": 0.304,
+   "top20_frac": 0.0,
+   "mean_sim": 0.098,
+   "pains": ""
+  },
+  {
+   "name": "theaflavin",
+   "n_targets": 7,
+   "median_pct": 0.521,
+   "top20_frac": 0.0,
+   "mean_sim": 0.11,
+   "pains": ""
+  },
+  {
+   "name": "vincristine",
+   "n_targets": 7,
+   "median_pct": 0.634,
+   "top20_frac": 0.0,
+   "mean_sim": 0.111,
+   "pains": ""
+  },
+  {
+   "name": "stigmasterol",
+   "n_targets": 7,
+   "median_pct": 0.268,
+   "top20_frac": 0.0,
+   "mean_sim": 0.092,
+   "pains": ""
+  },
+  {
+   "name": "epicatechin",
+   "n_targets": 7,
+   "median_pct": 0.443,
+   "top20_frac": 0.0,
+   "mean_sim": 0.104,
+   "pains": ""
+  },
+  {
+   "name": "catechin",
+   "n_targets": 7,
+   "median_pct": 0.438,
+   "top20_frac": 0.0,
+   "mean_sim": 0.104,
+   "pains": ""
+  },
+  {
+   "name": "palmatine",
+   "n_targets": 7,
+   "median_pct": 0.263,
+   "top20_frac": 0.0,
+   "mean_sim": 0.09,
+   "pains": ""
+  },
+  {
+   "name": "andrographolide",
+   "n_targets": 7,
+   "median_pct": 0.521,
+   "top20_frac": 0.0,
+   "mean_sim": 0.108,
+   "pains": ""
+  },
+  {
+   "name": "diosgenin",
+   "n_targets": 7,
+   "median_pct": 0.412,
+   "top20_frac": 0.0,
+   "mean_sim": 0.097,
+   "pains": ""
+  },
+  {
+   "name": "isoeugenol",
+   "n_targets": 7,
+   "median_pct": 0.541,
+   "top20_frac": 0.0,
+   "mean_sim": 0.109,
+   "pains": ""
+  },
+  {
+   "name": "isopsoralen",
+   "n_targets": 7,
+   "median_pct": 0.32,
+   "top20_frac": 0.0,
+   "mean_sim": 0.092,
+   "pains": ""
+  },
+  {
+   "name": "jatrorrhizine",
+   "n_targets": 7,
+   "median_pct": 0.402,
+   "top20_frac": 0.0,
+   "mean_sim": 0.095,
+   "pains": ""
+  },
+  {
+   "name": "ginkgolide B",
+   "n_targets": 7,
+   "median_pct": 0.495,
+   "top20_frac": 0.0,
+   "mean_sim": 0.103,
+   "pains": ""
+  },
+  {
+   "name": "imperatorin",
+   "n_targets": 7,
+   "median_pct": 0.634,
+   "top20_frac": 0.0,
+   "mean_sim": 0.117,
+   "pains": ""
+  },
+  {
+   "name": "vinblastine",
+   "n_targets": 7,
+   "median_pct": 0.567,
+   "top20_frac": 0.0,
+   "mean_sim": 0.11,
+   "pains": ""
+  },
+  {
+   "name": "umbelliferone",
+   "n_targets": 7,
+   "median_pct": 0.515,
+   "top20_frac": 0.0,
+   "mean_sim": 0.108,
+   "pains": ""
+  },
+  {
+   "name": "punicalagin",
+   "n_targets": 7,
+   "median_pct": 0.515,
+   "top20_frac": 0.0,
+   "mean_sim": 0.106,
+   "pains": ""
+  },
+  {
+   "name": "ursolic acid",
+   "n_targets": 7,
+   "median_pct": 0.392,
+   "top20_frac": 0.0,
+   "mean_sim": 0.101,
+   "pains": ""
+  },
+  {
+   "name": "procyanidin B2",
+   "n_targets": 7,
+   "median_pct": 0.392,
+   "top20_frac": 0.0,
+   "mean_sim": 0.097,
+   "pains": ""
+  },
+  {
+   "name": "apigenin",
+   "n_targets": 7,
+   "median_pct": 0.376,
+   "top20_frac": 0.0,
+   "mean_sim": 0.103,
+   "pains": ""
+  },
+  {
+   "name": "psoralen",
+   "n_targets": 7,
+   "median_pct": 0.325,
+   "top20_frac": 0.0,
+   "mean_sim": 0.094,
+   "pains": ""
+  },
+  {
+   "name": "luteolin",
+   "n_targets": 7,
+   "median_pct": 0.299,
+   "top20_frac": 0.0,
+   "mean_sim": 0.1,
+   "pains": ""
+  },
+  {
+   "name": "p-coumaric acid",
+   "n_targets": 7,
+   "median_pct": 0.392,
+   "top20_frac": 0.0,
+   "mean_sim": 0.103,
+   "pains": ""
+  },
+  {
+   "name": "coptisine",
+   "n_targets": 7,
+   "median_pct": 0.139,
+   "top20_frac": 0.0,
+   "mean_sim": 0.079,
+   "pains": ""
+  },
+  {
+   "name": "menthol",
+   "n_targets": 7,
+   "median_pct": 0.227,
+   "top20_frac": 0.0,
+   "mean_sim": 0.087,
+   "pains": ""
+  }
+ ],
+ "pains_rate_pan": 0.0,
+ "pains_rate_selective": 0.0,
+ "pains_rate_all": 0.0
+}

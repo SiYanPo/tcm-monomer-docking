@@ -1,0 +1,229 @@
+{
+ "baseline_full_library": {
+  "n": 190,
+  "auc": 0.876,
+  "ef5": 9.5,
+  "internal_sim_median": 0.0909,
+  "n_categories": 43
+ },
+ "category_distribution": {
+  "alkaloid": 36,
+  "phenolic_acid": 10,
+  "sesquiterpene_lactone": 9,
+  "monoterpene": 8,
+  "phenylpropanoid": 8,
+  "triterpene_saponin": 8,
+  "triterpene": 8,
+  "lignan": 7,
+  "catechin": 7,
+  "flavonol": 6,
+  "anthraquinone": 5,
+  "flavone_glycoside": 5,
+  "coumarin": 5,
+  "isoflavone": 5,
+  "flavonol_glycoside": 5,
+  "flavone": 4,
+  "iridoid": 4,
+  "sesquiterpene": 4,
+  "phytosterol": 4,
+  "phenolic_glycoside": 4,
+  "naphthoquinone": 3,
+  "diterpene_quinone": 3,
+  "furanocoumarin": 3,
+  "monoterpene_glycoside": 2,
+  "biflavone": 2,
+  "diterpene_lactone": 2,
+  "coumarin_glycoside": 2,
+  "flavanone": 2,
+  "neolignan": 2,
+  "stilbene": 2,
+  "flavonolignan": 2,
+  "withanolide": 2,
+  "tannin": 1,
+  "phytosterol_glycoside": 1,
+  "steroidal_saponin": 1,
+  "steroidal_sapogenin": 1,
+  "lignan_glycoside": 1,
+  "flavanone_glycoside": 1,
+  "phenolic_ketone": 1,
+  "proanthocyanidin": 1,
+  "anthraquinone_glycoside": 1,
+  "phenylpropanoid_glycoside": 1,
+  "benzoquinone": 1
+ },
+ "flavonoid_share": 0.174,
+ "flavonoid_share_note": "回答审稿人：库中黄酮类占比 17.4%；若该比例过高，'ECFP4 识别黄酮'的结论部分来自选库偏差",
+ "sampling": {
+  "per_class": 3,
+  "reps": 20,
+  "forced_positives": [
+   "quercetin",
+   "luteolin",
+   "resveratrol",
+   "egcg",
+   "emodin",
+   "apigenin",
+   "kaempferol",
+   "genistein"
+  ]
+ },
+ "reps": [
+  {
+   "n": 98,
+   "auc": 0.8632,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1071,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8493,
+   "ef5": 4.9,
+   "internal_sim_median": 0.1038,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8743,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1039,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8576,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1029,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8785,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1071,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8632,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1039,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8674,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1047,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8674,
+   "ef5": 9.8,
+   "internal_sim_median": 0.102,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.859,
+   "ef5": 7.35,
+   "internal_sim_median": 0.1039,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8771,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1039,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.859,
+   "ef5": 7.35,
+   "internal_sim_median": 0.1053,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8771,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1042,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8618,
+   "ef5": 7.35,
+   "internal_sim_median": 0.1096,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8562,
+   "ef5": 7.35,
+   "internal_sim_median": 0.1029,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8674,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1053,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8826,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1061,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8688,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1111,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8646,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1023,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.8729,
+   "ef5": 9.8,
+   "internal_sim_median": 0.1038,
+   "n_categories": 43
+  },
+  {
+   "n": 98,
+   "auc": 0.859,
+   "ef5": 7.35,
+   "internal_sim_median": 0.1026,
+   "n_categories": 43
+  }
+ ],
+ "summary": {
+  "n_mean": 98.0,
+  "auc_mean": 0.8663,
+  "auc_sd": 0.0087,
+  "auc_min": 0.8493,
+  "ef5_mean": 8.943,
+  "ef5_sd": 1.439,
+  "internal_sim_mean": 0.1048
+ },
+ "delta_auc_vs_full": 0.0097,
+ "verdict": "ROBUST",
+ "verdict_text": "分层抽样后 AUC 0.866（全库 0.876，Δ=+0.010）：结论不依赖热点分子，selection bias 影响 <0.10。",
+ "caveat": "分层抽样强制保留 8 阳性，故本检验只回答'非阳性部分构成'的影响；'阳性只有 8 个'的不确定性由 bootstrap CI 回答（两者不可互相替代）。Butina 去冗余在子集上会使簇数下降，此处只报 ECFP4 排序指标，不混入簇中心选择效应。",
+ "butina_on_subset": {
+  "n": 132,
+  "n_clusters": 91
+ }
+}

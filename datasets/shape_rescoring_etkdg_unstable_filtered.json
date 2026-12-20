@@ -1,0 +1,45 @@
+{
+ "per_target": {
+  "1e66": {
+   "shape_auc": 0.952,
+   "vina_auc": 0.831,
+   "n": 92
+  },
+  "1mq6": {
+   "shape_auc": 0.772,
+   "vina_auc": 0.711,
+   "n": 94
+  },
+  "1nvq": {
+   "shape_auc": 0.836,
+   "vina_auc": 0.763,
+   "n": 89
+  },
+  "1o3f": {
+   "shape_auc": 0.714,
+   "vina_auc": 0.331,
+   "n": 93
+  },
+  "1u1b": {
+   "shape_auc": 0.565,
+   "vina_auc": 0.712,
+   "n": 96
+  },
+  "2al5": {
+   "shape_auc": 0.867,
+   "vina_auc": 0.179,
+   "n": 94
+  },
+  "2cet": {
+   "shape_auc": 0.699,
+   "vina_auc": 0.263,
+   "n": 94
+  }
+ },
+ "pooled_auc_shape": 0.783,
+ "mean_auc_shape": 0.772,
+ "mean_auc_vina_same_subset": 0.541,
+ "random_decoy_reference_control_auc": 0.454,
+ "combined_shape_plus_vina_auc": 0.698,
+ "verdict": "usable_shape_signal"
+}

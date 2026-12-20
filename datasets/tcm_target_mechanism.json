@@ -1,0 +1,30 @@
+{
+ "per_target": [
+  {
+   "target": "COX-2",
+   "ref_internal_sim": 0.221,
+   "auc": 0.816,
+   "ef5": 4.33
+  },
+  {
+   "target": "EGFR",
+   "ref_internal_sim": 0.242,
+   "auc": 0.87,
+   "ef5": 9.75
+  },
+  {
+   "target": "PI3K-Akt",
+   "ref_internal_sim": 0.083,
+   "auc": 0.534,
+   "ef5": 0.0
+  },
+  {
+   "target": "NF-kB",
+   "ref_internal_sim": 0.078,
+   "auc": 0.595,
+   "ef5": 0.0
+  }
+ ],
+ "spearman": 0.8,
+ "p": 0.2
+}

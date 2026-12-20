@@ -1,0 +1,224 @@
+{
+ "rules": {
+  "R1_homogeneity": {
+   "lt0.15": "ECFP4_CAVEAT_ONLY",
+   "0.15-0.22": "EF5 4-10",
+   "ge0.22": "EF5 9.5-13"
+  },
+  "R2_ef5div_ci": {
+   ">=1": "可承诺至少 1 个有效分子",
+   "<1": "不得承诺绝对数量"
+  },
+  "R3_vina": "只生成 pose，不用于挑 Top10",
+  "R4_scaffold": "Top-N 必须报骨架数；低于随机 CI 下界则标注同质化并要求强制覆盖",
+  "R5_degraded": "若 Top10 骨架 <3 → 无法强制覆盖 3 骨架，降级为「2 个同骨架不同取代基」并声明该化学空间缺乏骨架多样性",
+  "R6_stop": "阳性 <12 且 cohesion 95% CI 跨 0.30 → NO_BUY（先补阳性，不买）",
+  "R7_pool": "未声明池构造 → 结论封顶 exploratory_only；跨池比较必须除 ceiling"
+ },
+ "targets": {
+  "EGFR": {
+   "homogeneity": 0.242,
+   "route_label": "ECFP4_WITHIN_SERIES",
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "holdout_top10_rate": 0.35,
+   "holdout_top5_rate": 0.25,
+   "holdout_by_scaffold": {
+    "dominant": {
+     "n": 20,
+     "top10_hit_rate": 0.7,
+     "top5_hit_rate": 0.5,
+     "mean_percentile": 0.9704
+    },
+    "non_dominant": {
+     "n": 20,
+     "top10_hit_rate": 0.0,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.7722
+    }
+   },
+   "holdout_ci95_block_bootstrap": [
+    0.8401,
+    0.9008
+   ],
+   "holdout_ceiling": 1.0,
+   "holdout_efficiency_vs_ceiling": 0.35,
+   "power_at_pi30": 0.617,
+   "min_detectable_pi": 0.39,
+   "decision_semantics": "INCONCLUSIVE_DUE_TO_LOW_POWER 表示「当前样本量下未能检出」，不是「富集不存在」；RELATIVE_RANKING_ONLY 表示检验有信息且不显著。",
+   "null_verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT",
+   "null_degenerate_scaffolds": [
+    "C(=C\\c1ccccc1)/c1ccccc1",
+    "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+   ],
+   "granularity_dependent": true,
+   "ef5_expected": "9.5-13",
+   "ef5_observed": 9.6,
+   "ef5_div": 1.6,
+   "ef5_div_ci95": [
+    0.3,
+    2.1
+   ],
+   "can_promise_one_hit": false,
+   "scaffolds10": 4,
+   "scaffold_below_random_ci": true,
+   "scaffold_degraded_mode": false,
+   "buy_strategy": "RELATIVE_RANKING_ONLY",
+   "spread10": 0.6,
+   "spread_within_random_ci": false,
+   "vina_route": "VINA_POSE_ONLY",
+   "advice": "LOO 中等且 EF5_div 弱：只做相对排序，不买；骨架零分布 SCAFFOLD_GRANULARITY_DEPENDENT（粒度间结论翻转），不作为降级依据"
+  },
+  "VEGFR2": {
+   "homogeneity": 0.261,
+   "route_label": "ECFP4_WITHIN_SERIES",
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "holdout_top10_rate": 0.5,
+   "holdout_top5_rate": 0.4,
+   "holdout_by_scaffold": {
+    "dominant": {
+     "n": 22,
+     "top10_hit_rate": 0.909,
+     "top5_hit_rate": 0.727,
+     "mean_percentile": 0.9817
+    },
+    "non_dominant": {
+     "n": 18,
+     "top10_hit_rate": 0.0,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.8677
+    }
+   },
+   "holdout_ci95_block_bootstrap": [
+    0.9099,
+    0.9486
+   ],
+   "holdout_ceiling": 1.0,
+   "holdout_efficiency_vs_ceiling": 0.5,
+   "power_at_pi30": 0.851,
+   "min_detectable_pi": 0.28,
+   "decision_semantics": "INCONCLUSIVE_DUE_TO_LOW_POWER 表示「当前样本量下未能检出」，不是「富集不存在」；RELATIVE_RANKING_ONLY 表示检验有信息且不显著。",
+   "null_verdict": "SELF_ENRICHMENT_ABOVE_NARROW_SCAFFOLD_NULL_CAVEAT",
+   "null_degenerate_scaffolds": [
+    "C(=C\\c1ccccc1)/c1ccccc1"
+   ],
+   "granularity_dependent": false,
+   "ef5_expected": "9.5-13",
+   "ef5_observed": 10.97,
+   "ef5_div": 1.2,
+   "ef5_div_ci95": [
+    0.3,
+    2.0
+   ],
+   "can_promise_one_hit": false,
+   "scaffolds10": 3,
+   "scaffold_below_random_ci": true,
+   "scaffold_degraded_mode": false,
+   "buy_strategy": "BUY_TOP5_3SCAFFOLD_PROBE",
+   "spread10": 0.571,
+   "spread_within_random_ci": false,
+   "vina_route": "VINA_POSE_ONLY",
+   "advice": "ECFP4 可作**相对排序**，但 EF5_div CI 下界 0.3 <1，**不能承诺'至少 1 个有效分子'**；建议买 Top5 且强制覆盖 ≥3 个骨架，并把首轮实验定位为'探针'而非'验证'（矩阵判定：BUY_TOP5_3SCAFFOLD_PROBE；N=7<12：EF5_div CI 下界无法达到 0.5（功效分析已证明），按定义封顶为 PROBE；LOO 再高也不能承诺命中）"
+  },
+  "CDK2": {
+   "homogeneity": 0.477,
+   "route_label": "ECFP4_WITHIN_SERIES",
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "holdout_top10_rate": 0.75,
+   "holdout_top5_rate": 0.625,
+   "holdout_by_scaffold": {
+    "dominant": {
+     "n": 27,
+     "top10_hit_rate": 1.0,
+     "top5_hit_rate": 0.926,
+     "mean_percentile": 0.9905
+    },
+    "non_dominant": {
+     "n": 13,
+     "top10_hit_rate": 0.231,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.8921
+    }
+   },
+   "holdout_ci95_block_bootstrap": [
+    0.9414,
+    0.9738
+   ],
+   "holdout_ceiling": 1.0,
+   "holdout_efficiency_vs_ceiling": 0.75,
+   "power_at_pi30": 0.851,
+   "min_detectable_pi": 0.28,
+   "decision_semantics": "INCONCLUSIVE_DUE_TO_LOW_POWER 表示「当前样本量下未能检出」，不是「富集不存在」；RELATIVE_RANKING_ONLY 表示检验有信息且不显著。",
+   "null_verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT",
+   "null_degenerate_scaffolds": [
+    "C(=C\\c1ccccc1)/c1ccccc1"
+   ],
+   "granularity_dependent": true,
+   "ef5_expected": "9.5-13",
+   "ef5_observed": 12.8,
+   "ef5_div": 1.2,
+   "ef5_div_ci95": [
+    0.3,
+    2.0
+   ],
+   "can_promise_one_hit": false,
+   "scaffolds10": 3,
+   "scaffold_below_random_ci": true,
+   "scaffold_degraded_mode": false,
+   "buy_strategy": "BUY_TOP5_3SCAFFOLD_PROBE",
+   "spread10": 0.522,
+   "spread_within_random_ci": false,
+   "vina_route": "VINA_POSE_ONLY",
+   "advice": "ECFP4 可作**相对排序**，但 EF5_div CI 下界 0.3 <1，**不能承诺'至少 1 个有效分子'**；建议买 Top5 且强制覆盖 ≥3 个骨架，并把首轮实验定位为'探针'而非'验证'（矩阵判定：BUY_TOP5_3SCAFFOLD_PROBE；N=6<12：EF5_div CI 下界无法达到 0.5（功效分析已证明），按定义封顶为 PROBE；LOO 再高也不能承诺命中；骨架零分布 SCAFFOLD_GRANULARITY_DEPENDENT（粒度间结论翻转），不作为降级依据）"
+  }
+ },
+ "pool_construction_contract": {
+  "status": "DECLARED",
+  "declared_fields": {
+   "decoy": "tcm_library_samespace",
+   "n_pos": 8,
+   "topn": 10
+  },
+  "ceiling": 1.0,
+  "allowed_conclusion_cap": "as_decided_by_rules",
+  "applicability": "本合同下的结论仅适用于 decoy=tcm_library_samespace、n_pos=8、topn=10 的池构造。",
+  "cross_pool_comparison_rule": "跨池比较必须归一化 by min(1, topn/n_pos)；原始 holdout 速率不可比。",
+  "normalised_metric": "efficiency = observed_hit_rate / ceiling（本池 ceiling=1.0）",
+  "prohibited": [
+   "把 raw holdout 与另一池的 raw holdout 直接排大小",
+   "在 n_pos ≤ topn 时把 holdout=1.000 解读为排序能力（那是槽位容量）",
+   "把本池的富集数值外推到不同 decoy 规则的池"
+  ],
+  "note": "合同是『适用范围声明』，不是『方法有效性证明』；它不抬高任何档位，只把不可比的比较挡在门外。"
+ },
+ "checklist_compliance": {
+  "items": {
+   "1_pool_construction": true,
+   "2_npos_topn": true,
+   "3_ceiling": true,
+   "4_efficiency": true,
+   "5_uncertainty": true,
+   "6_self_match": true,
+   "7_scorer_family": true
+  },
+  "checked_source": {
+   "pool_contract": "self",
+   "holdout": "holdout_validation.json",
+   "pool_diagnostic": "pool_diagnostic.json（若存在）",
+   "scorer_family": "ECFP4 (Morgan r=2, 2048 bit)"
+  },
+  "compliant": true,
+  "missing": [],
+  "status": "COMPLETE_DIAGNOSTIC",
+  "consequence": "允许按规则给购买建议"
+ },
+ "summary": {
+  "n_targets": 3,
+  "n_can_promise_one_hit": 0,
+  "n_degraded_mode": 0,
+  "verdict": "NO_TARGET_MEETS_ABSOLUTE_PROMISE",
+  "verdict_text": "0/3 个靶点的 EF5_div CI 下界 ≥1；0 个靶点进入骨架降级模式。**当前没有任何靶点能承诺「清单里至少 1 个有效分子」**——三个靶点的下界均为 0.3。因此 ECFP4 的定位只能是「相对排序器」，购买建议必须同时给骨架约束，且首轮实验应定位为探针而非验证。"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "audit_date": "2026-12-11",
+ "python": {
+  "executable": "C:/Users/DELL/miniconda3/envs/chem/python.exe",
+  "version": "3.11.17"
+ },
+ "software": {
+  "AutoDock Vina": {
+   "path": "C:/Users/DELL/miniconda3/envs/chem/Scripts/vina.exe",
+   "exists": true,
+   "version": "AutoDock Vina v1.2.7"
+  },
+  "Open Babel": {
+   "path": "C:/Users/DELL/miniconda3/envs/chem/Library/bin/obabel.exe",
+   "exists": true,
+   "version": "Open Babel 3.2.1 -- Aug 19 2026 -- 17:09:31"
+  },
+  "posebusters (python)": {
+   "version": "0.6.5"
+  },
+  "meeko (python)": {
+   "version": "0.8.0"
+  },
+  "rdkit (python)": {
+   "version": "2026.09.2"
+  },
+  "vina (python)": {
+   "version": "not installed (only vina.exe)"
+  },
+  "openbabel-wheel (python)": {
+   "version": "module present; pybel write() unusable"
+  },
+  "numpy (python)": {
+   "version": "2.4.6"
+  },
+  "networkx (python)": {
+   "version": "3.6.1"
+  },
+  "pandas (python)": {
+   "version": "2.3.3"
+  }
+ },
+ "data_roots": {
+  "ligand_library_2d": "C:/casf_run/tcm_library/standardized/tcm_library_2d.sdf",
+  "vina_ex2_scores": "C:/casf_run/tcm_dock/<target>/dock_scores.tsv",
+  "vina_ex8_scores_and_poses": "C:/casf_run/tcm_dock_ex8/<target>/docked_exh8.csv + docked/*_out.pdbqt",
+  "receptors_boxes": "C:/casf_run/tcm_targets/<target>/rec.pdb|rec.pdbqt|box.txt",
+  "pose_sdf_for_posebusters": "C:/casf_run/pb_poses/<target>_ex8_poses.sdf",
+  "gu_archive": "C:/casf_run/gu/extracted/VSDS_VD",
+  "frozen_results": "G:/Work Buddy/本地文件/2026-11-16-21-31-31/datasets"
+ },
+ "notes": {
+  "vina_obabel_on_path": false,
+  "note": "vina.exe 与 obabel.exe 不在 PATH，脚本内写绝对路径；pybel 的 write('sdf') 在本环境不可用，须走 obabel CLI。",
+  "meeko_limitation": "meeko 0.8.0 的 RDKitMolCreate 在 Vina 输出（无 REMARK SMILES）上返回 None；改用图同构坐标搬运。"
+ }
+}

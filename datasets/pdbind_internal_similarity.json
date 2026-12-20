@@ -1,0 +1,26 @@
+{
+ "n_ligands": 5314,
+ "n_pairs_sampled": 199961,
+ "quantiles": {
+  "p50": 0.0882,
+  "p75": 0.1176,
+  "p90": 0.1512,
+  "p95": 0.1795,
+  "p99": 0.2973,
+  "p99.9": 0.6719
+ },
+ "frac_ge_0.50": 0.00248,
+ "frac_ge_0.70": 0.00088,
+ "interpretation": "PDBbind 内部随机分子对的中位相似度 0.0882，p95 = 0.1795，p99 = 0.2973；≥0.70 的对仅占 0.0880%。→ 0.70 位于分布极端右尾，判定为'泄漏'的分子对确实是异常近邻，而不是正常化学相似性。",
+ "threshold_recommendation": {
+  "conservative": 0.672,
+  "recommended": 0.7,
+  "aggressive": 0.5,
+  "note": "conservative = PDBbind 内部 p99.9（只在极端异常时才判泄漏）；recommended = 0.70（本报告采用，理由见 interpretation）；aggressive = 0.50（把同骨架类似物也算泄漏，用于敏感性分析）"
+ },
+ "sensitivity_n_query": {
+  "n_query": 12,
+  "leak_at_0.70": 7,
+  "leak_at_0.50": 9
+ }
+}

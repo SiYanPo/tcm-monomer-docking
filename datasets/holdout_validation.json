@@ -1,0 +1,1539 @@
+{
+ "version": "v2_block_bootstrap_scaffold_stratified",
+ "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+ "targets": {
+  "EGFR": {
+   "design": {
+    "k_holdout": 2,
+    "repeats": 20,
+    "topn": 10,
+    "n_evaluations": 40
+   },
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+   "self_match_note": "参考分子在池内按『对同类其它参考的 max 相似度』计分，不再以 Tanimoto(x,x)=1.0 参与排序；旧口径见 legacy_self_match（仅供复现历史数字与量化伪影）。",
+   "legacy_self_match": {
+    "top10_hit_rate": 0.325,
+    "mean_percentile": 0.8551,
+    "inflation_of_hit_rate": -0.025,
+    "note": "旧口径下 n_pos-k 个参考阳性被钉在 1.0 分，占满前面的槽位；TopN 恰好等于 n_pos 时命中率恒为 1.000、低于该值恒为 0.000，与 ceiling 无关。"
+   },
+   "mean_percentile": 0.8713,
+   "ci95_block_bootstrap": [
+    0.8401,
+    0.9008
+   ],
+   "ci95_naive_percentile": [
+    0.6492,
+    0.9948
+   ],
+   "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+   "top10_hit_rate": 0.35,
+   "top5_hit_rate": 0.25,
+   "cluster_robust_ci": {
+    "method": "cluster_robust_wilson",
+    "rho": 0.554,
+    "design_effect": 1.554,
+    "n_eff": 25.74,
+    "point": 0.35,
+    "ci95": [
+     0.1965,
+     0.5425
+    ]
+   },
+   "top10_block_range": [
+    0.0,
+    1.0
+   ],
+   "hitrate_coverage": {
+    "simulator": "iid Binomial（rho=0）",
+    "n_sim": 1000,
+    "population_mean": 0.35,
+    "coverage_block": 0.943,
+    "coverage_naive": 1.0,
+    "coverage_cluster_robust": 0.954,
+    "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+   },
+   "ci_usable": false,
+   "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+   "holdout_ceiling": 1.0,
+   "top10_efficiency_vs_ceiling": 0.35,
+   "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+   "top10_hit_rate_ci95_block": [
+    0.225,
+    0.475
+   ],
+   "top5_hit_rate_ci95_block": [
+    0.125,
+    0.4
+   ],
+   "dominant_scaffold": {
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "n_pos": 4,
+    "fraction": 0.5
+   },
+   "partition_composition": {
+    "n_partitions": 20,
+    "k_per_partition": 2,
+    "counts_by_dominant_members": {
+     "0": 4,
+     "1": 12,
+     "2": 4
+    },
+    "all_dominant": 4,
+    "mixed": 12,
+    "none_dominant": 4,
+    "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+   },
+   "coverage_simulation": {
+    "population_mean": 0.8713,
+    "n_sim": 1000,
+    "n_boot_per_sim": 400,
+    "coverage_block": 0.918,
+    "coverage_naive": 1.0,
+    "mean_width_block": 0.072,
+    "mean_width_naive": 0.3405,
+    "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+   },
+   "by_scaffold": {
+    "dominant": {
+     "n": 20,
+     "top10_hit_rate": 0.7,
+     "top5_hit_rate": 0.5,
+     "mean_percentile": 0.9704
+    },
+    "non_dominant": {
+     "n": 20,
+     "top10_hit_rate": 0.0,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.7722
+    }
+   },
+   "evaluations": [
+    {
+     "mol": "egcg",
+     "percentile": 0.6492,
+     "top10": false,
+     "top5": false,
+     "rank": 67,
+     "rank_legacy_self_match": 67,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 7,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7539,
+     "top10": false,
+     "top5": false,
+     "rank": 47,
+     "rank_legacy_self_match": 49,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9895,
+     "top10": true,
+     "top5": true,
+     "rank": 2,
+     "rank_legacy_self_match": 8,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9738,
+     "top10": true,
+     "top5": false,
+     "rank": 5,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7539,
+     "top10": false,
+     "top5": false,
+     "rank": 47,
+     "rank_legacy_self_match": 49,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7539,
+     "top10": false,
+     "top5": false,
+     "rank": 47,
+     "rank_legacy_self_match": 49,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9895,
+     "top10": true,
+     "top5": true,
+     "rank": 2,
+     "rank_legacy_self_match": 8,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.7592,
+     "top10": false,
+     "top5": false,
+     "rank": 46,
+     "rank_legacy_self_match": 47,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "egcg",
+     "percentile": 0.6492,
+     "top10": false,
+     "top5": false,
+     "rank": 67,
+     "rank_legacy_self_match": 67,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 7,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7539,
+     "top10": false,
+     "top5": false,
+     "rank": 47,
+     "rank_legacy_self_match": 49,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9738,
+     "top10": true,
+     "top5": false,
+     "rank": 5,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9791,
+     "top10": true,
+     "top5": true,
+     "rank": 4,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "egcg",
+     "percentile": 0.6492,
+     "top10": false,
+     "top5": false,
+     "rank": 67,
+     "rank_legacy_self_match": 67,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 7,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9319,
+     "top10": false,
+     "top5": false,
+     "rank": 13,
+     "rank_legacy_self_match": 17,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9267,
+     "top10": false,
+     "top5": false,
+     "rank": 14,
+     "rank_legacy_self_match": 18,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9424,
+     "top10": false,
+     "top5": false,
+     "rank": 11,
+     "rank_legacy_self_match": 15,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.7696,
+     "top10": false,
+     "top5": false,
+     "rank": 44,
+     "rank_legacy_self_match": 46,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9267,
+     "top10": false,
+     "top5": false,
+     "rank": 14,
+     "rank_legacy_self_match": 16,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 40,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "egcg",
+     "percentile": 0.6702,
+     "top10": false,
+     "top5": false,
+     "rank": 63,
+     "rank_legacy_self_match": 63,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "egcg",
+     "percentile": 0.6492,
+     "top10": false,
+     "top5": false,
+     "rank": 67,
+     "rank_legacy_self_match": 67,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 7,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9215,
+     "top10": false,
+     "top5": false,
+     "rank": 15,
+     "rank_legacy_self_match": 18,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9738,
+     "top10": true,
+     "top5": false,
+     "rank": 5,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9424,
+     "top10": false,
+     "top5": false,
+     "rank": 11,
+     "rank_legacy_self_match": 15,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9267,
+     "top10": false,
+     "top5": false,
+     "rank": 14,
+     "rank_legacy_self_match": 16,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.7696,
+     "top10": false,
+     "top5": false,
+     "rank": 44,
+     "rank_legacy_self_match": 46,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "egcg",
+     "percentile": 0.6702,
+     "top10": false,
+     "top5": false,
+     "rank": 63,
+     "rank_legacy_self_match": 63,
+     "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 40,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9895,
+     "top10": true,
+     "top5": true,
+     "rank": 2,
+     "rank_legacy_self_match": 8,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9058,
+     "top10": false,
+     "top5": false,
+     "rank": 18,
+     "rank_legacy_self_match": 21,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9738,
+     "top10": true,
+     "top5": false,
+     "rank": 5,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9215,
+     "top10": false,
+     "top5": false,
+     "rank": 15,
+     "rank_legacy_self_match": 18,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    }
+   ]
+  },
+  "VEGFR2": {
+   "design": {
+    "k_holdout": 2,
+    "repeats": 20,
+    "topn": 10,
+    "n_evaluations": 40
+   },
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+   "self_match_note": "参考分子在池内按『对同类其它参考的 max 相似度』计分，不再以 Tanimoto(x,x)=1.0 参与排序；旧口径见 legacy_self_match（仅供复现历史数字与量化伪影）。",
+   "legacy_self_match": {
+    "top10_hit_rate": 0.4,
+    "mean_percentile": 0.9166,
+    "inflation_of_hit_rate": -0.1,
+    "note": "旧口径下 n_pos-k 个参考阳性被钉在 1.0 分，占满前面的槽位；TopN 恰好等于 n_pos 时命中率恒为 1.000、低于该值恒为 0.000，与 ceiling 无关。"
+   },
+   "mean_percentile": 0.9304,
+   "ci95_block_bootstrap": [
+    0.9099,
+    0.9486
+   ],
+   "ci95_naive_percentile": [
+    0.7903,
+    1.0
+   ],
+   "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+   "top10_hit_rate": 0.5,
+   "top5_hit_rate": 0.4,
+   "cluster_robust_ci": {
+    "method": "cluster_robust_wilson",
+    "rho": 0.0,
+    "design_effect": 1.0,
+    "n_eff": 40.0,
+    "point": 0.5,
+    "ci95": [
+     0.352,
+     0.648
+    ]
+   },
+   "top10_block_range": [
+    0.0,
+    1.0
+   ],
+   "hitrate_coverage": {
+    "simulator": "iid Binomial（rho=0）",
+    "n_sim": 1000,
+    "population_mean": 0.5,
+    "coverage_block": 0.934,
+    "coverage_naive": 1.0,
+    "coverage_cluster_robust": 0.968,
+    "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+   },
+   "ci_usable": false,
+   "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+   "holdout_ceiling": 1.0,
+   "top10_efficiency_vs_ceiling": 0.5,
+   "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+   "top10_hit_rate_ci95_block": [
+    0.375,
+    0.625
+   ],
+   "top5_hit_rate_ci95_block": [
+    0.275,
+    0.5
+   ],
+   "dominant_scaffold": {
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "n_pos": 4,
+    "fraction": 0.571
+   },
+   "partition_composition": {
+    "n_partitions": 20,
+    "k_per_partition": 2,
+    "counts_by_dominant_members": {
+     "0": 2,
+     "1": 14,
+     "2": 4
+    },
+    "all_dominant": 4,
+    "mixed": 14,
+    "none_dominant": 2,
+    "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+   },
+   "coverage_simulation": {
+    "population_mean": 0.9304,
+    "n_sim": 1000,
+    "n_boot_per_sim": 400,
+    "coverage_block": 0.908,
+    "coverage_naive": 1.0,
+    "mean_width_block": 0.0433,
+    "mean_width_naive": 0.21,
+    "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+   },
+   "by_scaffold": {
+    "dominant": {
+     "n": 22,
+     "top10_hit_rate": 0.909,
+     "top5_hit_rate": 0.727,
+     "mean_percentile": 0.9817
+    },
+    "non_dominant": {
+     "n": 18,
+     "top10_hit_rate": 0.0,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.8677
+    }
+   },
+   "evaluations": [
+    {
+     "mol": "emodin",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 40,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9215,
+     "top10": false,
+     "top5": false,
+     "rank": 15,
+     "rank_legacy_self_match": 17,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9372,
+     "top10": false,
+     "top5": false,
+     "rank": 12,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9424,
+     "top10": false,
+     "top5": false,
+     "rank": 11,
+     "rank_legacy_self_match": 13,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 39,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.8325,
+     "top10": false,
+     "top5": false,
+     "rank": 32,
+     "rank_legacy_self_match": 32,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.822,
+     "top10": false,
+     "top5": false,
+     "rank": 34,
+     "rank_legacy_self_match": 34,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9372,
+     "top10": false,
+     "top5": false,
+     "rank": 12,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.7906,
+     "top10": false,
+     "top5": false,
+     "rank": 40,
+     "rank_legacy_self_match": 40,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.8063,
+     "top10": false,
+     "top5": false,
+     "rank": 37,
+     "rank_legacy_self_match": 38,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 13,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9424,
+     "top10": false,
+     "top5": false,
+     "rank": 11,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9581,
+     "top10": true,
+     "top5": false,
+     "rank": 8,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9634,
+     "top10": true,
+     "top5": false,
+     "rank": 7,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9215,
+     "top10": false,
+     "top5": false,
+     "rank": 15,
+     "rank_legacy_self_match": 17,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 40,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7958,
+     "top10": false,
+     "top5": false,
+     "rank": 39,
+     "rank_legacy_self_match": 40,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9634,
+     "top10": true,
+     "top5": false,
+     "rank": 7,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 0.9581,
+     "top10": true,
+     "top5": false,
+     "rank": 8,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9215,
+     "top10": false,
+     "top5": false,
+     "rank": 15,
+     "rank_legacy_self_match": 17,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "emodin",
+     "percentile": 0.7801,
+     "top10": false,
+     "top5": false,
+     "rank": 42,
+     "rank_legacy_self_match": 42,
+     "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9372,
+     "top10": false,
+     "top5": false,
+     "rank": 12,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9372,
+     "top10": false,
+     "top5": false,
+     "rank": 12,
+     "rank_legacy_self_match": 14,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    }
+   ]
+  },
+  "CDK2": {
+   "design": {
+    "k_holdout": 2,
+    "repeats": 20,
+    "topn": 10,
+    "n_evaluations": 40
+   },
+   "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+   "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+   "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+   "self_match_note": "参考分子在池内按『对同类其它参考的 max 相似度』计分，不再以 Tanimoto(x,x)=1.0 参与排序；旧口径见 legacy_self_match（仅供复现历史数字与量化伪影）。",
+   "legacy_self_match": {
+    "top10_hit_rate": 0.65,
+    "mean_percentile": 0.9457,
+    "inflation_of_hit_rate": -0.1,
+    "note": "旧口径下 n_pos-k 个参考阳性被钉在 1.0 分，占满前面的槽位；TopN 恰好等于 n_pos 时命中率恒为 1.000、低于该值恒为 0.000，与 ceiling 无关。"
+   },
+   "mean_percentile": 0.9585,
+   "ci95_block_bootstrap": [
+    0.9414,
+    0.9738
+   ],
+   "ci95_naive_percentile": [
+    0.822,
+    1.0
+   ],
+   "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+   "top10_hit_rate": 0.75,
+   "top5_hit_rate": 0.625,
+   "cluster_robust_ci": {
+    "method": "cluster_robust_wilson",
+    "rho": 0.0,
+    "design_effect": 1.0,
+    "n_eff": 40.0,
+    "point": 0.75,
+    "ci95": [
+     0.5981,
+     0.8581
+    ]
+   },
+   "top10_block_range": [
+    0.5,
+    1.0
+   ],
+   "hitrate_coverage": {
+    "simulator": "iid Binomial（rho=0）",
+    "n_sim": 1000,
+    "population_mean": 0.75,
+    "coverage_block": 0.934,
+    "coverage_naive": 1.0,
+    "coverage_cluster_robust": 0.95,
+    "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+   },
+   "ci_usable": false,
+   "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+   "holdout_ceiling": 1.0,
+   "top10_efficiency_vs_ceiling": 0.75,
+   "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+   "top10_hit_rate_ci95_block": [
+    0.625,
+    0.85
+   ],
+   "top5_hit_rate_ci95_block": [
+    0.475,
+    0.75
+   ],
+   "dominant_scaffold": {
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "n_pos": 4,
+    "fraction": 0.667
+   },
+   "partition_composition": {
+    "n_partitions": 20,
+    "k_per_partition": 2,
+    "counts_by_dominant_members": {
+     "0": 1,
+     "1": 11,
+     "2": 8
+    },
+    "all_dominant": 8,
+    "mixed": 11,
+    "none_dominant": 1,
+    "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+   },
+   "coverage_simulation": {
+    "population_mean": 0.9585,
+    "n_sim": 1000,
+    "n_boot_per_sim": 400,
+    "coverage_block": 0.902,
+    "coverage_naive": 1.0,
+    "mean_width_block": 0.0342,
+    "mean_width_naive": 0.1753,
+    "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+   },
+   "by_scaffold": {
+    "dominant": {
+     "n": 27,
+     "top10_hit_rate": 1.0,
+     "top5_hit_rate": 0.926,
+     "mean_percentile": 0.9905
+    },
+    "non_dominant": {
+     "n": 13,
+     "top10_hit_rate": 0.231,
+     "top5_hit_rate": 0.0,
+     "mean_percentile": 0.8921
+    }
+   },
+   "evaluations": [
+    {
+     "mol": "genistein",
+     "percentile": 0.9529,
+     "top10": true,
+     "top5": false,
+     "rank": 9,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9529,
+     "top10": true,
+     "top5": false,
+     "rank": 9,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.8272,
+     "top10": false,
+     "top5": false,
+     "rank": 33,
+     "rank_legacy_self_match": 33,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.822,
+     "top10": false,
+     "top5": false,
+     "rank": 34,
+     "rank_legacy_self_match": 34,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.822,
+     "top10": false,
+     "top5": false,
+     "rank": 34,
+     "rank_legacy_self_match": 34,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9581,
+     "top10": true,
+     "top5": false,
+     "rank": 8,
+     "rank_legacy_self_match": 10,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9529,
+     "top10": true,
+     "top5": false,
+     "rank": 9,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9895,
+     "top10": true,
+     "top5": true,
+     "rank": 2,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.822,
+     "top10": false,
+     "top5": false,
+     "rank": 34,
+     "rank_legacy_self_match": 34,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9529,
+     "top10": true,
+     "top5": false,
+     "rank": 9,
+     "rank_legacy_self_match": 9,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.8325,
+     "top10": false,
+     "top5": false,
+     "rank": 32,
+     "rank_legacy_self_match": 32,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "quercetin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9895,
+     "top10": true,
+     "top5": true,
+     "rank": 2,
+     "rank_legacy_self_match": 6,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "resveratrol",
+     "percentile": 0.822,
+     "top10": false,
+     "top5": false,
+     "rank": 34,
+     "rank_legacy_self_match": 34,
+     "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "apigenin",
+     "percentile": 0.9843,
+     "top10": true,
+     "top5": true,
+     "rank": 3,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "genistein",
+     "percentile": 0.9476,
+     "top10": false,
+     "top5": false,
+     "rank": 10,
+     "rank_legacy_self_match": 11,
+     "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+     "is_dominant_scaffold": false
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "luteolin",
+     "percentile": 0.9948,
+     "top10": true,
+     "top5": true,
+     "rank": 1,
+     "rank_legacy_self_match": 5,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    },
+    {
+     "mol": "kaempferol",
+     "percentile": 1.0,
+     "top10": true,
+     "top5": true,
+     "rank": 0,
+     "rank_legacy_self_match": 4,
+     "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+     "is_dominant_scaffold": true
+    }
+   ]
+  }
+ }
+}

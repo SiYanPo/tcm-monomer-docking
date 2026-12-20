@@ -1,0 +1,13 @@
+{
+ "n": 687,
+ "auc_ecfp4": 0.877,
+ "auc_cnn": 0.727,
+ "spearman": -0.063,
+ "best_w_cnn": 0.3,
+ "best_fused_auc": 0.888,
+ "best_ci": [
+  0.821,
+  0.943
+ ],
+ "verdict": "FUSION_WINS"
+}

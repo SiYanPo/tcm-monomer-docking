@@ -1,0 +1,209 @@
+{
+ "configs": [
+  {
+   "config": "TCM/EGFR",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.3356,
+    "ci95": [
+     0.2115,
+     0.5077
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.8757,
+   "loo_median_percentile": 0.9476,
+   "loo_min_percentile": 0.6492,
+   "loo_ci95": [
+    0.7847,
+    0.9535
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 9.6
+  },
+  {
+   "config": "TCM/VEGFR2",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 7,
+   "cohesion": {
+    "mean": 0.3871,
+    "ci95": [
+     0.247,
+     0.5789
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.9267,
+   "loo_median_percentile": 0.9843,
+   "loo_min_percentile": 0.7906,
+   "loo_ci95": [
+    0.8548,
+    0.9843
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 10.971
+  },
+  {
+   "config": "TCM/CDK2",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 6,
+   "cohesion": {
+    "mean": 0.4483,
+    "ci95": [
+     0.2686,
+     0.6265
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.9555,
+   "loo_median_percentile": 0.9843,
+   "loo_min_percentile": 0.822,
+   "loo_ci95": [
+    0.8997,
+    0.9921
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 12.8
+  },
+  {
+   "config": "ChEMBL-EGFR/draw0",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1695,
+    "ci95": [
+     0.1224,
+     0.2243
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.591,
+   "loo_median_percentile": 0.7147,
+   "loo_min_percentile": 0.0419,
+   "loo_ci95": [
+    0.4083,
+    0.7271
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw1",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1484,
+    "ci95": [
+     0.1166,
+     0.1848
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.4136,
+   "loo_median_percentile": 0.377,
+   "loo_min_percentile": 0.0419,
+   "loo_ci95": [
+    0.2356,
+    0.6132
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw2",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1635,
+    "ci95": [
+     0.1246,
+     0.2335
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.5046,
+   "loo_median_percentile": 0.4607,
+   "loo_min_percentile": 0.0733,
+   "loo_ci95": [
+    0.2637,
+    0.7448
+   ],
+   "loo_hits_at_10pct": 2,
+   "loo_ef5": 4.8
+  },
+  {
+   "config": "ChEMBL-EGFR/draw3",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.163,
+    "ci95": [
+     0.1286,
+     0.2105
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.5962,
+   "loo_median_percentile": 0.712,
+   "loo_min_percentile": 0.0628,
+   "loo_ci95": [
+    0.4012,
+    0.7565
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw4",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1803,
+    "ci95": [
+     0.1313,
+     0.2599
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.6996,
+   "loo_median_percentile": 0.9398,
+   "loo_min_percentile": 0.0733,
+   "loo_ci95": [
+    0.4057,
+    0.9313
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 7.2
+  }
+ ],
+ "spearman_cohesion_vs_loo": 0.9285714285714286,
+ "active_pic50": 8.0,
+ "navigation": {
+  "sortable_threshold": 0.9,
+  "random_like_threshold": 0.65,
+  "n_sortable": 2,
+  "n_random_like": 4
+ },
+ "ambiguity": {
+  "threshold": 0.3,
+  "n_ambiguous": 3,
+  "ambiguous_configs": [
+   "TCM/EGFR",
+   "TCM/VEGFR2",
+   "TCM/CDK2"
+  ],
+  "note": "cohesion 的 95% CI 跨过 0.30 的配置标 COHESION_AMBIGUOUS：此时不能按阈值下单，需先扩阳性集再判。"
+ },
+ "verdict": "COHESION_GROUP_LEVEL_ONLY_NO_WITHIN_TARGET_EVIDENCE",
+ "verdict_text": "阳性内部相似度与留一排序质量的 Spearman = 0.93（n=8）→ **只能作为粗粒度分组指标，不能作为单靶点连续预测指标**。组内精确置换检验不显著（TCM n=3 p=0.333；ChEMBL n=5 p=0.233），整体相关主要由「TCM 同系列 vs ChEMBL 跨系列」的组间差异驱动；且 cohesion 在 0.25–0.32 之间任意取值都能分开两组，0.30 不是独立标定阈值。单靶点决策请以 LOO CI 为准，详见 cohesion_statistics.py。",
+ "caveat": "LOO 只衡量「已知阳性之间的互认」，不衡量跨系列发现；它的上界受阳性数与池规模限制。作为**买之前**的可行性判断足够，但不能替代功效分析对「能承诺几个」的回答。"
+}

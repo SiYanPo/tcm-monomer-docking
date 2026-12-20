@@ -1,0 +1,22 @@
+{
+ "target": "external_pool_check",
+ "pool_construction": {
+  "decoy_rule": "external pool supplied by reader",
+  "source": "G:\\Work Buddy\\本地文件\\2026-11-16-21-31-31\\datasets\\external_pool_check",
+  "decoy_sim_median": 0.194,
+  "decoy_sim_p90": 0.255
+ },
+ "top_bin_mass": 0.0002,
+ "n_pos": 17,
+ "topn": 10,
+ "ceiling": 0.5882352941176471,
+ "efficiency": 0.0,
+ "uncertainty": {
+  "method": "Wilson score",
+  "ci_usable": true,
+  "coverage_cluster_robust": 1.0,
+  "partition_range": null
+ },
+ "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+ "scorer_family": "ECFP4 external-pool check"
+}

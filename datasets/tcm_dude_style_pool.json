@@ -1,0 +1,834 @@
+{
+ "design": {
+  "n_decoy": 167,
+  "decoy_rule": "LOWEST_MAX_TANIMOTO_TO_ACTIVES",
+  "purpose": "TCM 化学空间上的 DUD-E 式 pool 对照（评审 P2.1）",
+  "seed": 2026
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_pool": 175,
+   "positive_fraction": 0.046,
+   "decoy_max_sim_range": [
+    0.025,
+    0.067
+   ],
+   "in_sample_hits10": 8,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 5.6,
+   "standard_ef5": 17.5,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 1.4,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.625,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9805,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.625,
+     "holdout_hit_rate": 0.625
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.375,
+     "holdout_hit_rate": 0.425
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.717,
+      "efficiency_vs_ceiling": 1.147,
+      "block_range": [
+       0.333,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.675,
+      "efficiency_vs_ceiling": 1.08,
+      "block_range": [
+       0.5,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.64,
+      "efficiency_vs_ceiling": 1.024,
+      "block_range": [
+       0.4,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_pool": 174,
+   "positive_fraction": 0.04,
+   "decoy_max_sim_range": [
+    0.0,
+    0.056
+   ],
+   "in_sample_hits10": 7,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 4.9,
+   "standard_ef5": 17.4,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 1.4,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.775,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9834,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.714,
+     "holdout_hit_rate": 0.775
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.429,
+     "holdout_hit_rate": 0.475
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.817,
+      "efficiency_vs_ceiling": 1.143,
+      "block_range": [
+       0.667,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.688,
+      "efficiency_vs_ceiling": 0.963,
+      "block_range": [
+       0.5,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.74,
+      "efficiency_vs_ceiling": 1.036,
+      "block_range": [
+       0.6,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_pool": 173,
+   "positive_fraction": 0.035,
+   "decoy_max_sim_range": [
+    0.0,
+    0.049
+   ],
+   "in_sample_hits10": 6,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 4.2,
+   "standard_ef5": 17.3,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 0.7,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.85,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9881,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.833,
+     "holdout_hit_rate": 0.85
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.5,
+     "holdout_hit_rate": 0.65
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.817,
+      "efficiency_vs_ceiling": 0.98,
+      "block_range": [
+       0.667,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.825,
+      "efficiency_vs_ceiling": 0.99,
+      "block_range": [
+       0.75,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.84,
+      "efficiency_vs_ceiling": 1.008,
+      "block_range": [
+       0.8,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  }
+ },
+ "extended_control_egfr": {
+  "n_pos": 9,
+  "n_pool": 176,
+  "positive_source": "8 TCM + ChEMBL EGFR 阳性（pIC50>=8）；实测仅 21 个 EGFR 配体同时具备 IC50 与 SMILES，故只能补到 n_pos=9",
+  "ceiling": 1.0,
+  "in_sample_hits10": 9,
+  "in_sample_ef5_div": 6.3,
+  "holdout_top10": 0.975,
+  "holdout_non_dominant_top10": 0.944,
+  "holdout_interpretation": "CEILING_BOUND_INFORMATIVE",
+  "note": "ceiling=10/12=0.833，因此 holdout<1.000 才有意义；若仍为 1.000，说明该构造下分离仍然完全，不受槽位约束。"
+ },
+ "comparison": [
+  {
+   "target": "EGFR",
+   "native_pool_hits10": 4,
+   "native_pool_holdout_top10": 0.35,
+   "dude_style_hits10": 8,
+   "dude_style_holdout_top10": 1.0
+  },
+  {
+   "target": "VEGFR2",
+   "native_pool_hits10": 4,
+   "native_pool_holdout_top10": 0.5,
+   "dude_style_hits10": 7,
+   "dude_style_holdout_top10": 1.0
+  },
+  {
+   "target": "CDK2",
+   "native_pool_hits10": 4,
+   "native_pool_holdout_top10": 0.75,
+   "dude_style_hits10": 6,
+   "dude_style_holdout_top10": 1.0
+  }
+ ],
+ "verdict": "INFLATION_WEAKER_IN_TCM_SPACE",
+ "pool_construction_sensitivity": {
+  "note": "holdout 命中率由三件事共同决定：decoy 规则、n_pos/topn 比值、阳性与 decoy 的化学空间关系。因此不同池的数字不能按大小排序解读为排序能力。",
+  "rows": [
+   {
+    "pool": "TCM native",
+    "decoy_rule": "library members, same chemical space",
+    "n_pos_over_topn": "8/10",
+    "determinant": "同化学空间 decoy 竞争槽位",
+    "holdout_measures": "Ranking ability under same-chemical-space decoy competition（唯一含排序信息的池：效率 0.35–0.75 < 1）"
+   },
+   {
+    "pool": "TCM + dissimilar decoys",
+    "decoy_rule": "ChEMBL, lowest max Tanimoto",
+    "n_pos_over_topn": "8/10",
+    "determinant": "ceiling=1（8≤10，全部阳性可占位）",
+    "holdout_measures": "Slot capacity — arithmetic ceiling, not ranking ability（效率 1.00–1.15：观测 ≈ min(1, topn/池内阳性数)）"
+   },
+   {
+    "pool": "DUD-E",
+    "decoy_rule": "topologically dissimilar + property matched",
+    "n_pos_over_topn": "25/10",
+    "determinant": "槽位饱和（23 个参考阳性抢 10 个位置）",
+    "holdout_measures": "Ranking ability under slot saturation (n_pos > topn)（效率 1.3–1.6：高于算术上限，含真实排序信号；DPP4 例外 0.62–0.90）"
+   }
+  ],
+  "note_semantic": "0.325 / 1.000 / 0.050 不是同一个量的三次测量，而是三个不同的量；按大小排序它们没有意义。"
+ },
+ "dude_reference": {
+  "pparg": {
+   "hits10": 10,
+   "holdout_top10": 0.45
+  },
+  "dpp4": {
+   "hits10": 10,
+   "holdout_top10": 0.4
+  }
+ },
+ "verdict_note": "若 TCM 阳性在刻意不相似的 decoy 池中 hits@10 也接近 10/10，说明『回顾性富集虚高』由 pool 构造驱动，与化学空间无关；若仍只有 4/10，说明该机制在 TCM 上强度较低，DUD-E 结果不可直接外推。"
+}

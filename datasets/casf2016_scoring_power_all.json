@@ -1,0 +1,25 @@
+{
+  "scoring": {
+    "n_paired": 270,
+    "n_scores_supplied": 270,
+    "unmatched_codes": [],
+    "duplicate_codes": [],
+    "sign_convention": "dg",
+    "scoring_power_pearson_r": 0.5866,
+    "scoring_power_r2": 0.3441,
+    "spearman_rho": 0.5937,
+    "pearson_r_95ci_bootstrap": [
+      0.5043,
+      0.6608
+    ],
+    "ranking_proxy": {
+      "targets_with_ge3_ligands": 55,
+      "mean_within_target_spearman": 0.54,
+      "note": "官方 ranking power 需每靶 3 个已知强/中/弱配体的分组表，本脚本只给 within-target 秩相关代理，不冒充官方指标。"
+    },
+    "coverage": {
+      "paired_over_285": 0.947,
+      "note": "低于 0.9 时结论只能算子集分析，不能写成 CASF-2016 scoring power。"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+ "n_glycoside": 40,
+ "reference_set": [
+  "quercetin",
+  "kaempferol",
+  "luteolin",
+  "apigenin",
+  "genistein",
+  "emodin",
+  "resveratrol",
+  "EGCG"
+ ],
+ "delta_quantiles": {
+  "p10": -0.0159,
+  "p25": 0.0082,
+  "p50": 0.0331,
+  "p75": 0.131,
+  "p90": 0.4206,
+  "p95": 0.495
+ },
+ "max_gap": {
+  "midpoint": 0.359,
+  "lo": 0.301,
+  "hi": 0.416,
+  "size": 0.115,
+  "members_above": 5
+ },
+ "gap_around_0.30": {
+  "lo": 0.238,
+  "hi": 0.301,
+  "width": 0.063,
+  "threshold_insensitive": true
+ },
+ "n_delta_gt_0.30": 6,
+ "pct_delta_gt_0.30": 15.0,
+ "n_delta_gt_gap": 5,
+ "verdict": "SUPPORTED_BUT_GRAY_ZONE",
+ "recommended_threshold": 0.3,
+ "verdict_text": "Δ 明显双峰：下簇≈0（35 个），上簇 0.42–0.51（5 个），断层 [0.301, 0.416]（宽 0.115）。0.30 紧贴断层下沿，语义合理（Δ>0.30 标记 6 个），但**阈值差 0.001 就会改变 swertisin（0.3013）的分类**。因此不建议把 0.30 当硬边界：应直接报 Δ 值，并把灰区 [0.25, 0.42] 内的 2 个分子交人工判断。",
+ "gray_zone": [
+  {
+   "name": "hyperoside",
+   "delta": 0.4165
+  },
+  {
+   "name": "swertisin",
+   "delta": 0.3013
+  }
+ ],
+ "top10_delta": [
+  {
+   "name": "rutin",
+   "delta": 0.509,
+   "full": 0.4615,
+   "aglycone": 0.9706
+  },
+  {
+   "name": "orientin",
+   "delta": 0.4964,
+   "full": 0.4464,
+   "aglycone": 0.9429
+  },
+  {
+   "name": "vitexin",
+   "delta": 0.4949,
+   "full": 0.4444,
+   "aglycone": 0.9394
+  },
+  {
+   "name": "isovitexin",
+   "delta": 0.4579,
+   "full": 0.4815,
+   "aglycone": 0.9394
+  },
+  {
+   "name": "hyperoside",
+   "delta": 0.4165,
+   "full": 0.5263,
+   "aglycone": 0.9429
+  },
+  {
+   "name": "swertisin",
+   "delta": 0.3013,
+   "full": 0.4167,
+   "aglycone": 0.7179
+  },
+  {
+   "name": "puerarin",
+   "delta": 0.2379,
+   "full": 0.3621,
+   "aglycone": 0.6
+  },
+  {
+   "name": "piceid",
+   "delta": 0.164,
+   "full": 0.4286,
+   "aglycone": 0.5926
+  },
+  {
+   "name": "esculin",
+   "delta": 0.1398,
+   "full": 0.1935,
+   "aglycone": 0.3333
+  },
+  {
+   "name": "epimedin C",
+   "delta": 0.139,
+   "full": 0.2,
+   "aglycone": 0.339
+  }
+ ],
+ "caveat": "Δ 依赖参考集：换靶点（VEGFR2/CDK2）会改变绝对 Δ 值，但排序关系稳定（糖苷苷元≈已知黄酮）。因此阈值应随参考集重新标定，不宜作为跨靶点常数。"
+}

@@ -1,0 +1,47 @@
+{
+ "per_target": {
+  "1e66": {
+   "auc": 0.637,
+   "nA": 5,
+   "nD": 91,
+   "pocket_points": 1648
+  },
+  "1mq6": {
+   "auc": 0.518,
+   "nA": 5,
+   "nD": 95,
+   "pocket_points": 7502
+  },
+  "1nvq": {
+   "auc": 0.617,
+   "nA": 5,
+   "nD": 92,
+   "pocket_points": 6432
+  },
+  "1o3f": {
+   "auc": 0.5,
+   "nA": 5,
+   "nD": 94,
+   "pocket_points": 4893
+  },
+  "1u1b": {
+   "auc": 0.5,
+   "nA": 5,
+   "nD": 92,
+   "pocket_points": 6325
+  },
+  "2al5": {
+   "auc": 0.5,
+   "nA": 5,
+   "nD": 94,
+   "pocket_points": 2807
+  },
+  "2cet": {
+   "auc": 0.189,
+   "nA": 5,
+   "nD": 94,
+   "pocket_points": 4149
+  }
+ },
+ "pooled_auc": 0.497
+}

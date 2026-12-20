@@ -1,0 +1,36 @@
+{
+ "purpose": "J-M2 diagnostic-layer profile on the independently built DUD-E pools",
+ "topn": 10,
+ "targets": {
+  "pparg": {
+   "n_pos": 25,
+   "n_decoy": 25867,
+   "n_bins": 6,
+   "n_empty_bins": 3,
+   "median_similarity": 0.217,
+   "p90_similarity": 0.262,
+   "top_bin_sim": 0.305,
+   "top_bin_n": 20,
+   "top_bin_recall": 0.84,
+   "ceiling_full_set": 0.4,
+   "top_bin_efficiency_over_ceiling": 2.1,
+   "tau_n10": -0.733,
+   "tau9": -0.733
+  },
+  "dpp4": {
+   "n_pos": 25,
+   "n_decoy": 41372,
+   "n_bins": 4,
+   "n_empty_bins": 5,
+   "median_similarity": 0.162,
+   "p90_similarity": 0.209,
+   "top_bin_sim": 0.209,
+   "top_bin_n": 167,
+   "top_bin_recall": 0.96,
+   "ceiling_full_set": 0.4,
+   "top_bin_efficiency_over_ceiling": 2.4,
+   "tau_n10": -0.667,
+   "tau9": -0.667
+  }
+ }
+}

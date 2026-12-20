@@ -1,0 +1,47 @@
+{
+ "EGFR": {
+  "ECFP4": {
+   "same": 0.944,
+   "cross": 0.807
+  },
+  "Pharm2D": {
+   "same": 0.943,
+   "cross": 0.856
+  },
+  "fused": {
+   "w_pharm2d": 0.7,
+   "same": 0.952,
+   "cross": 0.856
+  }
+ },
+ "VEGFR2": {
+  "ECFP4": {
+   "same": 0.991,
+   "cross": 0.856
+  },
+  "Pharm2D": {
+   "same": 0.97,
+   "cross": 0.878
+  },
+  "fused": {
+   "w_pharm2d": 0.6,
+   "same": 0.986,
+   "cross": 0.894
+  }
+ },
+ "CDK2": {
+  "ECFP4": {
+   "same": 0.992,
+   "cross": 0.852
+  },
+  "Pharm2D": {
+   "same": 0.97,
+   "cross": 0.899
+  },
+  "fused": {
+   "w_pharm2d": 0.5,
+   "same": 0.988,
+   "cross": 0.905
+  }
+ }
+}

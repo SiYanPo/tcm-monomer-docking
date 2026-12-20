@@ -1,0 +1,460 @@
+{
+ "prereg": {
+  "created_utc": "2026-12-08T14:15:51+00:00",
+  "pass_rule": {
+   "mae_le": 0.2,
+   "frac_within_tol_ge": 0.6,
+   "statement": "Stage 1：MAE ≤ 0.2 且 ≥60% 靶点 |Δ| ≤ 0.2"
+  }
+ },
+ "n_points": 13,
+ "points": [
+  {
+   "cohesion": 0.336,
+   "p90": 0.465,
+   "efficiency": 0.425,
+   "n_pos": 8,
+   "n_decoy": 187,
+   "target": "TCM/EGFR"
+  },
+  {
+   "cohesion": 0.387,
+   "p90": 0.433,
+   "efficiency": 0.55,
+   "n_pos": 7,
+   "n_decoy": 188,
+   "target": "TCM/VEGFR2"
+  },
+  {
+   "cohesion": 0.448,
+   "p90": 0.417,
+   "efficiency": 0.75,
+   "n_pos": 6,
+   "n_decoy": 189,
+   "target": "TCM/CDK2"
+  },
+  {
+   "cohesion": 0.216,
+   "p90": 0.514,
+   "efficiency": 1.062,
+   "n_pos": 25,
+   "n_decoy": 151,
+   "target": "CHEMBL1973"
+  },
+  {
+   "cohesion": 0.165,
+   "p90": 0.321,
+   "efficiency": 0.688,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL220"
+  },
+  {
+   "cohesion": 0.127,
+   "p90": 0.485,
+   "efficiency": 0.062,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL221"
+  },
+  {
+   "cohesion": 0.154,
+   "p90": 0.414,
+   "efficiency": 0.25,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL230"
+  },
+  {
+   "cohesion": 0.265,
+   "p90": 0.378,
+   "efficiency": 0.812,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL235"
+  },
+  {
+   "cohesion": 0.179,
+   "p90": 0.399,
+   "efficiency": 0.375,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL284"
+  },
+  {
+   "cohesion": 0.141,
+   "p90": 0.329,
+   "efficiency": 0.25,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL4822"
+  },
+  {
+   "cohesion": 0.162,
+   "p90": 0.355,
+   "efficiency": 0.688,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "CHEMBL3833502"
+  },
+  {
+   "cohesion": 0.213,
+   "p90": 0.238,
+   "efficiency": 1.25,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "DUD-E/PPARG"
+  },
+  {
+   "cohesion": 0.136,
+   "p90": 0.186,
+   "efficiency": 0.875,
+   "n_pos": 25,
+   "n_decoy": 167,
+   "target": "DUD-E/DPP4"
+  }
+ ],
+ "models": {
+  "primary": {
+   "rows": [
+    {
+     "target": "TCM/EGFR",
+     "cohesion": 0.336,
+     "p90": 0.465,
+     "measured": 0.425,
+     "predicted": 0.631,
+     "abs_err": 0.206
+    },
+    {
+     "target": "TCM/VEGFR2",
+     "cohesion": 0.387,
+     "p90": 0.433,
+     "measured": 0.55,
+     "predicted": 0.781,
+     "abs_err": 0.231
+    },
+    {
+     "target": "TCM/CDK2",
+     "cohesion": 0.448,
+     "p90": 0.417,
+     "measured": 0.75,
+     "predicted": 0.89,
+     "abs_err": 0.14
+    },
+    {
+     "target": "CHEMBL1973",
+     "cohesion": 0.216,
+     "p90": 0.514,
+     "measured": 1.062,
+     "predicted": 0.067,
+     "abs_err": 0.995
+    },
+    {
+     "target": "CHEMBL220",
+     "cohesion": 0.165,
+     "p90": 0.321,
+     "measured": 0.688,
+     "predicted": 0.653,
+     "abs_err": 0.035
+    },
+    {
+     "target": "CHEMBL221",
+     "cohesion": 0.127,
+     "p90": 0.485,
+     "measured": 0.062,
+     "predicted": 0.409,
+     "abs_err": 0.347
+    },
+    {
+     "target": "CHEMBL230",
+     "cohesion": 0.154,
+     "p90": 0.414,
+     "measured": 0.25,
+     "predicted": 0.499,
+     "abs_err": 0.249
+    },
+    {
+     "target": "CHEMBL235",
+     "cohesion": 0.265,
+     "p90": 0.378,
+     "measured": 0.812,
+     "predicted": 0.657,
+     "abs_err": 0.155
+    },
+    {
+     "target": "CHEMBL284",
+     "cohesion": 0.179,
+     "p90": 0.399,
+     "measured": 0.375,
+     "predicted": 0.54,
+     "abs_err": 0.165
+    },
+    {
+     "target": "CHEMBL4822",
+     "cohesion": 0.141,
+     "p90": 0.329,
+     "measured": 0.25,
+     "predicted": 0.669,
+     "abs_err": 0.419
+    },
+    {
+     "target": "CHEMBL3833502",
+     "cohesion": 0.162,
+     "p90": 0.355,
+     "measured": 0.688,
+     "predicted": 0.575,
+     "abs_err": 0.113
+    },
+    {
+     "target": "DUD-E/PPARG",
+     "cohesion": 0.213,
+     "p90": 0.238,
+     "measured": 1.25,
+     "predicted": 0.736,
+     "abs_err": 0.514
+    },
+    {
+     "target": "DUD-E/DPP4",
+     "cohesion": 0.136,
+     "p90": 0.186,
+     "measured": 0.875,
+     "predicted": 0.892,
+     "abs_err": 0.017
+    }
+   ],
+   "mae": 0.276,
+   "median_abs_err": 0.206,
+   "frac_within_tol": 0.462,
+   "passed": false
+  },
+  "comparator_cohesion": {
+   "rows": [
+    {
+     "target": "TCM/EGFR",
+     "cohesion": 0.336,
+     "p90": 0.465,
+     "measured": 0.425,
+     "predicted": 0.745,
+     "abs_err": 0.32
+    },
+    {
+     "target": "TCM/VEGFR2",
+     "cohesion": 0.387,
+     "p90": 0.433,
+     "measured": 0.55,
+     "predicted": 0.791,
+     "abs_err": 0.241
+    },
+    {
+     "target": "TCM/CDK2",
+     "cohesion": 0.448,
+     "p90": 0.417,
+     "measured": 0.75,
+     "predicted": 0.775,
+     "abs_err": 0.025
+    },
+    {
+     "target": "CHEMBL1973",
+     "cohesion": 0.216,
+     "p90": 0.514,
+     "measured": 1.062,
+     "predicted": 0.574,
+     "abs_err": 0.488
+    },
+    {
+     "target": "CHEMBL220",
+     "cohesion": 0.165,
+     "p90": 0.321,
+     "measured": 0.688,
+     "predicted": 0.566,
+     "abs_err": 0.122
+    },
+    {
+     "target": "CHEMBL221",
+     "cohesion": 0.127,
+     "p90": 0.485,
+     "measured": 0.062,
+     "predicted": 0.642,
+     "abs_err": 0.58
+    },
+    {
+     "target": "CHEMBL230",
+     "cohesion": 0.154,
+     "p90": 0.414,
+     "measured": 0.25,
+     "predicted": 0.614,
+     "abs_err": 0.364
+    },
+    {
+     "target": "CHEMBL235",
+     "cohesion": 0.265,
+     "p90": 0.378,
+     "measured": 0.812,
+     "predicted": 0.628,
+     "abs_err": 0.184
+    },
+    {
+     "target": "CHEMBL284",
+     "cohesion": 0.179,
+     "p90": 0.399,
+     "measured": 0.375,
+     "predicted": 0.61,
+     "abs_err": 0.235
+    },
+    {
+     "target": "CHEMBL4822",
+     "cohesion": 0.141,
+     "p90": 0.329,
+     "measured": 0.25,
+     "predicted": 0.611,
+     "abs_err": 0.361
+    },
+    {
+     "target": "CHEMBL3833502",
+     "cohesion": 0.162,
+     "p90": 0.355,
+     "measured": 0.688,
+     "predicted": 0.564,
+     "abs_err": 0.124
+    },
+    {
+     "target": "DUD-E/PPARG",
+     "cohesion": 0.213,
+     "p90": 0.238,
+     "measured": 1.25,
+     "predicted": 0.556,
+     "abs_err": 0.694
+    },
+    {
+     "target": "DUD-E/DPP4",
+     "cohesion": 0.136,
+     "p90": 0.186,
+     "measured": 0.875,
+     "predicted": 0.509,
+     "abs_err": 0.366
+    }
+   ],
+   "mae": 0.316,
+   "median_abs_err": 0.32,
+   "frac_within_tol": 0.308,
+   "passed": false
+  },
+  "comparator_p90": {
+   "rows": [
+    {
+     "target": "TCM/EGFR",
+     "cohesion": 0.336,
+     "p90": 0.465,
+     "measured": 0.425,
+     "predicted": 0.502,
+     "abs_err": 0.077
+    },
+    {
+     "target": "TCM/VEGFR2",
+     "cohesion": 0.387,
+     "p90": 0.433,
+     "measured": 0.55,
+     "predicted": 0.537,
+     "abs_err": 0.013
+    },
+    {
+     "target": "TCM/CDK2",
+     "cohesion": 0.448,
+     "p90": 0.417,
+     "measured": 0.75,
+     "predicted": 0.544,
+     "abs_err": 0.206
+    },
+    {
+     "target": "CHEMBL1973",
+     "cohesion": 0.216,
+     "p90": 0.514,
+     "measured": 1.062,
+     "predicted": 0.207,
+     "abs_err": 0.855
+    },
+    {
+     "target": "CHEMBL220",
+     "cohesion": 0.165,
+     "p90": 0.321,
+     "measured": 0.688,
+     "predicted": 0.707,
+     "abs_err": 0.019
+    },
+    {
+     "target": "CHEMBL221",
+     "cohesion": 0.127,
+     "p90": 0.485,
+     "measured": 0.062,
+     "predicted": 0.55,
+     "abs_err": 0.488
+    },
+    {
+     "target": "CHEMBL230",
+     "cohesion": 0.154,
+     "p90": 0.414,
+     "measured": 0.25,
+     "predicted": 0.598,
+     "abs_err": 0.348
+    },
+    {
+     "target": "CHEMBL235",
+     "cohesion": 0.265,
+     "p90": 0.378,
+     "measured": 0.812,
+     "predicted": 0.605,
+     "abs_err": 0.207
+    },
+    {
+     "target": "CHEMBL284",
+     "cohesion": 0.179,
+     "p90": 0.399,
+     "measured": 0.375,
+     "predicted": 0.608,
+     "abs_err": 0.233
+    },
+    {
+     "target": "CHEMBL4822",
+     "cohesion": 0.141,
+     "p90": 0.329,
+     "measured": 0.25,
+     "predicted": 0.743,
+     "abs_err": 0.493
+    },
+    {
+     "target": "CHEMBL3833502",
+     "cohesion": 0.162,
+     "p90": 0.355,
+     "measured": 0.688,
+     "predicted": 0.652,
+     "abs_err": 0.036
+    },
+    {
+     "target": "DUD-E/PPARG",
+     "cohesion": 0.213,
+     "p90": 0.238,
+     "measured": 1.25,
+     "predicted": 0.677,
+     "abs_err": 0.573
+    },
+    {
+     "target": "DUD-E/DPP4",
+     "cohesion": 0.136,
+     "p90": 0.186,
+     "measured": 0.875,
+     "predicted": 0.929,
+     "abs_err": 0.054
+    }
+   ],
+   "mae": 0.277,
+   "median_abs_err": 0.207,
+   "frac_within_tol": 0.385,
+   "passed": false
+  }
+ },
+ "verdict": {
+  "stage1_passed": false,
+  "statement": "Stage 1 未通过：连内部 CV 都不过 → 关闭该线，效率只作池内描述统计。",
+  "next": "无（该线关闭）"
+ }
+}

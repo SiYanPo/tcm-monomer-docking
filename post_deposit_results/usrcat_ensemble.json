@@ -1,0 +1,141 @@
+{
+ "purpose": "USRCAT 单构象 vs 多构象 ensemble 的分箱敏感性（评审 D-M1）",
+ "design": {
+  "n_conf": 10,
+  "embedding": "ETKDG, seed 42",
+  "optimisation": "MMFF, maxIters 200 (all conformers)",
+  "score": "每分子对参照集的最大余弦（正参照=其它阳性的所有构象）",
+  "metric": "池内 top-10 阳性数 / min(10, n_pos)"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_failed_embed": 1,
+   "tau5_ensemble": -0.9,
+   "all_negative": true,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "sim_median": 0.066,
+     "hits10": 8,
+     "fill": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "sim_median": 0.1,
+     "hits10": 8,
+     "fill": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 37,
+     "sim_median": 0.138,
+     "hits10": 7,
+     "fill": 0.875
+    },
+    {
+     "bin": 4,
+     "n_decoy": 37,
+     "sim_median": 0.208,
+     "hits10": 4,
+     "fill": 0.5
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "sim_median": 0.469,
+     "hits10": 2,
+     "fill": 0.25
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_failed_embed": 1,
+   "tau5_ensemble": -0.9,
+   "all_negative": true,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "sim_median": 0.055,
+     "hits10": 7,
+     "fill": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "sim_median": 0.086,
+     "hits10": 7,
+     "fill": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 38,
+     "sim_median": 0.118,
+     "hits10": 6,
+     "fill": 0.857
+    },
+    {
+     "bin": 4,
+     "n_decoy": 37,
+     "sim_median": 0.2,
+     "hits10": 5,
+     "fill": 0.714
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "sim_median": 0.444,
+     "hits10": 4,
+     "fill": 0.571
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_failed_embed": 1,
+   "tau5_ensemble": -0.6,
+   "all_negative": true,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "sim_median": 0.051,
+     "hits10": 6,
+     "fill": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "sim_median": 0.076,
+     "hits10": 6,
+     "fill": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 38,
+     "sim_median": 0.112,
+     "hits10": 6,
+     "fill": 1.0
+    },
+    {
+     "bin": 4,
+     "n_decoy": 38,
+     "sim_median": 0.195,
+     "hits10": 4,
+     "fill": 0.667
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "sim_median": 0.417,
+     "hits10": 4,
+     "fill": 0.667
+    }
+   ]
+  }
+ }
+}

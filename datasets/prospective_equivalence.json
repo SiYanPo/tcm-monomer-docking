@@ -1,0 +1,177 @@
+{
+ "purpose": "前瞻性等价物：冻结 v5.49 的梯度曲线，预测未参与调参靶点的 holdout 效率，再打开实测值比对。",
+ "preregistered": true,
+ "design": {
+  "n_pos": 25,
+  "n_decoy": 167,
+  "seed": 2026,
+  "actives": "pIC50 >= 7.0 (IC50 <= 100 nM)",
+  "decoys": "pIC50 <= 5.0 (IC50 >= 10 uM)，随机抽 167 个，不做相似度筛选",
+  "predictor": "TCM EGFR 绝对分箱梯度曲线（效率 vs decoy max-sim 中位数），分段线性插值",
+  "endpoint": "|预测效率 − 实测效率|",
+  "pass_rule": "≥3/5 靶点误差 ≤0.20",
+  "curve_points": [
+   [
+    0.086,
+    1.0
+   ],
+   [
+    0.114,
+    1.0
+   ],
+   [
+    0.167,
+    0.85
+   ],
+   [
+    0.214,
+    0.85
+   ],
+   [
+    0.267,
+    0.625
+   ],
+   [
+    0.333,
+    0.625
+   ],
+   [
+    0.435,
+    0.625
+   ],
+   [
+    0.556,
+    0.35
+   ],
+   [
+    0.806,
+    0.225
+   ]
+  ]
+ },
+ "targets": {
+  "CHEMBL220": {
+   "status": "OK",
+   "n_act_available": 267,
+   "n_dec_available": 410,
+   "n_pos_used": 25,
+   "n_decoy_used": 167,
+   "decoy_sim_median": 0.196,
+   "decoy_sim_p90": 0.318,
+   "decoy_sim_max": 0.638,
+   "decoy_sim_range": [
+    0.071,
+    0.638
+   ],
+   "predicted_efficiency": 0.85,
+   "interpolation": "INTERPOLATED",
+   "ceiling": 0.4,
+   "predicted_holdout": 0.34,
+   "measured_holdout": 0.225,
+   "measured_efficiency": 0.562,
+   "abs_error": 0.288,
+   "within_0.20": false,
+   "holdout_non_dominant": 0.225
+  },
+  "CHEMBL221": {
+   "status": "OK",
+   "n_act_available": 55,
+   "n_dec_available": 1050,
+   "n_pos_used": 25,
+   "n_decoy_used": 167,
+   "decoy_sim_median": 0.238,
+   "decoy_sim_p90": 0.361,
+   "decoy_sim_max": 0.778,
+   "decoy_sim_range": [
+    0.122,
+    0.778
+   ],
+   "predicted_efficiency": 0.748,
+   "interpolation": "INTERPOLATED",
+   "ceiling": 0.4,
+   "predicted_holdout": 0.299,
+   "measured_holdout": 0.125,
+   "measured_efficiency": 0.312,
+   "abs_error": 0.436,
+   "within_0.20": false,
+   "holdout_non_dominant": 0.03
+  },
+  "CHEMBL230": {
+   "status": "OK",
+   "n_act_available": 504,
+   "n_dec_available": 610,
+   "n_pos_used": 25,
+   "n_decoy_used": 167,
+   "decoy_sim_median": 0.219,
+   "decoy_sim_p90": 0.435,
+   "decoy_sim_max": 1.0,
+   "decoy_sim_range": [
+    0.087,
+    1.0
+   ],
+   "predicted_efficiency": 0.83,
+   "interpolation": "INTERPOLATED",
+   "ceiling": 0.4,
+   "predicted_holdout": 0.332,
+   "measured_holdout": 0.05,
+   "measured_efficiency": 0.125,
+   "abs_error": 0.705,
+   "within_0.20": false,
+   "holdout_non_dominant": 0.026
+  },
+  "CHEMBL235": {
+   "status": "OK",
+   "n_act_available": 405,
+   "n_dec_available": 214,
+   "n_pos_used": 25,
+   "n_decoy_used": 167,
+   "decoy_sim_median": 0.222,
+   "decoy_sim_p90": 0.354,
+   "decoy_sim_max": 0.59,
+   "decoy_sim_range": [
+    0.101,
+    0.59
+   ],
+   "predicted_efficiency": 0.815,
+   "interpolation": "INTERPOLATED",
+   "ceiling": 0.4,
+   "predicted_holdout": 0.326,
+   "measured_holdout": 0.5,
+   "measured_efficiency": 1.25,
+   "abs_error": 0.435,
+   "within_0.20": false,
+   "holdout_non_dominant": 0.292
+  },
+  "CHEMBL284": {
+   "status": "OK",
+   "n_act_available": 593,
+   "n_dec_available": 245,
+   "n_pos_used": 25,
+   "n_decoy_used": 167,
+   "decoy_sim_median": 0.235,
+   "decoy_sim_p90": 0.382,
+   "decoy_sim_max": 0.545,
+   "decoy_sim_range": [
+    0.095,
+    0.545
+   ],
+   "predicted_efficiency": 0.76,
+   "interpolation": "INTERPOLATED",
+   "ceiling": 0.4,
+   "predicted_holdout": 0.304,
+   "measured_holdout": 0.075,
+   "measured_efficiency": 0.187,
+   "abs_error": 0.573,
+   "within_0.20": false,
+   "holdout_non_dominant": 0.081
+  }
+ },
+ "summary": {
+  "n_targets_run": 5,
+  "n_within_0.20": 0,
+  "pass_rule_met": false,
+  "median_abs_error": 0.436,
+  "max_abs_error": 0.705
+ },
+ "verdict": "PROSPECTIVE_EQUIVALENT_FAILED：误差超过 ±0.2 的靶点占多数。曲线只能作**方向性**证据；skill 输出效率时必须加『未校准（历史误差中位 0.436）』标注，不得用于预算决策。"
+}

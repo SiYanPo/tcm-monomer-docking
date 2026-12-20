@@ -1,0 +1,502 @@
+{
+ "purpose": "expanded positives with proportional decoys: ceiling < 1 and hits@10 not saturated",
+ "created_utc": "2026-12-09T17:40:47+00:00",
+ "script": "gradient_expanded.py",
+ "script_sha256_16": "80b18e70e84589b5",
+ "design": {
+  "n_decoy_per_bin": 1000,
+  "topn": 10,
+  "cap": 50,
+  "pIC50_threshold": 7.0,
+  "cut_points": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.4,
+   0.5,
+   0.7,
+   1.01
+  ],
+  "identity_filter": "InChIKey block 1",
+  "holdout": "per-active LOO: each positive ranked against the decoy library; reference = other positives",
+  "metric": "per-active hit rate divided by chance = topn/(1+n_decoy); ef1pct uses k=1% of (1+n_decoy)"
+ },
+ "census": {
+  "AChE": {
+   "target": "CHEMBL220",
+   "n_pos_total": 267,
+   "n_pos_used": 50,
+   "ceiling": 0.2,
+   "n_candidates": 14076
+  },
+  "DPP4": {
+   "target": "CHEMBL284",
+   "n_pos_total": 593,
+   "n_pos_used": 50,
+   "ceiling": 0.2,
+   "n_candidates": 14074
+  },
+  "BACE1": {
+   "target": "CHEMBL4822",
+   "n_pos_total": 548,
+   "n_pos_used": 50,
+   "ceiling": 0.2,
+   "n_candidates": 14075
+  }
+ },
+ "targets": {
+  "AChE": {
+   "n_pos": 50,
+   "n_bins": 9,
+   "tau": -0.944,
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_decoy_actual": 38,
+     "decoy_sim_median": 0.091,
+     "holdout_hits": 50,
+     "n_pos": 50,
+     "holdout_rate": 1.0,
+     "chance_rate": 0.2564,
+     "enrichment_over_chance": 3.9,
+     "ef1pct": 39.0
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.14,
+     "holdout_hits": 50,
+     "n_pos": 50,
+     "holdout_rate": 1.0,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 100.1,
+     "ef1pct": 100.1
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.176,
+     "holdout_hits": 47,
+     "n_pos": 50,
+     "holdout_rate": 0.94,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 94.094,
+     "ef1pct": 94.09
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.216,
+     "holdout_hits": 44,
+     "n_pos": 50,
+     "holdout_rate": 0.88,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 88.088,
+     "ef1pct": 88.09
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.267,
+     "holdout_hits": 44,
+     "n_pos": 50,
+     "holdout_rate": 0.88,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 88.088,
+     "ef1pct": 88.09
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_decoy_actual": 431,
+     "decoy_sim_median": 0.329,
+     "holdout_hits": 37,
+     "n_pos": 50,
+     "holdout_rate": 0.74,
+     "chance_rate": 0.0231,
+     "enrichment_over_chance": 31.968,
+     "ef1pct": 77.76
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_decoy_actual": 111,
+     "decoy_sim_median": 0.441,
+     "holdout_hits": 33,
+     "n_pos": 50,
+     "holdout_rate": 0.66,
+     "chance_rate": 0.0893,
+     "enrichment_over_chance": 7.392,
+     "ef1pct": 73.92
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_decoy_actual": 143,
+     "decoy_sim_median": 0.582,
+     "holdout_hits": 11,
+     "n_pos": 50,
+     "holdout_rate": 0.22,
+     "chance_rate": 0.0694,
+     "enrichment_over_chance": 3.168,
+     "ef1pct": 25.92
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_decoy_actual": 58,
+     "decoy_sim_median": 0.792,
+     "holdout_hits": 4,
+     "n_pos": 50,
+     "holdout_rate": 0.08,
+     "chance_rate": 0.1695,
+     "enrichment_over_chance": 0.472,
+     "ef1pct": 2.36
+    }
+   ],
+   "enrichment_range": [
+    0.472,
+    100.1
+   ],
+   "hits_range": [
+    4,
+    50
+   ]
+  },
+  "DPP4": {
+   "n_pos": 50,
+   "n_bins": 9,
+   "tau": -0.972,
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_decoy_actual": 35,
+     "decoy_sim_median": 0.094,
+     "holdout_hits": 50,
+     "n_pos": 50,
+     "holdout_rate": 1.0,
+     "chance_rate": 0.2778,
+     "enrichment_over_chance": 3.6,
+     "ef1pct": 36.0
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.139,
+     "holdout_hits": 50,
+     "n_pos": 50,
+     "holdout_rate": 1.0,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 100.1,
+     "ef1pct": 100.1
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.172,
+     "holdout_hits": 49,
+     "n_pos": 50,
+     "holdout_rate": 0.98,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 98.098,
+     "ef1pct": 98.1
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.213,
+     "holdout_hits": 45,
+     "n_pos": 50,
+     "holdout_rate": 0.9,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 90.09,
+     "ef1pct": 90.09
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_decoy_actual": 363,
+     "decoy_sim_median": 0.263,
+     "holdout_hits": 42,
+     "n_pos": 50,
+     "holdout_rate": 0.84,
+     "chance_rate": 0.0275,
+     "enrichment_over_chance": 30.576,
+     "ef1pct": 76.44
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_decoy_actual": 249,
+     "decoy_sim_median": 0.353,
+     "holdout_hits": 37,
+     "n_pos": 50,
+     "holdout_rate": 0.74,
+     "chance_rate": 0.04,
+     "enrichment_over_chance": 18.5,
+     "ef1pct": 92.5
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_decoy_actual": 209,
+     "decoy_sim_median": 0.442,
+     "holdout_hits": 24,
+     "n_pos": 50,
+     "holdout_rate": 0.48,
+     "chance_rate": 0.0476,
+     "enrichment_over_chance": 10.08,
+     "ef1pct": 50.4
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_decoy_actual": 273,
+     "decoy_sim_median": 0.569,
+     "holdout_hits": 4,
+     "n_pos": 50,
+     "holdout_rate": 0.08,
+     "chance_rate": 0.0365,
+     "enrichment_over_chance": 2.192,
+     "ef1pct": 7.31
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_decoy_actual": 62,
+     "decoy_sim_median": 0.75,
+     "holdout_hits": 0,
+     "n_pos": 50,
+     "holdout_rate": 0.0,
+     "chance_rate": 0.1587,
+     "enrichment_over_chance": 0.0,
+     "ef1pct": 0.0
+    }
+   ],
+   "enrichment_range": [
+    0.0,
+    100.1
+   ],
+   "hits_range": [
+    0,
+    50
+   ]
+  },
+  "BACE1": {
+   "n_pos": 50,
+   "n_bins": 9,
+   "tau": -0.972,
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_decoy_actual": 48,
+     "decoy_sim_median": 0.092,
+     "holdout_hits": 50,
+     "n_pos": 50,
+     "holdout_rate": 1.0,
+     "chance_rate": 0.2041,
+     "enrichment_over_chance": 4.9,
+     "ef1pct": 49.0
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.14,
+     "holdout_hits": 49,
+     "n_pos": 50,
+     "holdout_rate": 0.98,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 98.098,
+     "ef1pct": 98.1
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.174,
+     "holdout_hits": 49,
+     "n_pos": 50,
+     "holdout_rate": 0.98,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 98.098,
+     "ef1pct": 98.1
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_decoy_actual": 1000,
+     "decoy_sim_median": 0.212,
+     "holdout_hits": 48,
+     "n_pos": 50,
+     "holdout_rate": 0.96,
+     "chance_rate": 0.01,
+     "enrichment_over_chance": 96.096,
+     "ef1pct": 96.1
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_decoy_actual": 298,
+     "decoy_sim_median": 0.264,
+     "holdout_hits": 47,
+     "n_pos": 50,
+     "holdout_rate": 0.94,
+     "chance_rate": 0.0334,
+     "enrichment_over_chance": 28.106,
+     "ef1pct": 93.69
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_decoy_actual": 213,
+     "decoy_sim_median": 0.345,
+     "holdout_hits": 41,
+     "n_pos": 50,
+     "holdout_rate": 0.82,
+     "chance_rate": 0.0467,
+     "enrichment_over_chance": 17.548,
+     "ef1pct": 87.74
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_decoy_actual": 208,
+     "decoy_sim_median": 0.451,
+     "holdout_hits": 34,
+     "n_pos": 50,
+     "holdout_rate": 0.68,
+     "chance_rate": 0.0478,
+     "enrichment_over_chance": 14.212,
+     "ef1pct": 71.06
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_decoy_actual": 248,
+     "decoy_sim_median": 0.58,
+     "holdout_hits": 6,
+     "n_pos": 50,
+     "holdout_rate": 0.12,
+     "chance_rate": 0.0402,
+     "enrichment_over_chance": 2.988,
+     "ef1pct": 14.94
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_decoy_actual": 63,
+     "decoy_sim_median": 0.758,
+     "holdout_hits": 2,
+     "n_pos": 50,
+     "holdout_rate": 0.04,
+     "chance_rate": 0.1562,
+     "enrichment_over_chance": 0.256,
+     "ef1pct": 0.0
+    }
+   ],
+   "enrichment_range": [
+    0.256,
+    98.098
+   ],
+   "hits_range": [
+    2,
+    50
+   ]
+  }
+ }
+}

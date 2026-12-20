@@ -1,0 +1,49 @@
+{
+ "created_utc": "2026-12-08T16:31:19+00:00",
+ "purpose": "把主梯度从 3 个 TCM 靶点扩展到 6 个跨化学空间靶点，检验「池构造效应」是否 pool-general",
+ "frozen": true,
+ "positives": {
+  "tcm": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "chembl": {
+   "CHEMBL220": {
+    "name": "AChE",
+    "threshold": "pIC50 >= 7.0"
+   },
+   "CHEMBL284": {
+    "name": "DPP4",
+    "threshold": "pIC50 >= 7.0"
+   },
+   "CHEMBL4822": {
+    "name": "BACE1",
+    "threshold": "pIC50 >= 7.0"
+   }
+  },
+  "cap": 8,
+  "seed": 2026
+ },
+ "decoys": "FIXED source across all targets: all cached ChEMBL molecules (deduplicated) + TCM library non-actives; positives removed by canonical SMILES",
+ "bins": {
+  "cut_points": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.4,
+   0.5,
+   0.7,
+   1.01
+  ],
+  "n_per_bin": 167,
+  "seed": 2026
+ },
+ "endpoint": "Kendall tau(bin median decoy max-similarity, in-sample hits@10) over 9 bins",
+ "pass_rule": "6 靶点全部 τ<0（或至少 5/6）且中位 τ 的靶点级 bootstrap CI 不跨 0",
+ "fallback_if_fail": "把「方向一致」收窄为「k/6 靶点方向一致」，如实报告反向靶点",
+ "script_sha256_16": "f3ea701c242860e4"
+}

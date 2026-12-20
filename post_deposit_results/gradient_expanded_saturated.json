@@ -1,0 +1,190 @@
+{
+ "purpose": "control run: 50 positives with only 167 decoys per bin; pool protocol saturates at 10/10",
+ "created_utc": "2026-12-09T15:30:00+00:00",
+ "protocol": "pool ranking, positives + 167 decoys, positives in Top-10",
+ "targets": {
+  "AChE": {
+   "n_pos": 50,
+   "n_decoy_per_bin": 167,
+   "tau": -0.417,
+   "bins": [
+    {
+     "bin": 0,
+     "n_decoy": 38,
+     "sim_median": 0.091,
+     "hits10": 10
+    },
+    {
+     "bin": 1,
+     "n_decoy": 167,
+     "sim_median": 0.14,
+     "hits10": 10
+    },
+    {
+     "bin": 2,
+     "n_decoy": 167,
+     "sim_median": 0.175,
+     "hits10": 10
+    },
+    {
+     "bin": 3,
+     "n_decoy": 167,
+     "sim_median": 0.215,
+     "hits10": 10
+    },
+    {
+     "bin": 4,
+     "n_decoy": 167,
+     "sim_median": 0.265,
+     "hits10": 10
+    },
+    {
+     "bin": 5,
+     "n_decoy": 167,
+     "sim_median": 0.333,
+     "hits10": 10
+    },
+    {
+     "bin": 6,
+     "n_decoy": 111,
+     "sim_median": 0.441,
+     "hits10": 10
+    },
+    {
+     "bin": 7,
+     "n_decoy": 143,
+     "sim_median": 0.582,
+     "hits10": 9
+    },
+    {
+     "bin": 8,
+     "n_decoy": 58,
+     "sim_median": 0.792,
+     "hits10": 2
+    }
+   ]
+  },
+  "DPP4": {
+   "n_pos": 50,
+   "n_decoy_per_bin": 167,
+   "tau": -0.417,
+   "bins": [
+    {
+     "bin": 0,
+     "n_decoy": 35,
+     "sim_median": 0.094,
+     "hits10": 10
+    },
+    {
+     "bin": 1,
+     "n_decoy": 167,
+     "sim_median": 0.14,
+     "hits10": 10
+    },
+    {
+     "bin": 2,
+     "n_decoy": 167,
+     "sim_median": 0.171,
+     "hits10": 10
+    },
+    {
+     "bin": 3,
+     "n_decoy": 167,
+     "sim_median": 0.213,
+     "hits10": 10
+    },
+    {
+     "bin": 4,
+     "n_decoy": 167,
+     "sim_median": 0.262,
+     "hits10": 10
+    },
+    {
+     "bin": 5,
+     "n_decoy": 167,
+     "sim_median": 0.356,
+     "hits10": 10
+    },
+    {
+     "bin": 6,
+     "n_decoy": 167,
+     "sim_median": 0.443,
+     "hits10": 10
+    },
+    {
+     "bin": 7,
+     "n_decoy": 167,
+     "sim_median": 0.576,
+     "hits10": 4
+    },
+    {
+     "bin": 8,
+     "n_decoy": 62,
+     "sim_median": 0.75,
+     "hits10": 0
+    }
+   ]
+  },
+  "BACE1": {
+   "n_pos": 50,
+   "n_decoy_per_bin": 167,
+   "tau": -0.417,
+   "bins": [
+    {
+     "bin": 0,
+     "n_decoy": 48,
+     "sim_median": 0.092,
+     "hits10": 10
+    },
+    {
+     "bin": 1,
+     "n_decoy": 167,
+     "sim_median": 0.14,
+     "hits10": 10
+    },
+    {
+     "bin": 2,
+     "n_decoy": 167,
+     "sim_median": 0.176,
+     "hits10": 10
+    },
+    {
+     "bin": 3,
+     "n_decoy": 167,
+     "sim_median": 0.211,
+     "hits10": 10
+    },
+    {
+     "bin": 4,
+     "n_decoy": 167,
+     "sim_median": 0.263,
+     "hits10": 10
+    },
+    {
+     "bin": 5,
+     "n_decoy": 167,
+     "sim_median": 0.345,
+     "hits10": 10
+    },
+    {
+     "bin": 6,
+     "n_decoy": 167,
+     "sim_median": 0.448,
+     "hits10": 10
+    },
+    {
+     "bin": 7,
+     "n_decoy": 167,
+     "sim_median": 0.58,
+     "hits10": 6
+    },
+    {
+     "bin": 8,
+     "n_decoy": 63,
+     "sim_median": 0.758,
+     "hits10": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "version": "v3_degeneracy_granularity_effectsize_expectation",
+ "definition_note": "EF5_div = hits * scaffolds/10; heuristic, not inferential",
+ "semantics": "TOP10_SELF_ENRICHMENT_WITH_SCAFFOLD_NULL_DIAGNOSTICS",
+ "null_hypotheses": {
+  "label_permutation": "activity labels are randomly assigned across the pool",
+  "scaffold_matched": "given scaffold identity, activity labels are randomly assigned within scaffold",
+  "note": "两个零假设回答不同问题，不是「严格性层级」。骨架匹配零分布中位数更高（阳性骨架在池中常见时更易进 Top10），说明它检验的是更宽松的问题：骨架本身可携带信号。因此只能并排报告，不能按「通过/不通过」使用。"
+ },
+ "K_permutation": 2000,
+ "K_scaffold_matched": 1000,
+ "degenerate_min_nonact": 2,
+ "targets": {
+  "EGFR": {
+   "granularity": "murcko",
+   "n_pool": 192,
+   "n_pos": 8,
+   "observed_ef5_div": 1.6,
+   "observed_hits10": 4,
+   "observed_scaffolds10": 4,
+   "standard_ef5": 9.6,
+   "loo_mean_percentile": 0.8619,
+   "null_permutation": {
+    "p50": 0.0,
+    "p95": 0.8,
+    "p99": 0.8,
+    "max_simulated": 1.2,
+    "p_empirical": 0.0005,
+    "k": 2000
+   },
+   "null_scaffold_matched": {
+    "p50": 1.2,
+    "p95": 1.6,
+    "p_empirical": 0.1968,
+    "k": 1000,
+    "n_nonact_per_scaffold": {
+     "O=c1cc(-c2ccccc2)oc2ccccc12": {
+      "n_pos": 4,
+      "n_nonact": 6
+     },
+     "C(=C\\c1ccccc1)/c1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 1
+     },
+     "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 1
+     },
+     "O=C1c2ccccc2C(=O)c2ccccc21": {
+      "n_pos": 1,
+      "n_nonact": 4
+     },
+     "O=c1c(-c2ccccc2)coc2ccccc12": {
+      "n_pos": 1,
+      "n_nonact": 3
+     }
+    },
+    "degenerate_scaffolds": [
+     "C(=C\\c1ccccc1)/c1ccccc1",
+     "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+    ],
+    "degenerate_min_nonact": 2,
+    "degenerate_active_fraction": 0.25,
+    "structurally_zero": false,
+    "max_simulated": 2.0
+   },
+   "effect_size": {
+    "observed_top10_hit_rate": 0.4,
+    "observed_hits10": 4,
+    "null_perm_p50_hits": 0.0,
+    "null_perm_p95_hits": 2.0,
+    "delta_vs_null_p50": 1.6,
+    "ratio_vs_null_p95": 2.0,
+    "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+   },
+   "null_expectation": {
+    "expected_hits_top10": 0.417,
+    "expected_scaffolds_top10_random_ranking": 9.486,
+    "expected_ef5_div_fixed_ranking": 0.167,
+    "expected_ef5_div_random_ranking": 0.395,
+    "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+   },
+   "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT",
+   "verdict_text": "骨架匹配零分布不显著，但存在退化层（非阳性成员<2），该零分布的可抽取空间过窄/过宽，不能解释为「富集可归因于骨架」。",
+   "granularity_sensitivity": {
+    "rows": {
+     "murcko": {
+      "observed_scaffolds10": 4,
+      "n_positive_scaffolds": 5,
+      "p_perm": 0.002,
+      "p_scaf": 0.2226,
+      "degenerate": [
+       "C(=C\\c1ccccc1)/c1ccccc1",
+       "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+      ],
+      "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+     },
+     "ring_system": {
+      "observed_scaffolds10": 1,
+      "n_positive_scaffolds": 1,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [],
+      "verdict": "SELF_ENRICHMENT_ABOVE_SCAFFOLD_NULL"
+     },
+     "generic_murcko": {
+      "observed_scaffolds10": 3,
+      "n_positive_scaffolds": 5,
+      "p_perm": 0.002,
+      "p_scaf": 0.1096,
+      "degenerate": [
+       "C1CCC(CCC2CCCCC2)CC1"
+      ],
+      "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+     }
+    },
+    "consistent": false,
+    "granularity_dependent": true,
+    "flag": "SCAFFOLD_GRANULARITY_DEPENDENT"
+   }
+  },
+  "VEGFR2": {
+   "granularity": "murcko",
+   "n_pool": 192,
+   "n_pos": 7,
+   "observed_ef5_div": 1.2,
+   "observed_hits10": 4,
+   "observed_scaffolds10": 3,
+   "standard_ef5": 10.971,
+   "loo_mean_percentile": 0.9147,
+   "null_permutation": {
+    "p50": 0.0,
+    "p95": 0.3,
+    "p99": 0.6,
+    "max_simulated": 0.9,
+    "p_empirical": 0.0005,
+    "k": 2000
+   },
+   "null_scaffold_matched": {
+    "p50": 0.6,
+    "p95": 0.9,
+    "p_empirical": 0.048,
+    "k": 1000,
+    "n_nonact_per_scaffold": {
+     "O=c1cc(-c2ccccc2)oc2ccccc12": {
+      "n_pos": 4,
+      "n_nonact": 6
+     },
+     "O=C1c2ccccc2C(=O)c2ccccc21": {
+      "n_pos": 1,
+      "n_nonact": 4
+     },
+     "C(=C\\c1ccccc1)/c1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 1
+     },
+     "O=c1c(-c2ccccc2)coc2ccccc12": {
+      "n_pos": 1,
+      "n_nonact": 3
+     }
+    },
+    "degenerate_scaffolds": [
+     "C(=C\\c1ccccc1)/c1ccccc1"
+    ],
+    "degenerate_min_nonact": 2,
+    "degenerate_active_fraction": 0.143,
+    "structurally_zero": false,
+    "max_simulated": 1.2
+   },
+   "effect_size": {
+    "observed_top10_hit_rate": 0.4,
+    "observed_hits10": 4,
+    "null_perm_p50_hits": 0.0,
+    "null_perm_p95_hits": 1.0,
+    "delta_vs_null_p50": 1.2,
+    "ratio_vs_null_p95": 4.0,
+    "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+   },
+   "null_expectation": {
+    "expected_hits_top10": 0.365,
+    "expected_scaffolds_top10_random_ranking": 9.486,
+    "expected_ef5_div_fixed_ranking": 0.109,
+    "expected_ef5_div_random_ranking": 0.346,
+    "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+   },
+   "verdict": "SELF_ENRICHMENT_ABOVE_NARROW_SCAFFOLD_NULL_CAVEAT",
+   "verdict_text": "高于骨架匹配零分布，但存在退化层（非阳性成员<2）使零分布偏窄，该显著性只能作保守下界，不能作强证据。",
+   "granularity_sensitivity": {
+    "rows": {
+     "murcko": {
+      "observed_scaffolds10": 3,
+      "n_positive_scaffolds": 4,
+      "p_perm": 0.002,
+      "p_scaf": 0.0498,
+      "degenerate": [
+       "C(=C\\c1ccccc1)/c1ccccc1"
+      ],
+      "verdict": "SELF_ENRICHMENT_ABOVE_NARROW_SCAFFOLD_NULL_CAVEAT"
+     },
+     "ring_system": {
+      "observed_scaffolds10": 1,
+      "n_positive_scaffolds": 1,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [],
+      "verdict": "SELF_ENRICHMENT_ABOVE_SCAFFOLD_NULL"
+     },
+     "generic_murcko": {
+      "observed_scaffolds10": 3,
+      "n_positive_scaffolds": 4,
+      "p_perm": 0.002,
+      "p_scaf": 0.0133,
+      "degenerate": [
+       "C1CCC(CCC2CCCCC2)CC1"
+      ],
+      "verdict": "SELF_ENRICHMENT_ABOVE_NARROW_SCAFFOLD_NULL_CAVEAT"
+     }
+    },
+    "consistent": true,
+    "granularity_dependent": false,
+    "flag": null
+   }
+  },
+  "CDK2": {
+   "granularity": "murcko",
+   "n_pool": 192,
+   "n_pos": 6,
+   "observed_ef5_div": 1.2,
+   "observed_hits10": 4,
+   "observed_scaffolds10": 3,
+   "standard_ef5": 12.8,
+   "loo_mean_percentile": 0.9459,
+   "null_permutation": {
+    "p50": 0.0,
+    "p95": 0.3,
+    "p99": 0.6,
+    "max_simulated": 0.9,
+    "p_empirical": 0.0005,
+    "k": 2000
+   },
+   "null_scaffold_matched": {
+    "p50": 0.9,
+    "p95": 1.2,
+    "p_empirical": 0.2947,
+    "k": 1000,
+    "n_nonact_per_scaffold": {
+     "O=c1cc(-c2ccccc2)oc2ccccc12": {
+      "n_pos": 4,
+      "n_nonact": 6
+     },
+     "O=c1c(-c2ccccc2)coc2ccccc12": {
+      "n_pos": 1,
+      "n_nonact": 3
+     },
+     "C(=C\\c1ccccc1)/c1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 1
+     }
+    },
+    "degenerate_scaffolds": [
+     "C(=C\\c1ccccc1)/c1ccccc1"
+    ],
+    "degenerate_min_nonact": 2,
+    "degenerate_active_fraction": 0.167,
+    "structurally_zero": false,
+    "max_simulated": 1.5
+   },
+   "effect_size": {
+    "observed_top10_hit_rate": 0.4,
+    "observed_hits10": 4,
+    "null_perm_p50_hits": 0.0,
+    "null_perm_p95_hits": 1.0,
+    "delta_vs_null_p50": 1.2,
+    "ratio_vs_null_p95": 4.0,
+    "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+   },
+   "null_expectation": {
+    "expected_hits_top10": 0.312,
+    "expected_scaffolds_top10_random_ranking": 9.486,
+    "expected_ef5_div_fixed_ranking": 0.094,
+    "expected_ef5_div_random_ranking": 0.296,
+    "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+   },
+   "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT",
+   "verdict_text": "骨架匹配零分布不显著，但存在退化层（非阳性成员<2），该零分布的可抽取空间过窄/过宽，不能解释为「富集可归因于骨架」。",
+   "granularity_sensitivity": {
+    "rows": {
+     "murcko": {
+      "observed_scaffolds10": 3,
+      "n_positive_scaffolds": 3,
+      "p_perm": 0.002,
+      "p_scaf": 0.3123,
+      "degenerate": [
+       "C(=C\\c1ccccc1)/c1ccccc1"
+      ],
+      "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+     },
+     "ring_system": {
+      "observed_scaffolds10": 1,
+      "n_positive_scaffolds": 1,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [],
+      "verdict": "SELF_ENRICHMENT_ABOVE_SCAFFOLD_NULL"
+     },
+     "generic_murcko": {
+      "observed_scaffolds10": 3,
+      "n_positive_scaffolds": 3,
+      "p_perm": 0.002,
+      "p_scaf": 0.1628,
+      "degenerate": [
+       "C1CCC(CCC2CCCCC2)CC1"
+      ],
+      "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+     }
+    },
+    "consistent": false,
+    "granularity_dependent": true,
+    "flag": "SCAFFOLD_GRANULARITY_DEPENDENT"
+   }
+  }
+ }
+}

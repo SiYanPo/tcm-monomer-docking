@@ -1,0 +1,65 @@
+{
+ "per_target": [
+  {
+   "target": "1e66",
+   "n_decoy": 91,
+   "n_strict": 91,
+   "auc_all": 0.932,
+   "auc_strict": 0.932,
+   "doppelganger": 0.106
+  },
+  {
+   "target": "1mq6",
+   "n_decoy": 95,
+   "n_strict": 91,
+   "auc_all": 0.803,
+   "auc_strict": 0.812,
+   "doppelganger": 0.134
+  },
+  {
+   "target": "1nvq",
+   "n_decoy": 92,
+   "n_strict": 83,
+   "auc_all": 0.676,
+   "auc_strict": 0.716,
+   "doppelganger": 0.166
+  },
+  {
+   "target": "1o3f",
+   "n_decoy": 94,
+   "n_strict": 85,
+   "auc_all": 0.949,
+   "auc_strict": 1.0,
+   "doppelganger": 0.145
+  },
+  {
+   "target": "1u1b",
+   "n_decoy": 92,
+   "n_strict": 86,
+   "auc_all": 0.989,
+   "auc_strict": 1.0,
+   "doppelganger": 0.13
+  },
+  {
+   "target": "2al5",
+   "n_decoy": 94,
+   "n_strict": 87,
+   "auc_all": 0.806,
+   "auc_strict": 0.832,
+   "doppelganger": 0.139
+  },
+  {
+   "target": "2cet",
+   "n_decoy": 94,
+   "n_strict": 91,
+   "auc_all": 0.872,
+   "auc_strict": 0.901,
+   "doppelganger": 0.136
+  }
+ ],
+ "mean_auc_all": 0.861,
+ "mean_auc_strict": 0.885,
+ "delta": 0.024,
+ "verdict": "ECFP4_ROBUST",
+ "method": "用现有 CASF 诱饵做 Tanimoto≤0.2 严格过滤（等价 LUDe 核心逻辑，无需下载 ChEMBL）"
+}

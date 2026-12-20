@@ -1,0 +1,232 @@
+{
+ "n_flavonoid": 25,
+ "subclass_counts": {
+  "flavone_flavonol": 20,
+  "isoflavone": 5
+ },
+ "n_glycoside_merged": 11,
+ "within_series": {
+  "mean_pct": 0.9278,
+  "median_pct": 0.9021,
+  "ci95": [
+   0.9154,
+   0.9408
+  ],
+  "n": 25,
+  "mean_tanimoto": 0.8298,
+  "tanimoto_ci95": [
+   0.7739,
+   0.8879
+  ]
+ },
+ "cross_series": {
+  "mean_pct": 0.8936,
+  "median_pct": 0.9098,
+  "ci95": [
+   0.8698,
+   0.9161
+  ],
+  "n": 25,
+  "mean_tanimoto": 0.4033,
+  "tanimoto_ci95": [
+   0.3681,
+   0.4372
+  ]
+ },
+ "delta_pct": 0.0342,
+ "delta_tanimoto": 0.4265,
+ "per_molecule": [
+  {
+   "name": "quercetin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9536082474226805
+  },
+  {
+   "name": "kaempferol",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9742268041237113
+  },
+  {
+   "name": "luteolin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9329896907216495
+  },
+  {
+   "name": "apigenin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9690721649484536
+  },
+  {
+   "name": "baicalein",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.8969072164948454,
+   "pct_cross": 0.788659793814433
+  },
+  {
+   "name": "baicalin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.8969072164948454,
+   "pct_cross": 0.7628865979381443
+  },
+  {
+   "name": "wogonin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.8865979381443299,
+   "pct_cross": 0.7680412371134021
+  },
+  {
+   "name": "rutin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9226804123711341
+  },
+  {
+   "name": "hyperoside",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.9097938144329897
+  },
+  {
+   "name": "isorhamnetin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9278350515463918
+  },
+  {
+   "name": "myricetin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9381443298969072
+  },
+  {
+   "name": "fisetin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.8917525773195877,
+   "pct_cross": 0.9484536082474226
+  },
+  {
+   "name": "galangin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.9432989690721649
+  },
+  {
+   "name": "puerarin",
+   "subclass": "isoflavone",
+   "pct_within": 0.979381443298969,
+   "pct_cross": 0.8711340206185567
+  },
+  {
+   "name": "daidzein",
+   "subclass": "isoflavone",
+   "pct_within": 0.979381443298969,
+   "pct_cross": 0.8762886597938144
+  },
+  {
+   "name": "genistein",
+   "subclass": "isoflavone",
+   "pct_within": 0.979381443298969,
+   "pct_cross": 0.8865979381443299
+  },
+  {
+   "name": "formononetin",
+   "subclass": "isoflavone",
+   "pct_within": 0.979381443298969,
+   "pct_cross": 0.8608247422680413
+  },
+  {
+   "name": "calycosin",
+   "subclass": "isoflavone",
+   "pct_within": 0.979381443298969,
+   "pct_cross": 0.865979381443299
+  },
+  {
+   "name": "icariin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.8324742268041238
+  },
+  {
+   "name": "epimedin C",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.8324742268041238
+  },
+  {
+   "name": "vitexin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.961340206185567
+  },
+  {
+   "name": "isovitexin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.961340206185567
+  },
+  {
+   "name": "orientin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9510309278350515,
+   "pct_cross": 0.9097938144329897
+  },
+  {
+   "name": "swertisin",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.8969072164948454
+  },
+  {
+   "name": "icariside II",
+   "subclass": "flavone_flavonol",
+   "pct_within": 0.9020618556701031,
+   "pct_cross": 0.845360824742268
+  }
+ ],
+ "by_subclass": {
+  "flavone_flavonol": {
+   "n": 20,
+   "within_mean": 0.8379,
+   "within_ci95": [
+    0.7739,
+    0.9021
+   ],
+   "cross_mean": 0.3908,
+   "cross_ci95": [
+    0.3512,
+    0.4312
+   ],
+   "delta": 0.4471,
+   "note": "主结论来源"
+  },
+  "isoflavone": {
+   "n": 5,
+   "within_mean": 0.7974,
+   "within_ci95": [
+    0.6909,
+    0.9038
+   ],
+   "cross_mean": 0.4531,
+   "cross_ci95": [
+    0.4108,
+    0.5082
+   ],
+   "delta": 0.3443,
+   "note": "样本仅 5 个，其 within 值由 4 个同亚类分子支撑，CI 宽且不宜单独下结论——主要结论由 flavone/flavonol 支撑"
+  }
+ },
+ "subclass_dependency": {
+  "primary": "flavone_flavonol",
+  "secondary": "isoflavone",
+  "conclusion_holds_without_isoflavone": true,
+  "note": "剔除 isoflavone 后仅用 flavone/flavonol（20 个）重算，若 delta 仍 ≥0.15 则主结论不依赖小样本亚类。"
+ },
+ "verdict": "WITHIN_SERIES_ADVANTAGE",
+ "verdict_text": "同系列最大相似度 0.830 [0.7739, 0.8879] vs 跨系列 0.403 [0.3681, 0.4372]，差 +0.427（n=25）；以全库为参照的百分位 0.928 vs 0.894。两者绝对相似度差 +0.43，同系列互认显著优于跨系列，支持「within-series ranker」定位；但这是「同类互认」，**不等于活性富集**（EF5 仍需活性标签，仅 5 个阳性）。",
+ "caveat": "① 参考集与测试集同属库内分子（留一已排除自身，但仍属同一化学空间）；② 25 个黄酮中仅 5 个有 EGFR 活性标签，故本指标测「互认」不测「活性」；③ isoflavone 仅 5 个，其亚类百分位不稳定，主要结论由 flavone/flavonol 支撑。",
+ "public_data_note": "ChEMBL 补样实测不可行：EGFR 6000 个结构中仅 3 个黄酮、α-葡萄糖苷酶 551 个中 0–1 个；且 ChEMBL 子结构检索接口失效。"
+}

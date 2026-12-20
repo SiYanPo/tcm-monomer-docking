@@ -1,0 +1,365 @@
+{
+ "definitions": {
+  "hits@10": "前 10 名中的阳性数",
+  "scaffolds@10": "前 10 名的不同 Murcko 骨架数",
+  "EF5": "(hits/npos)/(10/N)",
+  "EF5_div": "hits × (scaffolds/10)  ← 0–10 量纲",
+  "EF5_div_norm": "EF5 × (scaffolds/10)  ← 保 EF5 量纲，推荐对外",
+  "spread@10": "Top10 平均两两 Tanimoto 距离（化学空间分散度）"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pool": 192,
+   "n_pos": 8,
+   "actives": [
+    "quercetin",
+    "luteolin",
+    "resveratrol",
+    "egcg",
+    "emodin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "signals": {
+    "ECFP4": {
+     "hits10": 4,
+     "scaffolds10": 4,
+     "ef5": 9.6,
+     "ef5_div": 1.6,
+     "ef5_div_norm": 3.84,
+     "spread10": 0.6,
+     "top10": [
+      "gallocatechin_gallate",
+      "ecg",
+      "galangin",
+      "kaempferol",
+      "quercetin",
+      "apigenin",
+      "luteolin",
+      "myricetin",
+      "isorhamnetin",
+      "physcion"
+     ],
+     "spread_within_random_ci": false,
+     "ef5_div_ci95": [
+      0.3,
+      2.1
+     ],
+     "ef5_div_sd": 0.49
+    },
+    "Vina": {
+     "hits10": 0,
+     "scaffolds10": 10,
+     "ef5": 0.0,
+     "ef5_div": 0.0,
+     "ef5_div_norm": 0.0,
+     "spread10": 0.846,
+     "top10": [
+      "amentoflavone",
+      "diosgenin",
+      "silymarin",
+      "sanguinarine",
+      "withanolide_d",
+      "ginsenoside_rg1",
+      "orientin",
+      "swertisin",
+      "evodiamine",
+      "silybin"
+     ],
+     "spread_within_random_ci": true,
+     "ef5_div_ci95": [
+      0.0,
+      0.0
+     ],
+     "ef5_div_sd": 0.0
+    }
+   },
+   "random_baseline": {
+    "n_perm": 10000,
+    "hits10_mean": 0.43,
+    "hits10_ci95": [
+     0.0,
+     2.0
+    ],
+    "scaffolds10_mean": 9.5,
+    "scaffolds10_ci95": [
+     8.0,
+     10.0
+    ],
+    "scaffolds10_p95": 10.0,
+    "p_ecfp4_at_most_observed": 0.0,
+    "ecfp4_below_random_ci": true,
+    "spread10_mean": 0.886,
+    "spread10_ci95": [
+     0.839,
+     0.919
+    ],
+    "spread10_sd": 0.02
+   }
+  },
+  "VEGFR2": {
+   "n_pool": 192,
+   "n_pos": 7,
+   "actives": [
+    "quercetin",
+    "emodin",
+    "resveratrol",
+    "luteolin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "signals": {
+    "ECFP4": {
+     "hits10": 4,
+     "scaffolds10": 3,
+     "ef5": 10.97,
+     "ef5_div": 1.2,
+     "ef5_div_norm": 3.29,
+     "spread10": 0.571,
+     "top10": [
+      "galangin",
+      "kaempferol",
+      "quercetin",
+      "apigenin",
+      "luteolin",
+      "myricetin",
+      "isorhamnetin",
+      "physcion",
+      "amentoflavone",
+      "chrysophanol"
+     ],
+     "spread_within_random_ci": false,
+     "ef5_div_ci95": [
+      0.3,
+      2.0
+     ],
+     "ef5_div_sd": 0.47
+    },
+    "Vina": {
+     "hits10": 1,
+     "scaffolds10": 8,
+     "ef5": 2.74,
+     "ef5_div": 0.8,
+     "ef5_div_norm": 2.19,
+     "spread10": 0.833,
+     "top10": [
+      "squalene",
+      "coptisine",
+      "daidzein",
+      "formononetin",
+      "piceatannol",
+      "honokiol",
+      "piceid",
+      "catechin",
+      "arctigenin",
+      "resveratrol"
+     ],
+     "spread_within_random_ci": false,
+     "ef5_div_ci95": [
+      0.0,
+      2.0
+     ],
+     "ef5_div_sd": 0.59
+    }
+   },
+   "random_baseline": {
+    "n_perm": 10000,
+    "hits10_mean": 0.37,
+    "hits10_ci95": [
+     0.0,
+     2.0
+    ],
+    "scaffolds10_mean": 9.49,
+    "scaffolds10_ci95": [
+     8.0,
+     10.0
+    ],
+    "scaffolds10_p95": 10.0,
+    "p_ecfp4_at_most_observed": 0.0,
+    "ecfp4_below_random_ci": true,
+    "spread10_mean": 0.886,
+    "spread10_ci95": [
+     0.837,
+     0.919
+    ],
+    "spread10_sd": 0.021
+   }
+  },
+  "CDK2": {
+   "n_pool": 192,
+   "n_pos": 6,
+   "actives": [
+    "quercetin",
+    "luteolin",
+    "apigenin",
+    "kaempferol",
+    "genistein",
+    "resveratrol"
+   ],
+   "signals": {
+    "ECFP4": {
+     "hits10": 4,
+     "scaffolds10": 3,
+     "ef5": 12.8,
+     "ef5_div": 1.2,
+     "ef5_div_norm": 3.84,
+     "spread10": 0.522,
+     "top10": [
+      "galangin",
+      "kaempferol",
+      "quercetin",
+      "apigenin",
+      "luteolin",
+      "myricetin",
+      "isorhamnetin",
+      "amentoflavone",
+      "fisetin",
+      "piceatannol"
+     ],
+     "spread_within_random_ci": false,
+     "ef5_div_ci95": [
+      0.3,
+      2.0
+     ],
+     "ef5_div_sd": 0.46
+    },
+    "Vina": {
+     "hits10": 0,
+     "scaffolds10": 10,
+     "ef5": 0.0,
+     "ef5_div": 0.0,
+     "ef5_div_norm": 0.0,
+     "spread10": 0.857,
+     "top10": [
+      "amentoflavone",
+      "withaferin_a",
+      "rutaecarpine",
+      "tanshinone_iia",
+      "icariside_ii",
+      "coptisine",
+      "cryptotanshinone",
+      "evodiamine",
+      "epiberberine",
+      "sanguinarine"
+     ],
+     "spread_within_random_ci": true,
+     "ef5_div_ci95": [
+      0.0,
+      0.0
+     ],
+     "ef5_div_sd": 0.0
+    }
+   },
+   "random_baseline": {
+    "n_perm": 10000,
+    "hits10_mean": 0.31,
+    "hits10_ci95": [
+     0.0,
+     2.0
+    ],
+    "scaffolds10_mean": 9.49,
+    "scaffolds10_ci95": [
+     8.0,
+     10.0
+    ],
+    "scaffolds10_p95": 10.0,
+    "p_ecfp4_at_most_observed": 0.0,
+    "ecfp4_below_random_ci": true,
+    "spread10_mean": 0.886,
+    "spread10_ci95": [
+     0.836,
+     0.919
+    ],
+    "spread10_sd": 0.021
+   }
+  }
+ },
+ "penalty_sensitivity": {
+  "functions": {
+   "linear": "EF5 × s/10",
+   "sqrt": "EF5 × sqrt(s/10)",
+   "exponential": "EF5 × exp(s/10-1)",
+   "inverse": "EF5 × (1-(10-s)/10)"
+  },
+  "values": {
+   "linear": {
+    "EGFR/ECFP4": 3.84,
+    "EGFR/Vina": 0.0,
+    "VEGFR2/ECFP4": 3.291,
+    "VEGFR2/Vina": 2.192,
+    "CDK2/ECFP4": 3.84,
+    "CDK2/Vina": 0.0
+   },
+   "sqrt": {
+    "EGFR/ECFP4": 6.072,
+    "EGFR/Vina": 0.0,
+    "VEGFR2/ECFP4": 6.009,
+    "VEGFR2/Vina": 2.451,
+    "CDK2/ECFP4": 7.011,
+    "CDK2/Vina": 0.0
+   },
+   "exponential": {
+    "EGFR/ECFP4": 5.269,
+    "EGFR/Vina": 0.0,
+    "VEGFR2/ECFP4": 5.448,
+    "VEGFR2/Vina": 2.243,
+    "CDK2/ECFP4": 6.356,
+    "CDK2/Vina": 0.0
+   },
+   "inverse": {
+    "EGFR/ECFP4": 3.84,
+    "EGFR/Vina": 0.0,
+    "VEGFR2/ECFP4": 3.291,
+    "VEGFR2/Vina": 2.192,
+    "CDK2/ECFP4": 3.84,
+    "CDK2/Vina": 0.0
+   }
+  },
+  "spearman_vs_linear": {
+   "sqrt": 1.0,
+   "exponential": 0.943,
+   "inverse": 1.0
+  },
+  "verdict": "MOSTLY_ROBUST_MINOR_SWAPS",
+  "inversions_vs_linear": {
+   "sqrt": {
+    "n_inversions": 1,
+    "examples": [
+     [
+      "EGFR/ECFP4",
+      "CDK2/ECFP4"
+     ]
+    ]
+   },
+   "exponential": {
+    "n_inversions": 2,
+    "examples": [
+     [
+      "EGFR/ECFP4",
+      "CDK2/ECFP4"
+     ],
+     [
+      "EGFR/ECFP4",
+      "VEGFR2/ECFP4"
+     ]
+    ]
+   },
+   "inverse": {
+    "n_inversions": 0,
+    "examples": []
+   }
+  },
+  "note": "Spearman=1.0 表示该惩罚函数下 6 个组合的排序与线性加权完全一致。实测的少量交换**只发生在 ECFP4 三个靶点之间**（EGFR 与 CDK2 的 EF5_div 恰好同为 3.84，平局导致顺序不稳）；**ECFP4 与 Vina 的相对关系在所有惩罚函数下都不变**（Vina EF5=0，任何乘法惩罚均归零）。因此公式选择不影响主结论。"
+ },
+ "findings": [
+  "EGFR: ECFP4 骨架 4 低于随机 95% CI 下界 8.0（p=<1e-4） → 同质化统计显著；EF5=9.6，EF5_div=1.6 CI[0.3, 2.1]",
+  "EGFR: Vina 骨架 10 与随机 9.5 不可区分，hits@10=0 → 多样性来自随机",
+  "VEGFR2: ECFP4 骨架 3 低于随机 95% CI 下界 8.0（p=<1e-4） → 同质化统计显著；EF5=10.97，EF5_div=1.2 CI[0.3, 2.0]",
+  "VEGFR2: Vina 骨架 8 与随机 9.49 不可区分，hits@10=1 → 多样性来自随机",
+  "CDK2: ECFP4 骨架 3 低于随机 95% CI 下界 8.0（p=<1e-4） → 同质化统计显著；EF5=12.8，EF5_div=1.2 CI[0.3, 2.0]",
+  "CDK2: Vina 骨架 10 与随机 9.49 不可区分，hits@10=0 → 多样性来自随机"
+ ],
+ "verdict": "EF5 必须与骨架数并列；ECFP4 的骨架数低于随机 95% CI 下界（统计显著同质化），EF5_div 的 bootstrap CI 用于表达该指标的不确定性。"
+}

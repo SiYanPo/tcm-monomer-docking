@@ -1,0 +1,1376 @@
+{
+ "n": 24,
+ "done": true,
+ "source": "首轮4 + 续跑20",
+ "method": "MM/GBSA igb=8 单帧+最小化，saltcon 0.15/0.0 双对照",
+ "rows": [
+  {
+   "code": "4gqq",
+   "seconds": 1303.1,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -20.1729,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -16.8082,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 26.1609,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.0595,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -13.8797,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -36.9811                0.0000              0.0000\nDELTA G solv                23.1014                0.0000              0.0000\n\nDELTA TOTAL                -13.8797                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -20.1729,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -16.8082,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 26.1614,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.0595,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -13.8792,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -13.8797,
+   "sd": 0.0,
+   "salt_sensitivity": 0.0,
+   "dE_interaction": -10.82,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4gqq/4gqq_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4gqq/4gqq_ligand.sdf",
+   "exp_plogk": 2.89
+  },
+  {
+   "code": "4ahr",
+   "seconds": 563.0,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -32.9213,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 0.9009,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 18.3537,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.6613,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -17.328,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -32.0204                0.0000              0.0000\nDELTA G solv                14.6924                0.0000              0.0000\n\nDELTA TOTAL                -17.3280                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -32.9213,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 0.9009,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 18.3412,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.6613,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -17.3405,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -17.328,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -13.67,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4ahr/4ahr_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4ahr/4ahr_ligand.sdf",
+   "exp_plogk": 2.19
+  },
+  {
+   "code": "3ao5",
+   "seconds": 463.5,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -40.0016,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -14.9056,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 34.8493,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.8854,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -23.9433,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -54.9072                0.0000              0.0000\nDELTA G solv                30.9639                0.0000              0.0000\n\nDELTA TOTAL                -23.9433                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -40.0016,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -14.9056,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 34.8269,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.8854,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -23.9657,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -23.9433,
+   "sd": 0.0,
+   "salt_sensitivity": 0.02,
+   "dE_interaction": -20.06,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3ao5/3ao5_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3ao5/3ao5_ligand.sdf",
+   "exp_plogk": 2.23
+  },
+  {
+   "code": "3b3s",
+   "seconds": 481.6,
+   "ligand_charge": -1,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -18.4015,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 434.6169,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -415.4329,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.257,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -2.4745,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                416.2154                0.0000              0.0000\nDELTA G solv              -418.6899                0.0000              0.0000\n\nDELTA TOTAL                 -2.4745                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -18.4015,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 434.6169,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -412.0134,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.257,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 0.945,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -2.4745,
+   "sd": 0.0,
+   "salt_sensitivity": 3.42,
+   "dE_interaction": 0.78,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3b3s/3b3s_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3b3s/3b3s_ligand.sdf",
+   "exp_plogk": 2.55
+  },
+  {
+   "code": "4ipn",
+   "seconds": 2585.8,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -36.5095,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -79.6353,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 90.4959,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.5334,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.1823,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas               -116.1448                0.0000              0.0000\nDELTA G solv                83.9625                0.0000              0.0000\n\nDELTA TOTAL                -32.1823                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -36.5095,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -79.6353,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 90.501,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.5334,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.1772,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -32.1823,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -25.65,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4ipn/4ipn_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4ipn/4ipn_ligand.sdf",
+   "exp_plogk": 3.39
+  },
+  {
+   "code": "1jys",
+   "seconds": 617.7,
+   "ligand_charge": -1,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -18.1966,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 285.9558,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -263.8635,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -2.3074,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 1.5883,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                267.7592                0.0000              0.0000\nDELTA G solv              -266.1709                0.0000              0.0000\n\nDELTA TOTAL                  1.5883                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -18.1966,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 285.9558,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -260.9353,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -2.3074,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 4.5165,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": 1.5883,
+   "sd": 0.0,
+   "salt_sensitivity": 2.93,
+   "dE_interaction": 3.9,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1jys/1jys_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1jys/1jys_ligand.sdf",
+   "exp_plogk": 3.52
+  },
+  {
+   "code": "4g0p",
+   "seconds": 131.2,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -25.0894,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -42.6584,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 119.345,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.0674,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 47.5298,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -67.7478                0.0000              0.0000\nDELTA G solv               115.2776                0.0000              0.0000\n\nDELTA TOTAL                 47.5298                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -25.0894,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -42.6584,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 119.304,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.0674,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 47.4888,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": 47.5298,
+   "sd": 0.0,
+   "salt_sensitivity": 0.04,
+   "dE_interaction": 51.6,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4g0p/4g0p_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4g0p/4g0p_ligand.sdf",
+   "exp_plogk": 3.01
+  },
+  {
+   "code": "4bkt",
+   "seconds": 401.9,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -27.8622,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -27.5476,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 29.5315,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.4756,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -29.3539,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -55.4098                0.0000              0.0000\nDELTA G solv                26.0559                0.0000              0.0000\n\nDELTA TOTAL                -29.3539                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -27.8622,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -27.5476,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 29.5226,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.4756,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -29.3628,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -29.3539,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -25.88,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4bkt/4bkt_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4bkt/4bkt_ligand.sdf",
+   "exp_plogk": 3.62
+  },
+  {
+   "code": "6gj6",
+   "seconds": 141.3,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -38.8557,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -32.3282,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 43.6414,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.8685,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.411,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -71.1839                0.0000              0.0000\nDELTA G solv                38.7729                0.0000              0.0000\n\nDELTA TOTAL                -32.4110                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -38.8557,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -32.3282,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 43.655,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.8685,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.3974,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -32.411,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -27.54,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/6gj6/6gj6_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/6gj6/6gj6_ligand.sdf",
+   "exp_plogk": 4.7
+  },
+  {
+   "code": "2a4m",
+   "seconds": 1262.0,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -26.2752,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 29.7416,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -9.5703,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.3494,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -9.4533,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                  3.4664                0.0000              0.0000\nDELTA G solv               -12.9197                0.0000              0.0000\n\nDELTA TOTAL                 -9.4533                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -26.2752,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": 29.7416,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -9.4629,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.3494,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -9.3459,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -9.4533,
+   "sd": 0.0,
+   "salt_sensitivity": 0.11,
+   "dE_interaction": -6.1,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2a4m/2a4m_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2a4m/2a4m_ligand.sdf",
+   "exp_plogk": 4.52
+  },
+  {
+   "code": "4pnu",
+   "seconds": 1490.1,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -36.3392,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -47.3121,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 55.257,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.7437,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -33.138,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -83.6513                0.0000              0.0000\nDELTA G solv                50.5133                0.0000              0.0000\n\nDELTA TOTAL                -33.1380                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -36.3392,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -47.3121,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 55.1883,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.7437,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -33.2067,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -33.138,
+   "sd": 0.0,
+   "salt_sensitivity": 0.07,
+   "dE_interaction": -28.39,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4pnu/4pnu_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4pnu/4pnu_ligand.sdf",
+   "exp_plogk": 4.89
+  },
+  {
+   "code": "4i3z",
+   "seconds": 1047.3,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -34.7117,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -53.8707,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -61.6205,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.7015,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -155.9044,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -88.5824                0.0000              0.0000\nDELTA G solv               -67.3220                0.0000              0.0000\n\nDELTA TOTAL               -155.9044                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -34.7117,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -53.8707,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -61.631,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.7015,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -155.9149,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -155.9044,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -150.2,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4i3z/4i3z_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4i3z/4i3z_ligand.sdf",
+   "exp_plogk": 4.29
+  },
+  {
+   "code": "5d3p",
+   "seconds": 201.6,
+   "ligand_charge": -1,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -39.1579,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -26.3683,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 49.9055,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.1896,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -20.8103,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -65.5262                0.0000              0.0000\nDELTA G solv                44.7159                0.0000              0.0000\n\nDELTA TOTAL                -20.8103                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -39.1579,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -26.3683,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 49.8091,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.1896,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -20.9067,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -20.8103,
+   "sd": 0.0,
+   "salt_sensitivity": 0.1,
+   "dE_interaction": -15.62,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/5d3p/5d3p_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/5d3p/5d3p_ligand.sdf",
+   "exp_plogk": 5.13
+  },
+  {
+   "code": "1q65",
+   "seconds": 557.5,
+   "ligand_charge": -1,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -35.3306,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -4.5383,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 43.5434,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.6948,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -1.0203,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -39.8689                0.0000              0.0000\nDELTA G solv                38.8486                0.0000              0.0000\n\nDELTA TOTAL                 -1.0203                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -35.3306,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -4.5383,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 43.6256,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.6948,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -0.9381,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -1.0203,
+   "sd": 0.0,
+   "salt_sensitivity": 0.08,
+   "dE_interaction": 3.67,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1q65/1q65_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1q65/1q65_ligand.sdf",
+   "exp_plogk": 5.46
+  },
+  {
+   "code": "2xn3",
+   "seconds": 506.4,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -39.5954,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -10.8724,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 23.3528,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.9832,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.0982,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -50.4678                0.0000              0.0000\nDELTA G solv                18.3696                0.0000              0.0000\n\nDELTA TOTAL                -32.0982                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -39.5954,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -10.8724,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 23.3311,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.9832,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -32.1199,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -32.0982,
+   "sd": 0.0,
+   "salt_sensitivity": 0.02,
+   "dE_interaction": -27.11,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2xn3/2xn3_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2xn3/2xn3_ligand.sdf",
+   "exp_plogk": 5.92
+  },
+  {
+   "code": "6pi6",
+   "seconds": 386.8,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -39.8867,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -29.1551,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 60.574,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.4816,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -12.9494,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -69.0418                0.0000              0.0000\nDELTA G solv                56.0924                0.0000              0.0000\n\nDELTA TOTAL                -12.9494                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -39.8867,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -29.1551,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 60.5326,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.4816,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -12.9908,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -12.9494,
+   "sd": 0.0,
+   "salt_sensitivity": 0.04,
+   "dE_interaction": -8.47,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/6pi6/6pi6_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/6pi6/6pi6_ligand.sdf",
+   "exp_plogk": 5.66
+  },
+  {
+   "code": "5d3x",
+   "seconds": 138.7,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -20.1183,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -48.5736,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 234.1751,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.1512,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 161.332,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -68.6919                0.0000              0.0000\nDELTA G solv               230.0239                0.0000              0.0000\n\nDELTA TOTAL                161.3320                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -20.1183,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -48.5736,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 233.6784,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.1512,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 160.8353,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": 161.332,
+   "sd": 0.0,
+   "salt_sensitivity": 0.5,
+   "dE_interaction": 165.48,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/5d3x/5d3x_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/5d3x/5d3x_ligand.sdf",
+   "exp_plogk": 6.36
+  },
+  {
+   "code": "2e92",
+   "seconds": 1161.0,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -26.1618,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -103.7343,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -37.2457,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.1763,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -172.3181,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas               -129.8961                0.0000              0.0000\nDELTA G solv               -42.4220                0.0000              0.0000\n\nDELTA TOTAL               -172.3181                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -26.1618,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -103.7343,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": -36.8384,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.1763,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -171.9108,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -172.3181,
+   "sd": 0.0,
+   "salt_sensitivity": 0.41,
+   "dE_interaction": -167.14,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2e92/2e92_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2e92/2e92_ligand.sdf",
+   "exp_plogk": 6.89
+  },
+  {
+   "code": "2za0",
+   "seconds": 513.9,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -27.8483,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -43.1048,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 55.9573,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.0113,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -20.0071,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -70.9531                0.0000              0.0000\nDELTA G solv                50.9460                0.0000              0.0000\n\nDELTA TOTAL                -20.0071                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -27.8483,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -43.1048,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 55.9394,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -5.0113,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -20.025,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -20.0071,
+   "sd": 0.0,
+   "salt_sensitivity": 0.02,
+   "dE_interaction": -15.0,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2za0/2za0_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/2za0/2za0_ligand.sdf",
+   "exp_plogk": 6.64
+  },
+  {
+   "code": "1mai",
+   "seconds": 94.4,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -20.6821,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -77.1478,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 299.7395,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.1737,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 197.7359,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -97.8299                0.0000              0.0000\nDELTA G solv               295.5658                0.0000              0.0000\n\nDELTA TOTAL                197.7359                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -20.6821,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -77.1478,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 299.2239,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -4.1737,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": 197.2203,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": 197.7359,
+   "sd": 0.0,
+   "salt_sensitivity": 0.52,
+   "dE_interaction": 201.91,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1mai/1mai_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1mai/1mai_ligand.sdf",
+   "exp_plogk": 6.68
+  },
+  {
+   "code": "4kn0",
+   "seconds": 329.7,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -57.6367,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -71.0244,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 104.2852,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.7863,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -31.1622,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas               -128.6611                0.0000              0.0000\nDELTA G solv                97.4989                0.0000              0.0000\n\nDELTA TOTAL                -31.1622                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -57.6367,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -71.0244,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 104.2245,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.7863,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -31.2229,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -31.1622,
+   "sd": 0.0,
+   "salt_sensitivity": 0.06,
+   "dE_interaction": -24.38,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4kn0/4kn0_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4kn0/4kn0_ligand.sdf",
+   "exp_plogk": 7.4
+  },
+  {
+   "code": "3gjw",
+   "seconds": 486.0,
+   "ligand_charge": -1,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -35.3395,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -2.4607,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 16.8594,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.771,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -24.7118,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -37.8002                0.0000              0.0000\nDELTA G solv                13.0884                0.0000              0.0000\n\nDELTA TOTAL                -24.7118                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -35.3395,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -2.4607,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 16.9308,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -3.771,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -24.6404,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -24.7118,
+   "sd": 0.0,
+   "salt_sensitivity": 0.07,
+   "dE_interaction": -20.94,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3gjw/3gjw_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/3gjw/3gjw_ligand.sdf",
+   "exp_plogk": 8.3
+  },
+  {
+   "code": "4jx9",
+   "seconds": 160.4,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -16.7998,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -8.1182,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 14.431,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -2.9705,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -13.4575,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -24.9180                0.0000              0.0000\nDELTA G solv                11.4605                0.0000              0.0000\n\nDELTA TOTAL                -13.4575                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -16.7998,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -8.1182,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 14.442,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -2.9705,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -13.4465,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -13.4575,
+   "sd": 0.0,
+   "salt_sensitivity": 0.01,
+   "dE_interaction": -10.49,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4jx9/4jx9_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/4jx9/4jx9_ligand.sdf",
+   "exp_plogk": 8.62
+  },
+  {
+   "code": "1yej",
+   "seconds": 783.5,
+   "ligand_charge": 0,
+   "salt_phys": {
+    "VDWAALS": {
+     "mean": -54.0291,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -23.6818,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 44.0573,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.6224,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -40.276,
+     "sd": 0.0
+    }
+   },
+   "raw_tail": "0\n\nDELTA G gas                -77.7109                0.0000              0.0000\nDELTA G solv                37.4349                0.0000              0.0000\n\nDELTA TOTAL                -40.2760                0.0000              0.0000\n\n\n-------------------------------------------------------------------------------\n-------------------------------------------------------------------------------\n",
+   "salt_nosalt": {
+    "VDWAALS": {
+     "mean": -54.0291,
+     "sd": 0.0
+    },
+    "EEL": {
+     "mean": -23.6818,
+     "sd": 0.0
+    },
+    "EGB": {
+     "mean": 44.1278,
+     "sd": 0.0
+    },
+    "ESURF": {
+     "mean": -6.6224,
+     "sd": 0.0
+    },
+    "DELTA TOTAL": {
+     "mean": -40.2055,
+     "sd": 0.0
+    }
+   },
+   "dG_mmgbsa": -40.276,
+   "sd": 0.0,
+   "salt_sensitivity": 0.07,
+   "dE_interaction": -33.65,
+   "receptor": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1yej/1yej_protein.pdb",
+   "ligand": "/mnt/c/casf_run/pdbbind_v2020/refined-set/1yej/1yej_ligand.sdf",
+   "exp_plogk": 7.46
+  }
+ ]
+}

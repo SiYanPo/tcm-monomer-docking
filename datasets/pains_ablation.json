@@ -1,0 +1,146 @@
+{
+ "EGFR": {
+  "baseline": {
+   "n": 8,
+   "ef5": 9.75,
+   "auc": 0.87
+  },
+  "flavonol(黄酮醇)": {
+   "n_rest": 6,
+   "ef5_without": 6.43,
+   "auc_without": 0.84,
+   "ef5_drop": 3.32,
+   "mean_percentile": 0.982
+  },
+  "flavone(黄酮)": {
+   "n_rest": 6,
+   "ef5_without": 6.43,
+   "auc_without": 0.836,
+   "ef5_drop": 3.32,
+   "mean_percentile": 0.972
+  },
+  "isoflavone(异黄酮)": {
+   "n_rest": 7,
+   "ef5_without": 11.09,
+   "auc_without": 0.86,
+   "ef5_drop": -1.34,
+   "mean_percentile": 0.918
+  },
+  "flavan3ol(儿茶素)": {
+   "n_rest": 7,
+   "ef5_without": 11.09,
+   "auc_without": 0.924,
+   "ef5_drop": -1.34,
+   "mean_percentile": 0.619
+  },
+  "stilbene(二苯乙烯)": {
+   "n_rest": 7,
+   "ef5_without": 11.09,
+   "auc_without": 0.903,
+   "ef5_drop": -1.34,
+   "mean_percentile": 0.722
+  },
+  "anthraquinone(蒽醌)": {
+   "n_rest": 7,
+   "ef5_without": 11.09,
+   "auc_without": 0.896,
+   "ef5_drop": -1.34,
+   "mean_percentile": 0.727
+  },
+  "curcuminoid(姜黄素)": {
+   "n_rest": 8,
+   "ef5_without": 9.75,
+   "auc_without": 0.87,
+   "ef5_drop": 0.0
+  }
+ },
+ "VEGFR2": {
+  "baseline": {
+   "n": 7,
+   "ef5": 11.14,
+   "auc": 0.924
+  },
+  "flavonol": {
+   "n_rest": 5,
+   "ef5_without": 11.58,
+   "auc_without": 0.903,
+   "ef5_drop": -0.44,
+   "mean_percentile": 0.992
+  },
+  "flavone": {
+   "n_rest": 5,
+   "ef5_without": 7.72,
+   "auc_without": 0.904,
+   "ef5_drop": 3.42,
+   "mean_percentile": 0.982
+  },
+  "isoflavone": {
+   "n_rest": 6,
+   "ef5_without": 12.93,
+   "auc_without": 0.919,
+   "ef5_drop": -1.79,
+   "mean_percentile": 0.933
+  },
+  "stilbene": {
+   "n_rest": 6,
+   "ef5_without": 12.93,
+   "auc_without": 0.956,
+   "ef5_drop": -1.79,
+   "mean_percentile": 0.763
+  },
+  "anthraquinone": {
+   "n_rest": 6,
+   "ef5_without": 12.93,
+   "auc_without": 0.954,
+   "ef5_drop": -1.79,
+   "mean_percentile": 0.773
+  },
+  "curcuminoid": {
+   "n_rest": 7,
+   "ef5_without": 11.14,
+   "auc_without": 0.924,
+   "ef5_drop": 0.0
+  }
+ },
+ "CDK2": {
+  "baseline": {
+   "n": 6,
+   "ef5": 13.0,
+   "auc": 0.954
+  },
+  "flavonol": {
+   "n_rest": 4,
+   "ef5_without": 14.47,
+   "auc_without": 0.94,
+   "ef5_drop": -1.47,
+   "mean_percentile": 0.992
+  },
+  "flavone": {
+   "n_rest": 4,
+   "ef5_without": 14.47,
+   "auc_without": 0.938,
+   "ef5_drop": -1.47,
+   "mean_percentile": 0.982
+  },
+  "isoflavone": {
+   "n_rest": 5,
+   "ef5_without": 15.52,
+   "auc_without": 0.955,
+   "ef5_drop": -2.52,
+   "mean_percentile": 0.943
+  },
+  "stilbene": {
+   "n_rest": 5,
+   "ef5_without": 15.52,
+   "auc_without": 0.984,
+   "ef5_drop": -2.52,
+   "mean_percentile": 0.794
+  },
+  "curcuminoid": {
+   "n_rest": 6,
+   "ef5_without": 13.0,
+   "auc_without": 0.954,
+   "ef5_drop": 0.0
+  }
+ }
+}

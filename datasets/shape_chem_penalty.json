@@ -1,0 +1,59 @@
+{
+ "mean_lambda_0.0": {
+  "full_auc": 0.785,
+  "hard_decoy_auc": 0.373,
+  "easy_decoy_auc": 0.833
+ },
+ "mean_lambda_0.5": {
+  "full_auc": 0.353,
+  "hard_decoy_auc": 0.198,
+  "easy_decoy_auc": 0.371
+ },
+ "mean_lambda_1.0": {
+  "full_auc": 0.311,
+  "hard_decoy_auc": 0.193,
+  "easy_decoy_auc": 0.325
+ },
+ "mean_lambda_2.0": {
+  "full_auc": 0.291,
+  "hard_decoy_auc": 0.188,
+  "easy_decoy_auc": 0.303
+ },
+ "mean_lambda_4.0": {
+  "full_auc": 0.281,
+  "hard_decoy_auc": 0.186,
+  "easy_decoy_auc": 0.293
+ },
+ "min_lambda_0.0": {
+  "full_auc": 0.785,
+  "hard_decoy_auc": 0.373,
+  "easy_decoy_auc": 0.833
+ },
+ "min_lambda_0.5": {
+  "full_auc": 0.973,
+  "hard_decoy_auc": 0.83,
+  "easy_decoy_auc": 0.99
+ },
+ "min_lambda_1.0": {
+  "full_auc": 0.985,
+  "hard_decoy_auc": 0.879,
+  "easy_decoy_auc": 0.998
+ },
+ "min_lambda_2.0": {
+  "full_auc": 0.989,
+  "hard_decoy_auc": 0.898,
+  "easy_decoy_auc": 1.0
+ },
+ "min_lambda_4.0": {
+  "full_auc": 0.99,
+  "hard_decoy_auc": 0.903,
+  "easy_decoy_auc": 1.0
+ },
+ "verdict": {
+  "baseline_full_auc": 0.785,
+  "baseline_hard_auc": 0.373,
+  "best_lambda": "min_lambda_4.0",
+  "best_hard_auc": 0.903,
+  "hard_gain": 0.53
+ }
+}

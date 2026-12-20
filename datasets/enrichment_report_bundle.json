@@ -1,0 +1,38 @@
+{
+ "target": "EGFR",
+ "pool_construction": {
+  "decoy_rule": "library members (same chemical space) for the native pool; ChEMBL lowest-max-Tanimoto for the matched control",
+  "decoy_sim_median": 0.267,
+  "decoy_sim_p90": 0.806,
+  "source": "tcm_dude_style_pool.json / decoy_similarity_gradient_absolute.json"
+ },
+ "n_pos": 8,
+ "topn": 10,
+ "ceiling": 1.0,
+ "efficiency": 0.35,
+ "uncertainty": {
+  "method": "partition range",
+  "partition_range": [
+   0.0,
+   1.0
+  ],
+  "ci_usable": false,
+  "coverage_cluster_robust": 0.954,
+  "coverage_block": 0.943
+ },
+ "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+ "scorer_family": {
+  "primary": "ECFP4 (2D fingerprint, max Tanimoto)",
+  "cross_scorer": {
+   "ECFP4": -0.7,
+   "USRCAT": -0.8,
+   "VINA": -0.3
+  },
+  "engine": "RDKit Morgan radius=2, 2048 bit"
+ },
+ "notes": {
+  "holdout_point_estimate": 0.35,
+  "legacy_caliber_recorded": 0.325,
+  "warning": "legacy 值只作更正留痕，不得进正文"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "purpose": "把梯度平台从统计现象解释为化学机制：ECFP4 位分解为骨架位与取代基位。",
+ "method": {
+  "fingerprint": "Morgan radius=2, 2048 bits",
+  "scaffold": "Murcko scaffold 分子",
+  "decomposition": "sub(d) = bits(full) − bits(scaffold)",
+  "metrics": [
+   "scaffold_overlap",
+   "substituent_overlap",
+   "tanimoto"
+  ]
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_decoy": 187,
+   "table": [
+    {
+     "bin": 1,
+     "n": 38,
+     "sim_range": [
+      0.036,
+      0.088
+     ],
+     "sim_mean": 0.067,
+     "scaffold_overlap_mean": 0.055,
+     "substituent_overlap_mean": 0.011,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 2,
+     "n": 38,
+     "sim_range": [
+      0.089,
+      0.111
+     ],
+     "sim_mean": 0.1,
+     "scaffold_overlap_mean": 0.126,
+     "substituent_overlap_mean": 0.02,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 3,
+     "n": 37,
+     "sim_range": [
+      0.113,
+      0.179
+     ],
+     "sim_mean": 0.141,
+     "scaffold_overlap_mean": 0.198,
+     "substituent_overlap_mean": 0.041,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 4,
+     "n": 37,
+     "sim_range": [
+      0.18,
+      0.324
+     ],
+     "sim_mean": 0.232,
+     "scaffold_overlap_mean": 0.275,
+     "substituent_overlap_mean": 0.124,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 5,
+     "n": 37,
+     "sim_range": [
+      0.327,
+      1.0
+     ],
+     "sim_mean": 0.525,
+     "scaffold_overlap_mean": 0.664,
+     "substituent_overlap_mean": 0.409,
+     "scaffold_identical_frac": 0.432
+    }
+   ],
+   "plateau_scaffold_overlap": 0.664,
+   "plateau_substituent_overlap": 0.409,
+   "steep_scaffold_overlap": 0.664,
+   "mechanism": "SCAFFOLD_MATCHED_SUBSTITUENT_DIFFERENT",
+   "reading": "平台段 decoy 与阳性骨架重叠显著高于取代基重叠 → ECFP4 的头部判别主要靠骨架互认；只差取代基的 decoy 只能占位、不能把阳性挤出 Top-10，因此命中数卡住不再下降。"
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_decoy": 188,
+   "table": [
+    {
+     "bin": 1,
+     "n": 38,
+     "sim_range": [
+      0.029,
+      0.071
+     ],
+     "sim_mean": 0.055,
+     "scaffold_overlap_mean": 0.029,
+     "substituent_overlap_mean": 0.031,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 2,
+     "n": 38,
+     "sim_range": [
+      0.071,
+      0.102
+     ],
+     "sim_mean": 0.086,
+     "scaffold_overlap_mean": 0.102,
+     "substituent_overlap_mean": 0.032,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 3,
+     "n": 38,
+     "sim_range": [
+      0.104,
+      0.172
+     ],
+     "sim_mean": 0.129,
+     "scaffold_overlap_mean": 0.193,
+     "substituent_overlap_mean": 0.06,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 4,
+     "n": 37,
+     "sim_range": [
+      0.173,
+      0.268
+     ],
+     "sim_mean": 0.208,
+     "scaffold_overlap_mean": 0.24,
+     "substituent_overlap_mean": 0.132,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 5,
+     "n": 37,
+     "sim_range": [
+      0.279,
+      0.806
+     ],
+     "sim_mean": 0.468,
+     "scaffold_overlap_mean": 0.611,
+     "substituent_overlap_mean": 0.34,
+     "scaffold_identical_frac": 0.378
+    }
+   ],
+   "plateau_scaffold_overlap": 0.611,
+   "plateau_substituent_overlap": 0.34,
+   "steep_scaffold_overlap": null,
+   "mechanism": "SCAFFOLD_MATCHED_SUBSTITUENT_DIFFERENT",
+   "reading": "平台段 decoy 与阳性骨架重叠显著高于取代基重叠 → ECFP4 的头部判别主要靠骨架互认；只差取代基的 decoy 只能占位、不能把阳性挤出 Top-10，因此命中数卡住不再下降。"
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_decoy": 189,
+   "table": [
+    {
+     "bin": 1,
+     "n": 38,
+     "sim_range": [
+      0.016,
+      0.063
+     ],
+     "sim_mean": 0.047,
+     "scaffold_overlap_mean": 0.026,
+     "substituent_overlap_mean": 0.021,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 2,
+     "n": 38,
+     "sim_range": [
+      0.064,
+      0.09
+     ],
+     "sim_mean": 0.076,
+     "scaffold_overlap_mean": 0.101,
+     "substituent_overlap_mean": 0.018,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 3,
+     "n": 38,
+     "sim_range": [
+      0.091,
+      0.163
+     ],
+     "sim_mean": 0.12,
+     "scaffold_overlap_mean": 0.175,
+     "substituent_overlap_mean": 0.049,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 4,
+     "n": 38,
+     "sim_range": [
+      0.164,
+      0.24
+     ],
+     "sim_mean": 0.198,
+     "scaffold_overlap_mean": 0.226,
+     "substituent_overlap_mean": 0.121,
+     "scaffold_identical_frac": 0.0
+    },
+    {
+     "bin": 5,
+     "n": 37,
+     "sim_range": [
+      0.245,
+      0.806
+     ],
+     "sim_mean": 0.437,
+     "scaffold_overlap_mean": 0.518,
+     "substituent_overlap_mean": 0.308,
+     "scaffold_identical_frac": 0.27
+    }
+   ],
+   "plateau_scaffold_overlap": 0.518,
+   "plateau_substituent_overlap": 0.308,
+   "steep_scaffold_overlap": null,
+   "mechanism": "SCAFFOLD_MATCHED_SUBSTITUENT_DIFFERENT",
+   "reading": "平台段 decoy 与阳性骨架重叠显著高于取代基重叠 → ECFP4 的头部判别主要靠骨架互认；只差取代基的 decoy 只能占位、不能把阳性挤出 Top-10，因此命中数卡住不再下降。"
+  }
+ }
+}

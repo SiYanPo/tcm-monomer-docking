@@ -1,0 +1,603 @@
+{
+ "purpose": "把 LIT-PCBA 从『验证基准』降级为『已知污染基准的应激测试』：按审计口径去泄漏后，池构造排序是否仍成立。",
+ "leakage_definition": {
+  "L1": "与任一阳性 2D 完全相同（canonical 或去立体 SMILES）",
+  "L2": "与任一阳性 ECFP4 Tanimoto ≥ 0.6",
+  "L3": "decoy 集内部 2D 重复",
+  "source": "Huang, Knight & Naprienko, arXiv:2507.21404"
+ },
+ "targets": {
+  "ALDH1_": {
+   "status": "OK",
+   "n_actives": 200,
+   "n_decoys": 793,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 793,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "non_dominant_top10": 0.167
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.475,
+     "ceiling": 0.4,
+     "efficiency": 1.187,
+     "non_dominant_top10": 0.417
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "non_dominant_top10": 0.167
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.475,
+     "ceiling": 0.4,
+     "efficiency": 1.187,
+     "non_dominant_top10": 0.417
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.284,
+   "high_tail_sim_median_after": 0.284
+  },
+  "ESR1m_": {
+   "status": "OK",
+   "n_actives": 93,
+   "n_decoys": 899,
+   "n_flag_L1_identical": 1,
+   "n_flag_L2_analog": 0,
+   "n_clean": 880,
+   "leak_fraction": 0.001,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "non_dominant_top10": 0.257
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.425,
+     "ceiling": 0.4,
+     "efficiency": 1.062,
+     "non_dominant_top10": 0.343
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.175,
+     "ceiling": 0.4,
+     "efficiency": 0.437,
+     "non_dominant_top10": 0.057
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "non_dominant_top10": 0.257
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.425,
+     "ceiling": 0.4,
+     "efficiency": 1.062,
+     "non_dominant_top10": 0.343
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.2,
+     "ceiling": 0.4,
+     "efficiency": 0.5,
+     "non_dominant_top10": 0.086
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.231,
+   "high_tail_sim_median_after": 0.229
+  },
+  "FEN1__": {
+   "status": "OK",
+   "n_actives": 199,
+   "n_decoys": 793,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 793,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "non_dominant_top10": 0.125
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "non_dominant_top10": 0.375
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "non_dominant_top10": 0.125
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "non_dominant_top10": 0.125
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "non_dominant_top10": 0.375
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "non_dominant_top10": 0.125
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.254,
+   "high_tail_sim_median_after": 0.254
+  },
+  "GBA___": {
+   "status": "OK",
+   "n_actives": 159,
+   "n_decoys": 838,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 838,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "non_dominant_top10": 0.237
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "non_dominant_top10": 0.316
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "non_dominant_top10": 0.237
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "non_dominant_top10": 0.237
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "non_dominant_top10": 0.316
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "non_dominant_top10": 0.237
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.266,
+   "high_tail_sim_median_after": 0.266
+  },
+  "KAT2A_": {
+   "status": "OK",
+   "n_actives": 185,
+   "n_decoys": 815,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 815,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.1,
+     "ceiling": 0.4,
+     "efficiency": 0.25,
+     "non_dominant_top10": 0.1
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.55,
+     "ceiling": 0.4,
+     "efficiency": 1.375,
+     "non_dominant_top10": 0.55
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.1,
+     "ceiling": 0.4,
+     "efficiency": 0.25,
+     "non_dominant_top10": 0.1
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.55,
+     "ceiling": 0.4,
+     "efficiency": 1.375,
+     "non_dominant_top10": 0.55
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.268,
+   "high_tail_sim_median_after": 0.268
+  },
+  "MAPK1_": {
+   "status": "OK",
+   "n_actives": 198,
+   "n_decoys": 791,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 4,
+   "n_clean": 787,
+   "leak_fraction": 0.005,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "non_dominant_top10": 0.135
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.4,
+     "ceiling": 0.4,
+     "efficiency": 1.0,
+     "non_dominant_top10": 0.351
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "non_dominant_top10": 0.054
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "non_dominant_top10": 0.135
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.4,
+     "ceiling": 0.4,
+     "efficiency": 1.0,
+     "non_dominant_top10": 0.351
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "non_dominant_top10": 0.108
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.287,
+   "high_tail_sim_median_after": 0.283
+  },
+  "MTORC1": {
+   "status": "OK",
+   "n_actives": 88,
+   "n_decoys": 912,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 6,
+   "n_clean": 906,
+   "leak_fraction": 0.007,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.025,
+     "ceiling": 0.4,
+     "efficiency": 0.062,
+     "non_dominant_top10": 0.025
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.3,
+     "ceiling": 0.4,
+     "efficiency": 0.75,
+     "non_dominant_top10": 0.3
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.025,
+     "ceiling": 0.4,
+     "efficiency": 0.062,
+     "non_dominant_top10": 0.025
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.3,
+     "ceiling": 0.4,
+     "efficiency": 0.75,
+     "non_dominant_top10": 0.3
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.333,
+   "high_tail_sim_median_after": 0.329
+  },
+  "PKM2__": {
+   "status": "OK",
+   "n_actives": 199,
+   "n_decoys": 796,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 796,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.1,
+     "ceiling": 0.4,
+     "efficiency": 0.25,
+     "non_dominant_top10": 0.1
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.325,
+     "ceiling": 0.4,
+     "efficiency": 0.812,
+     "non_dominant_top10": 0.325
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "non_dominant_top10": 0.075
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.1,
+     "ceiling": 0.4,
+     "efficiency": 0.25,
+     "non_dominant_top10": 0.1
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.325,
+     "ceiling": 0.4,
+     "efficiency": 0.812,
+     "non_dominant_top10": 0.325
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "non_dominant_top10": 0.075
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.293,
+   "high_tail_sim_median_after": 0.293
+  },
+  "VDR___": {
+   "status": "OK",
+   "n_actives": 199,
+   "n_decoys": 794,
+   "n_flag_L1_identical": 0,
+   "n_flag_L2_analog": 0,
+   "n_clean": 794,
+   "leak_fraction": 0.0,
+   "before": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "non_dominant_top10": 0.375
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "after": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "non_dominant_top10": 0.375
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_decoy": 167,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "non_dominant_top10": 0.0
+    }
+   ],
+   "ordering_holds_before": true,
+   "ordering_holds_after": true,
+   "high_tail_sim_median_before": 0.26,
+   "high_tail_sim_median_after": 0.26
+  }
+ },
+ "summary": {
+  "n_targets": 9,
+  "n_ordering_before": 9,
+  "n_ordering_after": 9,
+  "median_leak_fraction": 0.0
+ },
+ "verdict": "ORDERING_SURVIVES_LEAKAGE_CONTROL：去泄漏后三种池的排序仍成立 → 池构造效应可作为『污染基准也不能抹掉的下界』写进论文"
+}

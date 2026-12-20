@@ -1,0 +1,121 @@
+{
+ "n_glycoside": 42,
+ "n_stripped": 40,
+ "per_target": {
+  "EGFR": {
+   "n": 40,
+   "mean_delta": 0.1035,
+   "n_up": 18,
+   "n_down": 1,
+   "top_up": [
+    {
+     "name": "rutin",
+     "ecfp4_full": 0.4615,
+     "ecfp4_aglycone": 0.9706,
+     "delta": 0.509
+    },
+    {
+     "name": "orientin",
+     "ecfp4_full": 0.4464,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4964
+    },
+    {
+     "name": "vitexin",
+     "ecfp4_full": 0.4444,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4949
+    },
+    {
+     "name": "isovitexin",
+     "ecfp4_full": 0.4815,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4579
+    },
+    {
+     "name": "hyperoside",
+     "ecfp4_full": 0.5263,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4165
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n": 40,
+   "mean_delta": 0.1073,
+   "n_up": 18,
+   "n_down": 0,
+   "top_up": [
+    {
+     "name": "rutin",
+     "ecfp4_full": 0.4615,
+     "ecfp4_aglycone": 0.9706,
+     "delta": 0.509
+    },
+    {
+     "name": "orientin",
+     "ecfp4_full": 0.4464,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4964
+    },
+    {
+     "name": "vitexin",
+     "ecfp4_full": 0.4444,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4949
+    },
+    {
+     "name": "isovitexin",
+     "ecfp4_full": 0.4815,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4579
+    },
+    {
+     "name": "hyperoside",
+     "ecfp4_full": 0.5263,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4165
+    }
+   ]
+  },
+  "CDK2": {
+   "n": 40,
+   "mean_delta": 0.1045,
+   "n_up": 17,
+   "n_down": 0,
+   "top_up": [
+    {
+     "name": "rutin",
+     "ecfp4_full": 0.4615,
+     "ecfp4_aglycone": 0.9706,
+     "delta": 0.509
+    },
+    {
+     "name": "orientin",
+     "ecfp4_full": 0.4464,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4964
+    },
+    {
+     "name": "vitexin",
+     "ecfp4_full": 0.4444,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4949
+    },
+    {
+     "name": "isovitexin",
+     "ecfp4_full": 0.4815,
+     "ecfp4_aglycone": 0.9394,
+     "delta": 0.4579
+    },
+    {
+     "name": "hyperoside",
+     "ecfp4_full": 0.5263,
+     "ecfp4_aglycone": 0.9429,
+     "delta": 0.4165
+    }
+   ]
+  }
+ },
+ "interpretation": "Δ>0：苷元比完整糖苷更接近参考集 → 提示糖基稀释了拓扑信号，该糖苷的活性可能主要来自苷元；Δ≈0：糖基参与识别或糖苷本身即匹配。糖苷剥糖后应作为**并列分数**报告，不可单方面替换完整分子分数。"
+}

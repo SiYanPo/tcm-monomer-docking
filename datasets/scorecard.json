@@ -1,0 +1,74 @@
+[
+ {
+  "metric": "scoring power (Pearson r)",
+  "value": "0.5866",
+  "condition": "CASF-2016 270/285；晶体位姿",
+  "verdict": "打分函数与亲和力的相关性"
+ },
+ {
+  "metric": "scoring 偏相关（控重原子数）",
+  "value": "-0.4493",
+  "condition": "同上；扣除配体尺寸效应",
+  "verdict": "净信号，比 r 更保守"
+ },
+ {
+  "metric": "scoring 独立集验证",
+  "value": "0.5897",
+  "condition": "CASF-2007（155/176，与 2016 零重叠）",
+  "verdict": "无过拟合"
+ },
+ {
+  "metric": "docking power",
+  "value": "0.893 (241/270)",
+  "condition": "exh 8、显式盒、对称性 RMSD≤2Å",
+  "verdict": "搜索能力"
+ },
+ {
+  "metric": "screening power（Vina 打分排序）",
+  "value": "0.545 (p=0.67)",
+  "condition": "7 靶、DUD-E 诱饵",
+  "verdict": "**不可用**"
+ },
+ {
+  "metric": "共识重打分（最好）",
+  "value": "0.541",
+  "condition": "687 位姿、无标签策略",
+  "verdict": "仍接近随机"
+ },
+ {
+  "metric": "形状/药效团（单构象）",
+  "value": "0.712",
+  "condition": "需已知活性参考；DUD-E 诱饵",
+  "verdict": "换维度后可用"
+ },
+ {
+  "metric": "形状/药效团 + 9 构象系综",
+  "value": "0.785",
+  "condition": "需 ≥2 个已知活性；DUD-E 诱饵",
+  "verdict": "当前最佳"
+ },
+ {
+  "metric": "交叉靶点选择性",
+  "value": "0.589",
+  "condition": "35 活性 × 7 靶参考",
+  "verdict": "**弱**：主要识别化学类别，非口袋匹配"
+ },
+ {
+  "metric": "2D 理化惩罚（困难诱饵）",
+  "value": "0.444",
+  "condition": "68 个形状分不开的诱饵",
+  "verdict": "小幅改善，仍不可用"
+ },
+ {
+  "metric": "口袋互补性（无参考配体）",
+  "value": "0.497",
+  "condition": "网格 burial×fill",
+  "verdict": "**无区分力**：对接已优化埋藏"
+ },
+ {
+  "metric": "困难诱饵上 PLIF 氢键",
+  "value": "0.55",
+  "condition": "68 困难诱饵",
+  "verdict": "仅略优于随机"
+ }
+]

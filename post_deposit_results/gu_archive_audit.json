@@ -1,0 +1,125 @@
+{
+ "purpose": "frozen byte-level audit of the Gu et al. (NMI 2025) deposited archive: whether two decoy collections are separable in the deposit",
+ "source_archive": "Zenodo 10.5281/zenodo.13684010, VSDS_VD.rar (downloaded 2026-12-11)",
+ "paper": "https://doi.org/10.1038/s42256-025-00993-0",
+ "checked_date": "2026-12-19",
+ "method": "SHA-256 over full bytes of inactives.sdf and active_decoys.smi for four targets in each decoy collection",
+ "collections_compared": [
+  "DTEBV-D",
+  "DRSM-D"
+ ],
+ "targets": [
+  "O00329",
+  "O14965",
+  "O60341",
+  "P00734"
+ ],
+ "rows": [
+  {
+   "target": "O00329",
+   "file": "inactives.sdf",
+   "DTEBV-D": {
+    "sha256": "5ad2f12eb576f13d12e4f399f6d868971b8721d3b365ddfa166d74939643ee53",
+    "bytes": 5163910
+   },
+   "DRSM-D": {
+    "sha256": "5ad2f12eb576f13d12e4f399f6d868971b8721d3b365ddfa166d74939643ee53",
+    "bytes": 5163910
+   },
+   "identical": true
+  },
+  {
+   "target": "O00329",
+   "file": "active_decoys.smi",
+   "DTEBV-D": {
+    "sha256": "0169be798d09af9bc60911b6cff15da259b26b84b7db8b7c7ccecdeb9be9b3f8",
+    "bytes": 140616
+   },
+   "DRSM-D": {
+    "sha256": "0169be798d09af9bc60911b6cff15da259b26b84b7db8b7c7ccecdeb9be9b3f8",
+    "bytes": 140616
+   },
+   "identical": true
+  },
+  {
+   "target": "O14965",
+   "file": "inactives.sdf",
+   "DTEBV-D": {
+    "sha256": "2c052ba6d91c0e7b32c551de9450d02a48bb3c989988ae3683f93564690a76ab",
+    "bytes": 2954816
+   },
+   "DRSM-D": {
+    "sha256": "2c052ba6d91c0e7b32c551de9450d02a48bb3c989988ae3683f93564690a76ab",
+    "bytes": 2954816
+   },
+   "identical": true
+  },
+  {
+   "target": "O14965",
+   "file": "active_decoys.smi",
+   "DTEBV-D": {
+    "sha256": "dff390d28aa1c527d6e42bb899e0cd26921c85bfdb1d46cb7579583eb9cca2c5",
+    "bytes": 80375
+   },
+   "DRSM-D": {
+    "sha256": "dff390d28aa1c527d6e42bb899e0cd26921c85bfdb1d46cb7579583eb9cca2c5",
+    "bytes": 80375
+   },
+   "identical": true
+  },
+  {
+   "target": "O60341",
+   "file": "inactives.sdf",
+   "DTEBV-D": {
+    "sha256": "6b37142f30cb383ee59f4e3b77a6934b77ffa8bc66299878202b5f4598c64334",
+    "bytes": 2768220
+   },
+   "DRSM-D": {
+    "sha256": "6b37142f30cb383ee59f4e3b77a6934b77ffa8bc66299878202b5f4598c64334",
+    "bytes": 2768220
+   },
+   "identical": true
+  },
+  {
+   "target": "O60341",
+   "file": "active_decoys.smi",
+   "DTEBV-D": {
+    "sha256": "5f86d5f37a7c851f45b8a14843e5521abb1baf0ecfd0c4cb634ecb41d9ce30a9",
+    "bytes": 78563
+   },
+   "DRSM-D": {
+    "sha256": "5f86d5f37a7c851f45b8a14843e5521abb1baf0ecfd0c4cb634ecb41d9ce30a9",
+    "bytes": 78563
+   },
+   "identical": true
+  },
+  {
+   "target": "P00734",
+   "file": "inactives.sdf",
+   "DTEBV-D": {
+    "sha256": "b3337a7eea84583a779a19791d36ee5c7c69bb0346b80cd4ecfbc7b662d48cbf",
+    "bytes": 11984457
+   },
+   "DRSM-D": {
+    "sha256": "b3337a7eea84583a779a19791d36ee5c7c69bb0346b80cd4ecfbc7b662d48cbf",
+    "bytes": 11984457
+   },
+   "identical": true
+  },
+  {
+   "target": "P00734",
+   "file": "active_decoys.smi",
+   "DTEBV-D": {
+    "sha256": "151845a6c533c73db86afc7321979aa3e96349d38026ec0bde603bbff827acec",
+    "bytes": 333042
+   },
+   "DRSM-D": {
+    "sha256": "151845a6c533c73db86afc7321979aa3e96349d38026ec0bde603bbff827acec",
+    "bytes": 333042
+   },
+   "identical": true
+  }
+ ],
+ "verdict": "The two decoy collections have byte-identical inactives.sdf and active_decoys.smi at all four targets; the deposited archive cannot reproduce the TrueDecoy/RandomDecoy split from these files.",
+ "scope": "This is a reproducibility observation about the deposited archive bytes, not a claim about the published aggregate EF values (5.69/43.5), which remain the community reference."
+}

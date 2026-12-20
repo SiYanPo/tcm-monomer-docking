@@ -1,0 +1,27 @@
+{
+ "target": "EGFR",
+ "n_pos": 8,
+ "n_pool": 195,
+ "cohesion": {
+  "mean": 0.3356,
+  "ci95": [
+   0.2115,
+   0.5077
+  ]
+ },
+ "cohesion_ambiguous": true,
+ "loo": {
+  "loo_mean_percentile": 0.857,
+  "loo_median_percentile": 0.9278,
+  "loo_min_percentile": 0.6546,
+  "loo_ci95": [
+   0.7732,
+   0.9253
+  ],
+  "loo_hits_at_10pct": 5,
+  "loo_ef5": 2.438
+ },
+ "stop": true,
+ "stop_msg": "NO_BUY：已知阳性仅 8 个（<12），且 cohesion 的 95% CI [0.2115, 0.5077] 跨过 0.30 阈值——统计功效与信号强度都无法判定。**建议先补 2 个以上阳性（查文献/补测）再评估；不要在该靶点上花钱。**",
+ "report": "[靶点 EGFR 评估]\n- 库：tcm_library_2d.sdf，候选 195 个（已对接 195）\n- 已知阳性：8 个\n- cohesion：0.3356 95% CI [0.2115, 0.5077] → COHESION_AMBIGUOUS\n- LOO 排序质量：0.857 95% CI [0.7732, 0.9253]\n- EF5_div：1.6 95% CI [0.3, 2.1] → FAIL（<1 不承诺命中）\n\n结论：NO_BUY\nNO_BUY：已知阳性仅 8 个（<12），且 cohesion 的 95% CI [0.2115, 0.5077] 跨过 0.30 阈值——统计功效与信号强度都无法判定。**建议先补 2 个以上阳性（查文献/补测）再评估；不要在该靶点上花钱。**"
+}

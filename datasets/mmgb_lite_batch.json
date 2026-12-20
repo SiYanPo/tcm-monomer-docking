@@ -1,0 +1,110 @@
+{
+ "n": 26,
+ "rows": [
+  {
+   "code": "1e66_1gpk",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1gpn",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1h22",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1h23",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_4jsz",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_4cr9",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_3cj4",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_1s38",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_3zt2",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_2xys",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_4eo8",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "1e66_1e66_3ao4",
+   "error": "ValueError: No template found for residue 0 (SER).  The set of atoms is similar to NTHR, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2wbg",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cbv",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2j7h",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2j78",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_3b5r",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_4dld",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_1pxn",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_4llx",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_4e6q",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_3wtj",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_4w9c",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  },
+  {
+   "code": "2cet_2cet_3cj4",
+   "error": "ValueError: No template found for residue 0 (VAL).  The set of atoms is similar to NILE, but is missing 1 H atom and 1 C atom.  Is the chain terminated in a way that is unsupported by the force field?  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#template"
+  }
+ ],
+ "note": "MM/GB 近似；不含熵；配体为刚体非键模型"
+}

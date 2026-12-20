@@ -1,0 +1,1563 @@
+{
+ "purpose": "ceiling 机制检验的反向版本：固定 TopN，收窄 n_pos。用于区分『ceiling 效应』与『头部排序不稳定』。",
+ "design": {
+  "k_values": [
+   3,
+   4,
+   5
+  ],
+  "topn_values": [
+   10,
+   5
+  ],
+  "repeats": 20,
+  "holdout": "leave-one-out",
+  "seed": 2026,
+  "n_decoy": 167,
+  "designs": {
+   "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+   "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+  }
+ },
+ "reading_rules": [
+  "k ≤ topn 时设计 A 的命中率 ≈1.000 → 槽位足够时排序完好，ceiling 解释成立（H1）。",
+  "k ≤ topn 时设计 A 仍显著 <1.000 → 头部排序不稳定（H2）不可排除，强因果陈述必须收窄。",
+  "设计 B 在设计 A 达 1.000 时仍塌陷 → 塌陷由『未标注阳性占据槽位』驱动，即 DUD-E 的槽位饱和机制，而非排序质量。"
+ ],
+ "scope": "描述性内部划分，不是前瞻性验证；DUD-E 部分只用于机制演示，不构成对 TCM 靶点的外部验证。",
+ "pools": [
+  {
+   "pool": "TCM_DISSIMILAR_DECOYS/EGFR",
+   "n_pos": 8,
+   "n_decoy": 167,
+   "source": {
+    "n_actives_loaded": 8,
+    "n_decoys_available": 13931,
+    "decoy_max_sim_range": [
+     0.025,
+     0.053
+    ]
+   },
+   "cells": [
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 8,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 8,
+     "ceiling": 0.625,
+     "hit_rate": 0.717,
+     "efficiency_vs_ceiling": 1.147,
+     "block_range": [
+      0.333,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 8,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 8,
+     "ceiling": 0.625,
+     "hit_rate": 0.675,
+     "efficiency_vs_ceiling": 1.08,
+     "block_range": [
+      0.5,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 8,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 8,
+     "ceiling": 0.625,
+     "hit_rate": 0.64,
+     "efficiency_vs_ceiling": 1.024,
+     "block_range": [
+      0.4,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    }
+   ],
+   "min_hit_rate_slots_sufficient_pool_restricted": 1.0,
+   "min_hit_rate_slots_sufficient_competitors_retained": 0.64,
+   "min_efficiency_pool_restricted": 1.0,
+   "min_efficiency_competitors_retained": 1.0,
+   "competition_load_sweep": {
+    "design": "competition_load_sweep(topn=5, k_labeled=3)",
+    "rows": [
+     {
+      "n_labeled": 3,
+      "n_competitors": 0,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 1,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 2,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 3,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.817,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 4,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.767,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 5,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.667,
+      "n_evaluations": 60
+     }
+    ],
+    "monotone_decreasing": true,
+    "drop_from_zero_to_max": 0.333
+   },
+   "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT"
+  },
+  {
+   "pool": "TCM_DISSIMILAR_DECOYS/VEGFR2",
+   "n_pos": 7,
+   "n_decoy": 167,
+   "source": {
+    "n_actives_loaded": 7,
+    "n_decoys_available": 13931,
+    "decoy_max_sim_range": [
+     0.0,
+     0.047
+    ]
+   },
+   "cells": [
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 7,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 7,
+     "ceiling": 0.714,
+     "hit_rate": 0.817,
+     "efficiency_vs_ceiling": 1.143,
+     "block_range": [
+      0.667,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 7,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 7,
+     "ceiling": 0.714,
+     "hit_rate": 0.688,
+     "efficiency_vs_ceiling": 0.963,
+     "block_range": [
+      0.5,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 7,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 7,
+     "ceiling": 0.714,
+     "hit_rate": 0.74,
+     "efficiency_vs_ceiling": 1.036,
+     "block_range": [
+      0.6,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    }
+   ],
+   "min_hit_rate_slots_sufficient_pool_restricted": 1.0,
+   "min_hit_rate_slots_sufficient_competitors_retained": 0.688,
+   "min_efficiency_pool_restricted": 1.0,
+   "min_efficiency_competitors_retained": 0.963,
+   "competition_load_sweep": {
+    "design": "competition_load_sweep(topn=5, k_labeled=3)",
+    "rows": [
+     {
+      "n_labeled": 3,
+      "n_competitors": 0,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 1,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 2,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 3,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.85,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 4,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.75,
+      "n_evaluations": 60
+     }
+    ],
+    "monotone_decreasing": true,
+    "drop_from_zero_to_max": 0.25
+   },
+   "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT"
+  },
+  {
+   "pool": "TCM_DISSIMILAR_DECOYS/CDK2",
+   "n_pos": 6,
+   "n_decoy": 167,
+   "source": {
+    "n_actives_loaded": 6,
+    "n_decoys_available": 13931,
+    "decoy_max_sim_range": [
+     0.0,
+     0.045
+    ]
+   },
+   "cells": [
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 6,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 6,
+     "ceiling": 0.833,
+     "hit_rate": 0.817,
+     "efficiency_vs_ceiling": 0.98,
+     "block_range": [
+      0.667,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 6,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 6,
+     "ceiling": 0.833,
+     "hit_rate": 0.825,
+     "efficiency_vs_ceiling": 0.99,
+     "block_range": [
+      0.75,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 6,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 6,
+     "ceiling": 0.833,
+     "hit_rate": 0.84,
+     "efficiency_vs_ceiling": 1.008,
+     "block_range": [
+      0.8,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    }
+   ],
+   "min_hit_rate_slots_sufficient_pool_restricted": 1.0,
+   "min_hit_rate_slots_sufficient_competitors_retained": 0.817,
+   "min_efficiency_pool_restricted": 1.0,
+   "min_efficiency_competitors_retained": 0.98,
+   "competition_load_sweep": {
+    "design": "competition_load_sweep(topn=5, k_labeled=3)",
+    "rows": [
+     {
+      "n_labeled": 3,
+      "n_competitors": 0,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 1,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 2,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 3,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.75,
+      "n_evaluations": 60
+     }
+    ],
+    "monotone_decreasing": true,
+    "drop_from_zero_to_max": 0.25
+   },
+   "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT"
+  },
+  {
+   "pool": "DUD_E/PPARG",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "source": {
+    "n_actives_available": 723,
+    "n_pos_used": 25,
+    "n_decoys_scanned": 5000,
+    "n_decoys_selected": 167,
+    "decoy_rule": "LOWEST_MAX_TANIMOTO_TO_THE_25_SAMPLED_ACTIVES",
+    "decoy_max_sim_range": [
+     0.071,
+     0.126
+    ],
+    "decoy_scan_note": "仅扫描前 5000 条 decoy（顺序读，固定）",
+    "alignment_note": "阳性数取 25（与 benchmark_blind_test 同口径）；decoy 按相对这 25 个阳性的 max Tanimoto 重选。"
+   },
+   "cells": [
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 0.988,
+     "efficiency_vs_ceiling": 0.988,
+     "block_range": [
+      0.75,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 0.988,
+     "efficiency_vs_ceiling": 0.988,
+     "block_range": [
+      0.75,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 1.0,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      1.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.467,
+     "efficiency_vs_ceiling": 1.167,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.317,
+     "efficiency_vs_ceiling": 1.583,
+     "block_range": [
+      0.0,
+      0.667
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.388,
+     "efficiency_vs_ceiling": 0.969,
+     "block_range": [
+      0.0,
+      0.75
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.263,
+     "efficiency_vs_ceiling": 1.312,
+     "block_range": [
+      0.0,
+      0.75
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.41,
+     "efficiency_vs_ceiling": 1.025,
+     "block_range": [
+      0.0,
+      0.8
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.27,
+     "efficiency_vs_ceiling": 1.35,
+     "block_range": [
+      0.0,
+      0.8
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    }
+   ],
+   "min_hit_rate_slots_sufficient_pool_restricted": 0.988,
+   "min_hit_rate_slots_sufficient_competitors_retained": 0.263,
+   "min_efficiency_pool_restricted": 0.988,
+   "min_efficiency_competitors_retained": 0.969,
+   "competition_load_sweep": {
+    "design": "competition_load_sweep(topn=5, k_labeled=3)",
+    "rows": [
+     {
+      "n_labeled": 3,
+      "n_competitors": 0,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 1,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 2,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.967,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 3,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.783,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 4,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.767,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 5,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.717,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 6,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.6,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 7,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.517,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 8,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.533,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 9,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.333,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 10,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.4,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 11,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.183,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 12,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.35,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 13,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.283,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 14,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.25,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 15,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.25,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 16,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.267,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 17,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.3,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 18,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.35,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 19,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.2,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 20,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.317,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 21,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.133,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 22,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.2,
+      "n_evaluations": 60
+     }
+    ],
+    "monotone_decreasing": false,
+    "drop_from_zero_to_max": 0.8
+   },
+   "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT"
+  },
+  {
+   "pool": "DUD_E/DPP4",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "source": {
+    "n_actives_available": 1079,
+    "n_pos_used": 25,
+    "n_decoys_scanned": 5000,
+    "n_decoys_selected": 167,
+    "decoy_rule": "LOWEST_MAX_TANIMOTO_TO_THE_25_SAMPLED_ACTIVES",
+    "decoy_max_sim_range": [
+     0.062,
+     0.11
+    ],
+    "decoy_scan_note": "仅扫描前 5000 条 decoy（顺序读，固定）",
+    "alignment_note": "阳性数取 25（与 benchmark_blind_test 同口径）；decoy 按相对这 25 个阳性的 max Tanimoto 重选。"
+   },
+   "cells": [
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 0.883,
+     "efficiency_vs_ceiling": 0.883,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "BELOW_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 3,
+     "ceiling": 1.0,
+     "hit_rate": 0.883,
+     "efficiency_vs_ceiling": 0.883,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "BELOW_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 0.912,
+     "efficiency_vs_ceiling": 0.912,
+     "block_range": [
+      0.5,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "BELOW_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 4,
+     "ceiling": 1.0,
+     "hit_rate": 0.9,
+     "efficiency_vs_ceiling": 0.9,
+     "block_range": [
+      0.5,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "BELOW_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 0.99,
+     "efficiency_vs_ceiling": 0.99,
+     "block_range": [
+      0.8,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "pool_restricted",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 5,
+     "ceiling": 1.0,
+     "hit_rate": 0.99,
+     "efficiency_vs_ceiling": 0.99,
+     "block_range": [
+      0.8,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.5,
+     "efficiency_vs_ceiling": 1.25,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 3,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.2,
+     "efficiency_vs_ceiling": 1.0,
+     "block_range": [
+      0.0,
+      0.667
+     ],
+     "n_evaluations": 60,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.412,
+     "efficiency_vs_ceiling": 1.031,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 80,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 4,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.125,
+     "efficiency_vs_ceiling": 0.625,
+     "block_range": [
+      0.0,
+      0.5
+     ],
+     "n_evaluations": 80,
+     "interpretation": "BELOW_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 10,
+     "n_pos_present": 25,
+     "ceiling": 0.4,
+     "hit_rate": 0.41,
+     "efficiency_vs_ceiling": 1.025,
+     "block_range": [
+      0.0,
+      1.0
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    },
+    {
+     "design": "competitors_retained",
+     "k": 5,
+     "topn": 5,
+     "n_pos_present": 25,
+     "ceiling": 0.2,
+     "hit_rate": 0.19,
+     "efficiency_vs_ceiling": 0.95,
+     "block_range": [
+      0.0,
+      0.6
+     ],
+     "n_evaluations": 100,
+     "interpretation": "CONSISTENT_WITH_CEILING"
+    }
+   ],
+   "min_hit_rate_slots_sufficient_pool_restricted": 0.883,
+   "min_hit_rate_slots_sufficient_competitors_retained": 0.125,
+   "min_efficiency_pool_restricted": 0.883,
+   "min_efficiency_competitors_retained": 0.625,
+   "competition_load_sweep": {
+    "design": "competition_load_sweep(topn=5, k_labeled=3)",
+    "rows": [
+     {
+      "n_labeled": 3,
+      "n_competitors": 0,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.883,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 1,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.8,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 2,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.867,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 3,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.7,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 4,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.767,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 5,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.7,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 6,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.567,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 7,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.533,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 8,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.55,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 9,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.533,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 10,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.383,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 11,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.367,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 12,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.45,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 13,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.3,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 14,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.3,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 15,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.317,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 16,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.217,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 17,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.317,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 18,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.317,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 19,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.233,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 20,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.15,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 21,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.183,
+      "n_evaluations": 60
+     },
+     {
+      "n_labeled": 3,
+      "n_competitors": 22,
+      "topn": 5,
+      "ceiling": 1.0,
+      "hit_rate": 0.267,
+      "n_evaluations": 60
+     }
+    ],
+    "monotone_decreasing": false,
+    "drop_from_zero_to_max": 0.616
+   },
+   "verdict": "HEAD_OF_RANKING_INSTABILITY_NOT_EXCLUDED"
+  }
+ ]
+}

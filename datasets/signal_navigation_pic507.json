@@ -1,0 +1,209 @@
+{
+ "configs": [
+  {
+   "config": "TCM/EGFR",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.3356,
+    "ci95": [
+     0.2115,
+     0.5077
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.856,
+   "loo_median_percentile": 0.9267,
+   "loo_min_percentile": 0.6492,
+   "loo_ci95": [
+    0.7723,
+    0.9247
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 2.4
+  },
+  {
+   "config": "TCM/VEGFR2",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 7,
+   "cohesion": {
+    "mean": 0.3871,
+    "ci95": [
+     0.247,
+     0.5789
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.9095,
+   "loo_median_percentile": 0.9634,
+   "loo_min_percentile": 0.7906,
+   "loo_ci95": [
+    0.8487,
+    0.9596
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 10.971
+  },
+  {
+   "config": "TCM/CDK2",
+   "library": "TCM",
+   "n_pool": 192,
+   "n_pos": 6,
+   "cohesion": {
+    "mean": 0.4483,
+    "ci95": [
+     0.2686,
+     0.6265
+    ]
+   },
+   "cohesion_ambiguous": true,
+   "loo_mean_percentile": 0.9407,
+   "loo_median_percentile": 0.9686,
+   "loo_min_percentile": 0.822,
+   "loo_ci95": [
+    0.8918,
+    0.9703
+   ],
+   "loo_hits_at_10pct": 5,
+   "loo_ef5": 12.8
+  },
+  {
+   "config": "ChEMBL-EGFR/draw0",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1796,
+    "ci95": [
+     0.1258,
+     0.2494
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.6695,
+   "loo_median_percentile": 0.7984,
+   "loo_min_percentile": 0.199,
+   "loo_ci95": [
+    0.4712,
+    0.856
+   ],
+   "loo_hits_at_10pct": 4,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw1",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1205,
+    "ci95": [
+     0.0918,
+     0.1502
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.2847,
+   "loo_median_percentile": 0.2094,
+   "loo_min_percentile": 0.0105,
+   "loo_ci95": [
+    0.1675,
+    0.4084
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw2",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1816,
+    "ci95": [
+     0.1298,
+     0.2513
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.4948,
+   "loo_median_percentile": 0.5052,
+   "loo_min_percentile": 0.0628,
+   "loo_ci95": [
+    0.3266,
+    0.6734
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw3",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1644,
+    "ci95": [
+     0.1299,
+     0.2048
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.377,
+   "loo_median_percentile": 0.4215,
+   "loo_min_percentile": 0.1257,
+   "loo_ci95": [
+    0.2729,
+    0.4765
+   ],
+   "loo_hits_at_10pct": 0,
+   "loo_ef5": 0.0
+  },
+  {
+   "config": "ChEMBL-EGFR/draw4",
+   "library": "ChEMBL",
+   "n_pool": 192,
+   "n_pos": 8,
+   "cohesion": {
+    "mean": 0.1911,
+    "ci95": [
+     0.1339,
+     0.2825
+    ]
+   },
+   "cohesion_ambiguous": false,
+   "loo_mean_percentile": 0.5596,
+   "loo_median_percentile": 0.6335,
+   "loo_min_percentile": 0.1047,
+   "loo_ci95": [
+    0.339,
+    0.7723
+   ],
+   "loo_hits_at_10pct": 2,
+   "loo_ef5": 0.0
+  }
+ ],
+ "spearman_cohesion_vs_loo": 0.9285714285714286,
+ "active_pic50": 7.0,
+ "navigation": {
+  "sortable_threshold": 0.9,
+  "random_like_threshold": 0.65,
+  "n_sortable": 2,
+  "n_random_like": 4
+ },
+ "ambiguity": {
+  "threshold": 0.3,
+  "n_ambiguous": 3,
+  "ambiguous_configs": [
+   "TCM/EGFR",
+   "TCM/VEGFR2",
+   "TCM/CDK2"
+  ],
+  "note": "cohesion 的 95% CI 跨过 0.30 的配置标 COHESION_AMBIGUOUS：此时不能按阈值下单，需先扩阳性集再判。"
+ },
+ "verdict": "COHESION_IS_A_VALID_NAVIGATOR",
+ "verdict_text": "阳性内部相似度与留一排序质量的 Spearman = 0.93（n=8）→ 相似度可以作为前置导航指标（更便宜）。",
+ "caveat": "LOO 只衡量「已知阳性之间的互认」，不衡量跨系列发现；它的上界受阳性数与池规模限制。作为**买之前**的可行性判断足够，但不能替代功效分析对「能承诺几个」的回答。"
+}

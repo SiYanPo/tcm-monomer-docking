@@ -1,0 +1,21 @@
+{
+ "train_n": 155,
+ "test_n": 687,
+ "ecif_pooled_auc": 0.528,
+ "ecif_auc_95ci": [
+  0.413,
+  0.641
+ ],
+ "shuffle_mean": 0.495,
+ "shuffle_p95": 0.576,
+ "baselines": {
+  "usrcat_ensemble": 0.785,
+  "vina": 0.529
+ },
+ "hard_decoy_subset": {
+  "ecif": 0.476,
+  "shape": 0.373,
+  "fused": 0.368,
+  "n_hard": 68
+ }
+}

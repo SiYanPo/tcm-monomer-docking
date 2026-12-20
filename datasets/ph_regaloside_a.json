@@ -1,0 +1,37 @@
+{
+ "input": "G:\\Work Buddy\\本地文件\\2026-10-15-14-09-43\\王百合苷_L-PGDS_分子对接\\03_ligands\\Regaloside_A.sdf",
+ "pH_range": [
+  6.4,
+  8.4
+ ],
+ "n_molecules": 1,
+ "molecules": [
+  {
+   "index": 0,
+   "input_smiles": "O=C(/C=C/c1ccc(O)cc1)OC[C@@H](O)CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+   "n_states": 2,
+   "states": [
+    {
+     "smiles": "O=C(/C=C/c1ccc([O-])cc1)OC[C@@H](O)CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+     "charge": -1,
+     "hbd": 5,
+     "hba": 10
+    },
+    {
+     "smiles": "O=C(/C=C/c1ccc(O)cc1)OC[C@@H](O)CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+     "charge": 0,
+     "hbd": 6,
+     "hba": 10
+    }
+   ],
+   "hbd_range": [
+    5,
+    6
+   ],
+   "charge_range": [
+    -1,
+    0
+   ]
+  }
+ ]
+}

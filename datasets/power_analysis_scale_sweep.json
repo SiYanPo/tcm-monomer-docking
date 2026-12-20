@@ -1,0 +1,189 @@
+{
+ "points": [
+  {
+   "size": 60,
+   "seed": 11,
+   "n_pool": 60,
+   "n_scaffolds": 47,
+   "positive_fraction": 0.1333,
+   "threshold_n": 10,
+   "threshold_n_80": 10
+  },
+  {
+   "size": 60,
+   "seed": 12,
+   "n_pool": 60,
+   "n_scaffolds": 44,
+   "positive_fraction": 0.1333,
+   "threshold_n": 10,
+   "threshold_n_80": 10
+  },
+  {
+   "size": 60,
+   "seed": 13,
+   "n_pool": 60,
+   "n_scaffolds": 45,
+   "positive_fraction": 0.1333,
+   "threshold_n": 10,
+   "threshold_n_80": 10
+  },
+  {
+   "size": 80,
+   "seed": 11,
+   "n_pool": 80,
+   "n_scaffolds": 63,
+   "positive_fraction": 0.1,
+   "threshold_n": 10,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 80,
+   "seed": 12,
+   "n_pool": 80,
+   "n_scaffolds": 60,
+   "positive_fraction": 0.1,
+   "threshold_n": 10,
+   "threshold_n_80": 10
+  },
+  {
+   "size": 80,
+   "seed": 13,
+   "n_pool": 80,
+   "n_scaffolds": 62,
+   "positive_fraction": 0.1,
+   "threshold_n": 10,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 100,
+   "seed": 11,
+   "n_pool": 100,
+   "n_scaffolds": 73,
+   "positive_fraction": 0.08,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 100,
+   "seed": 12,
+   "n_pool": 100,
+   "n_scaffolds": 75,
+   "positive_fraction": 0.08,
+   "threshold_n": 10,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 100,
+   "seed": 13,
+   "n_pool": 100,
+   "n_scaffolds": 71,
+   "positive_fraction": 0.08,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 120,
+   "seed": 11,
+   "n_pool": 120,
+   "n_scaffolds": 89,
+   "positive_fraction": 0.0667,
+   "threshold_n": 10,
+   "threshold_n_80": 10
+  },
+  {
+   "size": 120,
+   "seed": 12,
+   "n_pool": 120,
+   "n_scaffolds": 76,
+   "positive_fraction": 0.0667,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 120,
+   "seed": 13,
+   "n_pool": 120,
+   "n_scaffolds": 85,
+   "positive_fraction": 0.0667,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 160,
+   "seed": 11,
+   "n_pool": 160,
+   "n_scaffolds": 104,
+   "positive_fraction": 0.05,
+   "threshold_n": 10,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 160,
+   "seed": 12,
+   "n_pool": 160,
+   "n_scaffolds": 104,
+   "positive_fraction": 0.05,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 160,
+   "seed": 13,
+   "n_pool": 160,
+   "n_scaffolds": 109,
+   "positive_fraction": 0.05,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 192,
+   "seed": 11,
+   "n_pool": 192,
+   "n_scaffolds": 124,
+   "positive_fraction": 0.0417,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 192,
+   "seed": 12,
+   "n_pool": 192,
+   "n_scaffolds": 124,
+   "positive_fraction": 0.0417,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  },
+  {
+   "size": 192,
+   "seed": 13,
+   "n_pool": 192,
+   "n_scaffolds": 124,
+   "positive_fraction": 0.0417,
+   "threshold_n": 12,
+   "threshold_n_80": 12
+  }
+ ],
+ "fit_threshold_vs_pool": {
+  "slope": 0.0144,
+  "intercept": 9.29,
+  "r2": 0.43,
+  "t": 3.47,
+  "n": 18
+ },
+ "fit_threshold_vs_scaffolds": {
+  "slope": 0.0239,
+  "intercept": 9.04,
+  "r2": 0.399,
+  "t": 3.26,
+  "n": 18
+ },
+ "best_covariate": "pool_size",
+ "range": {
+  "threshold_min": 10,
+  "threshold_max": 12,
+  "size_min": 60,
+  "size_max": 192
+ },
+ "verdict_text": "在池规模 60–192、18 个配置上，门槛在 10–12 之间。 与池骨架数的拟合 R²=0.399（斜率 0.0239），与池规模的 R²=0.43（斜率 0.0144）→ **pool_size 更能解释门槛漂移**。 规则可写成：门槛 ≈ 12 × (192/N) 的量级，但**必须现场重跑**，因为拟合只覆盖本库的骨架分布，不能外推到别类化学库。",
+ "caveat": "全部点都来自同一套中药库的不同子集，因此曲线描述的是「同库缩池」而非「换库」。换库的验证见 power_library2_chembl.py。"
+}

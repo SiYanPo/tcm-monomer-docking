@@ -1,0 +1,491 @@
+{
+ "mode": "overlap",
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "median_positive_score": 0.669,
+   "tau": -0.821,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.08860759493670886,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.11363636363636363,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16666666666666666,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.2153846153846154,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 4,
+     "n": 156,
+     "sim_median": 0.26747967479674795,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 5,
+     "n": 96,
+     "sim_median": 0.3333333333333333,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 6,
+     "n": 51,
+     "sim_median": 0.43478260869565216,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 7,
+     "n": 34,
+     "sim_median": 0.5558620689655173,
+     "frac_decoys_above_median_positive": 0.08823529411764706,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 8,
+     "n": 9,
+     "sim_median": 0.7567567567567568,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": null,
+     "observed_hits": null
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "median_positive_score": 0.778,
+   "tau": -0.679,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.0821917808219178,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.1111111111111111,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16666666666666666,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.21428571428571427,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 4,
+     "n": 160,
+     "sim_median": 0.26747967479674795,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 5,
+     "n": 87,
+     "sim_median": 0.3333333333333333,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 6,
+     "n": 44,
+     "sim_median": 0.4314263322884012,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 7,
+     "n": 33,
+     "sim_median": 0.5517241379310345,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 8,
+     "n": 8,
+     "sim_median": 0.7394894894894894,
+     "frac_decoys_above_median_positive": 0.25,
+     "mechanical_hits": null,
+     "observed_hits": null
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "median_positive_score": 0.778,
+   "tau": -0.679,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.07936507936507936,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.1095890410958904,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16666666666666666,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.21568627450980393,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 4,
+     "n": 146,
+     "sim_median": 0.2682926829268293,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 5,
+     "n": 83,
+     "sim_median": 0.3333333333333333,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 6,
+     "n": 44,
+     "sim_median": 0.4314263322884012,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 7,
+     "n": 31,
+     "sim_median": 0.5510204081632653,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 8,
+     "n": 8,
+     "sim_median": 0.7394894894894894,
+     "frac_decoys_above_median_positive": 0.25,
+     "mechanical_hits": null,
+     "observed_hits": null
+    }
+   ]
+  },
+  "AChE": {
+   "n_pos": 8,
+   "median_positive_score": 0.232,
+   "tau": -0.857,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.09090909090909091,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.1346153846153846,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16901408450704225,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.21621621621621623,
+     "frac_decoys_above_median_positive": 0.20359281437125748,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 4,
+     "n": 167,
+     "sim_median": 0.26506024096385544,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 5,
+     "n": 167,
+     "sim_median": 0.3333333333333333,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 2,
+     "observed_hits": 2
+    },
+    {
+     "bin": 6,
+     "n": 99,
+     "sim_median": 0.43037974683544306,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 7,
+     "n": 25,
+     "sim_median": 0.5833333333333334,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 8,
+     "n": 4,
+     "sim_median": 0.9017857142857143,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": null,
+     "observed_hits": null
+    }
+   ]
+  },
+  "DPP4": {
+   "n_pos": 8,
+   "median_positive_score": 0.238,
+   "tau": -0.75,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.09243697478991597,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.13178294573643412,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16666666666666666,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.2125984251968504,
+     "frac_decoys_above_median_positive": 0.11976047904191617,
+     "mechanical_hits": 4,
+     "observed_hits": 4
+    },
+    {
+     "bin": 4,
+     "n": 167,
+     "sim_median": 0.2727272727272727,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 5,
+     "n": 167,
+     "sim_median": 0.3375,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 6,
+     "n": 56,
+     "sim_median": 0.4381818181818182,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 7,
+     "n": 39,
+     "sim_median": 0.5657894736842105,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 8,
+     "n": 9,
+     "sim_median": 0.7419354838709677,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": null,
+     "observed_hits": null
+    }
+   ]
+  },
+  "BACE1": {
+   "n_pos": 8,
+   "median_positive_score": 0.349,
+   "tau": -0.917,
+   "rho_binning_vs_ranking": 1.0,
+   "note": "ECFP4 的分箱量与排序函数为同一函数、同一参照集；机械预测按构造等于观察 hits@10。",
+   "rows": [
+    {
+     "bin": 0,
+     "n": 167,
+     "sim_median": 0.09090909090909091,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 1,
+     "n": 167,
+     "sim_median": 0.13043478260869565,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 8,
+     "observed_hits": 8
+    },
+    {
+     "bin": 2,
+     "n": 167,
+     "sim_median": 0.16831683168316833,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 7,
+     "observed_hits": 7
+    },
+    {
+     "bin": 3,
+     "n": 167,
+     "sim_median": 0.20952380952380953,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 6,
+     "observed_hits": 6
+    },
+    {
+     "bin": 4,
+     "n": 156,
+     "sim_median": 0.27315608919382506,
+     "frac_decoys_above_median_positive": 0.0,
+     "mechanical_hits": 5,
+     "observed_hits": 5
+    },
+    {
+     "bin": 5,
+     "n": 167,
+     "sim_median": 0.34146341463414637,
+     "frac_decoys_above_median_positive": 0.4311377245508982,
+     "mechanical_hits": 2,
+     "observed_hits": 2
+    },
+    {
+     "bin": 6,
+     "n": 129,
+     "sim_median": 0.43529411764705883,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 2,
+     "observed_hits": 2
+    },
+    {
+     "bin": 7,
+     "n": 90,
+     "sim_median": 0.5555555555555556,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    },
+    {
+     "bin": 8,
+     "n": 15,
+     "sim_median": 0.7391304347826086,
+     "frac_decoys_above_median_positive": 1.0,
+     "mechanical_hits": 0,
+     "observed_hits": 0
+    }
+   ]
+  }
+ }
+}

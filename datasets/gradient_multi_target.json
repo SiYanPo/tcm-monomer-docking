@@ -1,0 +1,1409 @@
+{
+ "design": {
+  "n_targets": 6,
+  "pos_cap": 8,
+  "topn": 10,
+  "cut_points": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.4,
+   0.5,
+   0.7,
+   1.01
+  ],
+  "n_decoy_per_bin": 167,
+  "decoy_source": "fixed: cached ChEMBL (dedup) + TCM library non-actives",
+  "positives_removed_from_decoys": "constitution key (InChIKey block 1): removes identical constitution, stereoisomers and salt forms",
+  "tau_bin_count": 9,
+  "note": "本表 τ 是 9-bin 设计（τ₉），与 §4.s.3 跨打分器的 5-bin τ（τ₅）不可互换，见 Methods 'Two gradient designs'"
+ },
+ "targets": {
+  "EGFR": {
+   "label": "EGFR",
+   "kind": "TCM_natural_product",
+   "protein": "EGFR",
+   "enzyme_class": "TCM flavonoid set",
+   "n_pos": 8,
+   "n_pos_total_at_threshold": 8,
+   "n_pos_scaffolds": 5,
+   "n_candidate_decoys": 14112,
+   "n_candidate_from_tcm": 186,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.833,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.75,
+    "ci95": [
+     -0.833,
+     -0.556
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.762,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.667,
+    "ci95": [
+     -0.762,
+     -0.286
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 7,
+   "holdout_efficiency_range": [
+    0.6,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.086,
+     "decoy_sim_p90": 0.097,
+     "n_available": 5607,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 5.6,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.114,
+     "decoy_sim_p90": 0.138,
+     "n_available": 6729,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 3,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 5.6,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.167,
+     "decoy_sim_p90": 0.188,
+     "n_available": 1067,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 4,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 0.875,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.875,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.214,
+     "decoy_sim_p90": 0.238,
+     "n_available": 363,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 7,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 0.85,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.85,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.267,
+     "decoy_sim_p90": 0.289,
+     "n_available": 156,
+     "n_decoy_actual": 156,
+     "n_from_tcm_library": 6,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.6,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.6,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.333,
+     "decoy_sim_p90": 0.372,
+     "n_available": 96,
+     "n_decoy_actual": 96,
+     "n_from_tcm_library": 14,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.6,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.6,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.435,
+     "decoy_sim_p90": 0.481,
+     "n_available": 51,
+     "n_decoy_actual": 51,
+     "n_from_tcm_library": 12,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.6,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.6,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.556,
+     "decoy_sim_p90": 0.664,
+     "n_available": 34,
+     "n_decoy_actual": 34,
+     "n_from_tcm_library": 11,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.757,
+     "decoy_sim_p90": 0.815,
+     "n_available": 9,
+     "n_decoy_actual": 9,
+     "n_from_tcm_library": 4,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "VEGFR2": {
+   "label": "VEGFR2",
+   "kind": "TCM_natural_product",
+   "protein": "VEGFR2",
+   "enzyme_class": "TCM flavonoid set",
+   "n_pos": 7,
+   "n_pos_total_at_threshold": 7,
+   "n_pos_scaffolds": 4,
+   "n_candidate_decoys": 14114,
+   "n_candidate_from_tcm": 188,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.722,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.667,
+    "ci95": [
+     -0.75,
+     -0.389
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.571,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.571,
+    "ci95": [
+     -0.571,
+     -0.286
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 7,
+   "holdout_efficiency_range": [
+    0.625,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.083,
+     "decoy_sim_p90": 0.096,
+     "n_available": 8075,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.115,
+     "decoy_sim_p90": 0.135,
+     "n_available": 4383,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 1,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.167,
+     "decoy_sim_p90": 0.192,
+     "n_available": 979,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 5,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.216,
+     "decoy_sim_p90": 0.24,
+     "n_available": 345,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 10,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "holdout_top10": 0.925,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.925,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.267,
+     "decoy_sim_p90": 0.289,
+     "n_available": 160,
+     "n_decoy_actual": 160,
+     "n_from_tcm_library": 9,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.625,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.625,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.333,
+     "decoy_sim_p90": 0.375,
+     "n_available": 87,
+     "n_decoy_actual": 87,
+     "n_from_tcm_library": 10,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.625,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.625,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.431,
+     "decoy_sim_p90": 0.478,
+     "n_available": 44,
+     "n_decoy_actual": 44,
+     "n_from_tcm_library": 9,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.625,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.625,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.552,
+     "decoy_sim_p90": 0.665,
+     "n_available": 33,
+     "n_decoy_actual": 33,
+     "n_from_tcm_library": 10,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.739,
+     "decoy_sim_p90": 0.806,
+     "n_available": 8,
+     "n_decoy_actual": 8,
+     "n_from_tcm_library": 3,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "CDK2": {
+   "label": "CDK2",
+   "kind": "TCM_natural_product",
+   "protein": "CDK2",
+   "enzyme_class": "TCM flavonoid set",
+   "n_pos": 6,
+   "n_pos_total_at_threshold": 6,
+   "n_pos_scaffolds": 3,
+   "n_candidate_decoys": 14115,
+   "n_candidate_from_tcm": 189,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.722,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.667,
+    "ci95": [
+     -0.75,
+     -0.389
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.571,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.571,
+    "ci95": [
+     -0.571,
+     -0.286
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 7,
+   "holdout_efficiency_range": [
+    0.85,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.078,
+     "decoy_sim_p90": 0.094,
+     "n_available": 8971,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.2,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.113,
+     "decoy_sim_p90": 0.138,
+     "n_available": 3621,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 4,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.2,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.167,
+     "decoy_sim_p90": 0.19,
+     "n_available": 888,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 4,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.2,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.217,
+     "decoy_sim_p90": 0.238,
+     "n_available": 323,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 10,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.2,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.268,
+     "decoy_sim_p90": 0.289,
+     "n_available": 146,
+     "n_decoy_actual": 146,
+     "n_from_tcm_library": 8,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.85,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.85,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.333,
+     "decoy_sim_p90": 0.368,
+     "n_available": 83,
+     "n_decoy_actual": 83,
+     "n_from_tcm_library": 8,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.85,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.85,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.431,
+     "decoy_sim_p90": 0.478,
+     "n_available": 44,
+     "n_decoy_actual": 44,
+     "n_from_tcm_library": 9,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "holdout_top10": 0.85,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.85,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.551,
+     "decoy_sim_p90": 0.64,
+     "n_available": 31,
+     "n_decoy_actual": 31,
+     "n_from_tcm_library": 8,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.739,
+     "decoy_sim_p90": 0.806,
+     "n_available": 8,
+     "n_decoy_actual": 8,
+     "n_from_tcm_library": 3,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "AChE": {
+   "label": "AChE",
+   "kind": "ChEMBL:CHEMBL220",
+   "protein": "Acetylcholinesterase",
+   "enzyme_class": "hydrolase",
+   "n_pos": 8,
+   "n_pos_total_at_threshold": 267,
+   "n_pos_scaffolds": 8,
+   "n_candidate_decoys": 14117,
+   "n_candidate_from_tcm": 195,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.528,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.472,
+    "ci95": [
+     -0.861,
+     0.083
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.857,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.762,
+    "ci95": [
+     -0.905,
+     -0.286
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 7,
+   "holdout_efficiency_range": [
+    0.15,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.092,
+     "decoy_sim_p90": 0.098,
+     "n_available": 338,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 20,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 8.0,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.134,
+     "decoy_sim_p90": 0.147,
+     "n_available": 5174,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 5,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 6.0,
+     "holdout_top10": 0.7,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.7,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.171,
+     "decoy_sim_p90": 0.192,
+     "n_available": 6027,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "holdout_top10": 0.45,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.45,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.216,
+     "decoy_sim_p90": 0.235,
+     "n_available": 1952,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "holdout_top10": 0.45,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.45,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.263,
+     "decoy_sim_p90": 0.287,
+     "n_available": 292,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 1,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "holdout_top10": 0.45,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.45,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.333,
+     "decoy_sim_p90": 0.378,
+     "n_available": 206,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "holdout_top10": 0.275,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.275,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.43,
+     "decoy_sim_p90": 0.478,
+     "n_available": 99,
+     "n_decoy_actual": 99,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "holdout_top10": 0.15,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.15,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.583,
+     "decoy_sim_p90": 0.628,
+     "n_available": 25,
+     "n_decoy_actual": 25,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.902,
+     "decoy_sim_p90": 1.0,
+     "n_available": 4,
+     "n_decoy_actual": 4,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "DPP4": {
+   "label": "DPP4",
+   "kind": "ChEMBL:CHEMBL284",
+   "protein": "Dipeptidyl peptidase 4",
+   "enzyme_class": "peptidase",
+   "n_pos": 8,
+   "n_pos_total_at_threshold": 593,
+   "n_pos_scaffolds": 8,
+   "n_candidate_decoys": 14118,
+   "n_candidate_from_tcm": 195,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.583,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.556,
+    "ci95": [
+     -0.806,
+     -0.028
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.81,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.714,
+    "ci95": [
+     -0.857,
+     -0.286
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 7,
+   "holdout_efficiency_range": [
+    0.0,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.092,
+     "decoy_sim_p90": 0.098,
+     "n_available": 361,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 20,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 8.0,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.133,
+     "decoy_sim_p90": 0.146,
+     "n_available": 5778,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 5,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 8.0,
+     "holdout_top10": 0.925,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.925,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.169,
+     "decoy_sim_p90": 0.191,
+     "n_available": 6146,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 7.0,
+     "holdout_top10": 0.75,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.75,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.211,
+     "decoy_sim_p90": 0.241,
+     "n_available": 1263,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "holdout_top10": 0.4,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.4,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.268,
+     "decoy_sim_p90": 0.289,
+     "n_available": 257,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "holdout_top10": 0.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.342,
+     "decoy_sim_p90": 0.382,
+     "n_available": 209,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "holdout_top10": 0.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.438,
+     "decoy_sim_p90": 0.486,
+     "n_available": 56,
+     "n_decoy_actual": 56,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "holdout_top10": 0.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.566,
+     "decoy_sim_p90": 0.658,
+     "n_available": 39,
+     "n_decoy_actual": 39,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.742,
+     "decoy_sim_p90": 0.764,
+     "n_available": 9,
+     "n_decoy_actual": 9,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 1,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "BACE1": {
+   "label": "BACE1",
+   "kind": "ChEMBL:CHEMBL4822",
+   "protein": "Beta-secretase 1",
+   "enzyme_class": "aspartic protease",
+   "n_pos": 8,
+   "n_pos_total_at_threshold": 548,
+   "n_pos_scaffolds": 8,
+   "n_candidate_decoys": 14118,
+   "n_candidate_from_tcm": 195,
+   "n_bins_filled": 9,
+   "kendall_tau_all_filled_bins": -0.889,
+   "kendall_tau_all_filled_bins_bootstrap": {
+    "median": -0.806,
+    "ci95": [
+     -0.889,
+     -0.639
+    ],
+    "n_boot": 2000
+   },
+   "kendall_tau_fully_populated_bins": -0.893,
+   "kendall_tau_fully_populated_bins_bootstrap": {
+    "median": -0.786,
+    "ci95": [
+     -0.893,
+     -0.607
+    ],
+    "n_boot": 2000
+   },
+   "n_bins_all": 9,
+   "n_bins_fully_populated": 8,
+   "holdout_efficiency_range": [
+    0.0,
+    1.0
+   ],
+   "bins": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "decoy_max_sim_median": 0.091,
+     "decoy_sim_p90": 0.098,
+     "n_available": 491,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 13,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 8.0,
+     "holdout_top10": 1.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 1.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "decoy_max_sim_median": 0.134,
+     "decoy_sim_p90": 0.146,
+     "n_available": 6028,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 6,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 8.0,
+     "holdout_top10": 0.95,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.95,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "decoy_max_sim_median": 0.168,
+     "decoy_sim_p90": 0.19,
+     "n_available": 6072,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 6.0,
+     "holdout_top10": 0.725,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.725,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "decoy_max_sim_median": 0.21,
+     "decoy_sim_p90": 0.229,
+     "n_available": 912,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 6,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 6.0,
+     "holdout_top10": 0.65,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.65,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "decoy_max_sim_median": 0.273,
+     "decoy_sim_p90": 0.292,
+     "n_available": 156,
+     "n_decoy_actual": 156,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 5.0,
+     "holdout_top10": 0.525,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.525,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "decoy_max_sim_median": 0.341,
+     "decoy_sim_p90": 0.385,
+     "n_available": 225,
+     "n_decoy_actual": 167,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "holdout_top10": 0.2,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.2,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "decoy_max_sim_median": 0.435,
+     "decoy_sim_p90": 0.472,
+     "n_available": 129,
+     "n_decoy_actual": 129,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "holdout_top10": 0.2,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.2,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "decoy_max_sim_median": 0.556,
+     "decoy_sim_p90": 0.629,
+     "n_available": 90,
+     "n_decoy_actual": 90,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "holdout_top10": 0.0,
+     "holdout_ceiling": 1.0,
+     "holdout_efficiency_vs_ceiling": 0.0,
+     "n_evaluations": 40,
+     "status": "OK"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "decoy_max_sim_median": 0.739,
+     "decoy_sim_p90": 0.804,
+     "n_available": 15,
+     "n_decoy_actual": 15,
+     "n_from_tcm_library": 0,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": null,
+     "holdout_top10": null,
+     "holdout_ceiling": null,
+     "holdout_efficiency_vs_ceiling": null,
+     "n_evaluations": 0,
+     "status": "LOW_N"
+    }
+   ]
+  }
+ },
+ "aggregate": {
+  "n_targets": 6,
+  "n_negative": 6,
+  "statistic": "Kendall tau over fully populated bins (>=40 decoys each)",
+  "tau_all_filled_bins_by_target": {
+   "EGFR": -0.833,
+   "VEGFR2": -0.722,
+   "CDK2": -0.722,
+   "AChE": -0.528,
+   "DPP4": -0.583,
+   "BACE1": -0.889
+  },
+  "tau_median": -0.786,
+  "tau_range": [
+   -0.893,
+   -0.571
+  ],
+  "tau_median_bootstrap_ci95": [
+   -0.875,
+   -0.571
+  ],
+  "verdict": "DIRECTION_CONSISTENT_ACROSS_TARGETS",
+  "statement": "6 个靶点中 6 个 τ<0；中位 τ = -0.786（靶点级 bootstrap 95% CI [-0.875, -0.571]）"
+ },
+ "prereg": {
+  "created_utc": "2026-12-08T16:31:19+00:00",
+  "purpose": "把主梯度从 3 个 TCM 靶点扩展到 6 个跨化学空间靶点，检验「池构造效应」是否 pool-general",
+  "frozen": true,
+  "positives": {
+   "tcm": [
+    "EGFR",
+    "VEGFR2",
+    "CDK2"
+   ],
+   "chembl": {
+    "CHEMBL220": {
+     "name": "AChE",
+     "threshold": "pIC50 >= 7.0"
+    },
+    "CHEMBL284": {
+     "name": "DPP4",
+     "threshold": "pIC50 >= 7.0"
+    },
+    "CHEMBL4822": {
+     "name": "BACE1",
+     "threshold": "pIC50 >= 7.0"
+    }
+   },
+   "cap": 8,
+   "seed": 2026
+  },
+  "decoys": "FIXED source across all targets: all cached ChEMBL molecules (deduplicated) + TCM library non-actives; positives removed by canonical SMILES",
+  "bins": {
+   "cut_points": [
+    0.0,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.7,
+    1.01
+   ],
+   "n_per_bin": 167,
+   "seed": 2026
+  },
+  "endpoint": "Kendall tau(bin median decoy max-similarity, in-sample hits@10) over 9 bins",
+  "pass_rule": "6 靶点全部 τ<0（或至少 5/6）且中位 τ 的靶点级 bootstrap CI 不跨 0",
+  "fallback_if_fail": "把「方向一致」收窄为「k/6 靶点方向一致」，如实报告反向靶点",
+  "script_sha256_16": "f3ea701c242860e4"
+ },
+ "script_sha256_16": "ff853ed7de512a31",
+ "created_utc": "2026-12-08T17:01:34+00:00"
+}

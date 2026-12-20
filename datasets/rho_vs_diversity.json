@@ -1,0 +1,205 @@
+{
+ "hypothesis": "rho is a dataset property (diversity), not a target property",
+ "x_diagnostics": {
+  "internal_sim_range": [
+   0.114,
+   0.153
+  ],
+  "internal_sim_cv": 0.112,
+  "note": "自变量在真实数据上几乎无变异（全部 0.114–0.153）：这决定了任何线性拟合的 R² 上限都极低，不是'关系不存在'，而是'该指标不足以当解释变量'"
+ },
+ "metric": "ECFP4 max-sim to top-20 (leave-one-out) vs pIC50, Spearman",
+ "points": [
+  {
+   "name": "COX-2 (BindingDB)",
+   "internal_sim_median": 0.121,
+   "rho_ref20": -0.337,
+   "p_ref20": 0.1251,
+   "n": 42,
+   "source": "cox2_bindingdb_validation.json (n=42, ref20 n=22)"
+  },
+  {
+   "n": 1200,
+   "internal_sim_median": 0.1176,
+   "cliff_density": 0.1329,
+   "n_similar_pairs": 1595,
+   "rho_ref20": 0.172,
+   "p_ref20": 0.0,
+   "rho_knn20": 0.4751,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    0.65,
+    11.22
+   ],
+   "pIC50_sd": 1.327,
+   "name": "COX-2 (ChEMBL)",
+   "chembl_id": "CHEMBL230",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 1200,
+   "internal_sim_median": 0.1205,
+   "cliff_density": 0.0553,
+   "n_similar_pairs": 2389,
+   "rho_ref20": -0.0918,
+   "p_ref20": 0.001415,
+   "rho_knn20": 0.5112,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    1.05,
+    9.0
+   ],
+   "pIC50_sd": 0.967,
+   "name": "COX-1 (ChEMBL)",
+   "chembl_id": "CHEMBL221",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 1199,
+   "internal_sim_median": 0.1154,
+   "cliff_density": 0.1189,
+   "n_similar_pairs": 1211,
+   "rho_ref20": 0.2603,
+   "p_ref20": 0.0,
+   "rho_knn20": 0.6464,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    0.79,
+    14.3
+   ],
+   "pIC50_sd": 1.533,
+   "name": "AChE (ChEMBL)",
+   "chembl_id": "CHEMBL220",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 272,
+   "internal_sim_median": 0.1522,
+   "cliff_density": 0.06,
+   "n_similar_pairs": 517,
+   "rho_ref20": 0.2867,
+   "p_ref20": 1e-06,
+   "rho_knn20": 0.511,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    2.0,
+    7.8
+   ],
+   "pIC50_sd": 1.082,
+   "name": "Tyrosinase (ChEMBL)",
+   "chembl_id": "CHEMBL1973",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 758,
+   "internal_sim_median": 0.1136,
+   "cliff_density": 0.0119,
+   "n_similar_pairs": 3026,
+   "rho_ref20": 0.0306,
+   "p_ref20": 0.400525,
+   "rho_knn20": 0.8482,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    3.13,
+    7.4
+   ],
+   "pIC50_sd": 0.85,
+   "name": "alpha-glucosidase (ChEMBL)",
+   "chembl_id": "CHEMBL3833502",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 1200,
+   "internal_sim_median": 0.1531,
+   "cliff_density": 0.0699,
+   "n_similar_pairs": 10865,
+   "rho_ref20": 0.2547,
+   "p_ref20": 0.0,
+   "rho_knn20": 0.766,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    3.0,
+    10.22
+   ],
+   "pIC50_sd": 1.283,
+   "name": "PPARgamma (ChEMBL)",
+   "chembl_id": "CHEMBL235",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 1200,
+   "internal_sim_median": 0.1354,
+   "cliff_density": 0.0591,
+   "n_similar_pairs": 1929,
+   "rho_ref20": 0.175,
+   "p_ref20": 0.0,
+   "rho_knn20": 0.7306,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    -0.04,
+    10.1
+   ],
+   "pIC50_sd": 1.615,
+   "name": "DPP4 (ChEMBL)",
+   "chembl_id": "CHEMBL284",
+   "source": "ChEMBL (recomputed)"
+  },
+  {
+   "n": 1200,
+   "internal_sim_median": 0.1261,
+   "cliff_density": 0.0893,
+   "n_similar_pairs": 2049,
+   "rho_ref20": 0.2876,
+   "p_ref20": 0.0,
+   "rho_knn20": 0.7031,
+   "p_knn20": 0.0,
+   "pIC50_range": [
+    0.3,
+    12.0
+   ],
+   "pIC50_sd": 1.389,
+   "name": "BACE1 (ChEMBL)",
+   "chembl_id": "CHEMBL4822",
+   "source": "ChEMBL (recomputed)"
+  }
+ ],
+ "fit_ref20": {
+  "slope": 6.091,
+  "intercept": -0.666,
+  "pearson_r": 0.436,
+  "r2": 0.19,
+  "p": 0.199474,
+  "n_points": 9,
+  "r2_ci95": [
+   0.005,
+   0.638
+  ]
+ },
+ "fit_knn20": {
+  "slope": 3.954,
+  "intercept": 0.032,
+  "pearson_r": 0.171,
+  "r2": 0.029,
+  "p": 0.646961,
+  "n_points": 9,
+  "r2_ci95": [
+   0.0,
+   0.585
+  ]
+ },
+ "fit_cliff_density": {
+  "slope": 1.686,
+  "intercept": 0.046,
+  "pearson_r": 0.474,
+  "r2": 0.225,
+  "p": 0.186786,
+  "n_points": 8,
+  "r2_ci95": [
+   0.013,
+   0.845
+  ]
+ },
+ "verdict": "NOT_SUPPORTED",
+ "verdict_text": "R²=0.19（p=0.199474）：线性关系不成立，『ρ 是数据集属性』需降级为定性观察。 机制替代假设：ρ 与 activity-cliff 密度线性拟合 R²=0.225（p=0.186786，n=8）。",
+ "caveat": "8 个点中 2 个（COX-2 ChEMBL/BindingDB）引用既定实测，其余重算；内部相似度为全对中位，受分子数与活性跨度共同影响；R² 的 95% CI 用 2000 次 bootstrap（点重采样）。"
+}

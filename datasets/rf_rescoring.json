@@ -1,0 +1,24 @@
+{
+ "train_n": 155,
+ "test_n": 687,
+ "features": [
+  "vina",
+  "nha",
+  "mw",
+  "logp",
+  "tpsa",
+  "hbd",
+  "hba",
+  "nrot",
+  "rings",
+  "aromatic",
+  "charge"
+ ],
+ "pooled_auc_rf": 0.467,
+ "baselines": {
+  "vina": 0.529,
+  "plif_hbond_filter": 0.631,
+  "consensus_best": 0.541
+ },
+ "verdict": "still_below_usability_threshold"
+}

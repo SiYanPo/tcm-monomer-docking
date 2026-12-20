@@ -1,0 +1,24 @@
+{
+ "n_molecules": 272,
+ "n_np_like": 270,
+ "ic50_median_nM": 21500.0,
+ "spearman_ref5": {
+  "rho": 0.156,
+  "p": 0.0109,
+  "n_pred": 267
+ },
+ "spearman_ref10": {
+  "rho": 0.225,
+  "p": 0.0002,
+  "n_pred": 262
+ },
+ "spearman_ref20": {
+  "rho": 0.235,
+  "p": 0.0002,
+  "n_pred": 252
+ },
+ "spearman_np_ref5": {
+  "rho": 0.156,
+  "p": 0.0109
+ }
+}

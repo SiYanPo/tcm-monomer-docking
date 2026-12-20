@@ -1,0 +1,46 @@
+{
+ "pool": {
+  "n_pos": 8,
+  "n_pool": 195,
+  "n_decoy": 187,
+  "missing_actives": []
+ },
+ "decoy_similarity": {
+  "median": 0.136,
+  "p90": 0.465,
+  "max": 1.0,
+  "min": 0.036
+ },
+ "ceiling": 1.0,
+ "efficiency": 0.35,
+ "holdout_top10": 0.35,
+ "holdout_partition_range": [
+  0.0,
+  1.0
+ ],
+ "positive_cohesion": 0.336,
+ "decoy_scaffold_match_fraction": 0.08,
+ "calibration": {
+  "status": "UNCALIBRATED",
+  "evidence": "p90_validation.json：8 个未参与调参靶点，3/8 落在 ±0.20，中位误差 0.361",
+  "median_abs_error": 0.361,
+  "label": "未校准（中位误差 0.361）——不得用于预算决策或新靶点命中率预测"
+ },
+ "warnings": [
+  "未校准（中位误差 0.361）——不得用于预算决策或新靶点命中率预测",
+  "n_pos=8 ≤ topn=10 → ceiling=1，holdout 命中率被槽位容量顶住，不含排序信息"
+ ],
+ "what_this_can_and_cannot_say": {
+  "can": [
+   "这个池的富集数字在哪个槽位上限下产生（ceiling）",
+   "decoy 上尾是否足以让 Top-N 被类似物占据",
+   "阳性集是否具备可排序的结构基础（cohesion）"
+  ],
+  "cannot": [
+   "预测新靶点的命中数（未校准）",
+   "跨池比较原始 holdout（必须换算成效率）",
+   "替代湿实验（效率不是命中率）"
+  ]
+ },
+ "reading_rule": "若 cohesion ≥0.22 且 efficiency ≥0.5 → 该靶点具备相对排序基础，可买探针；若 cohesion <0.15 → 换 3D/形状方法或不买；其余情况只报池诊断，不给购买建议。"
+}

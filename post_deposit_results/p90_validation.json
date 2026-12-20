@@ -1,0 +1,173 @@
+{
+ "prereg": {
+  "created_utc": "2026-12-08T09:38:31+00:00",
+  "pass_rule": {
+   "min_within_tol": 6,
+   "tol": 0.2,
+   "n_required": 8,
+   "statement": "主模型 ≥6/8 靶点 |Δ| ≤ 0.2"
+  }
+ },
+ "models": {
+  "primary": {
+   "beta": [
+    0.9882,
+    -0.3121
+   ],
+   "n_train": 27,
+   "r2_train": 0.278
+  },
+  "secondary": {
+   "beta": [
+    1.0521,
+    -0.6468,
+    0.245
+   ],
+   "n_train": 27,
+   "r2_train": 0.335
+  }
+ },
+ "targets": {
+  "CHEMBL1973": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 151,
+   "p90": 0.514,
+   "scaffold_match_fraction": 0.113,
+   "positive_cohesion": 0.216,
+   "predicted_primary": 0.828,
+   "predicted_secondary": 0.748,
+   "measured_efficiency": 1.062,
+   "abs_err_primary": 0.234,
+   "abs_err_secondary": 0.314,
+   "within_0.20_primary": false
+  },
+  "CHEMBL220": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.321,
+   "scaffold_match_fraction": 0.048,
+   "positive_cohesion": 0.165,
+   "predicted_primary": 0.888,
+   "predicted_secondary": 0.856,
+   "measured_efficiency": 0.688,
+   "abs_err_primary": 0.2,
+   "abs_err_secondary": 0.168,
+   "within_0.20_primary": true
+  },
+  "CHEMBL221": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.485,
+   "scaffold_match_fraction": 0.132,
+   "positive_cohesion": 0.127,
+   "predicted_primary": 0.837,
+   "predicted_secondary": 0.771,
+   "measured_efficiency": 0.062,
+   "abs_err_primary": 0.775,
+   "abs_err_secondary": 0.709,
+   "within_0.20_primary": false
+  },
+  "CHEMBL230": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.414,
+   "scaffold_match_fraction": 0.09,
+   "positive_cohesion": 0.154,
+   "predicted_primary": 0.859,
+   "predicted_secondary": 0.806,
+   "measured_efficiency": 0.25,
+   "abs_err_primary": 0.609,
+   "abs_err_secondary": 0.556,
+   "within_0.20_primary": false
+  },
+  "CHEMBL235": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.378,
+   "scaffold_match_fraction": 0.006,
+   "positive_cohesion": 0.265,
+   "predicted_primary": 0.87,
+   "predicted_secondary": 0.809,
+   "measured_efficiency": 0.812,
+   "abs_err_primary": 0.058,
+   "abs_err_secondary": 0.003,
+   "within_0.20_primary": true
+  },
+  "CHEMBL284": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.399,
+   "scaffold_match_fraction": 0.012,
+   "positive_cohesion": 0.179,
+   "predicted_primary": 0.864,
+   "predicted_secondary": 0.797,
+   "measured_efficiency": 0.375,
+   "abs_err_primary": 0.489,
+   "abs_err_secondary": 0.422,
+   "within_0.20_primary": false
+  },
+  "CHEMBL4822": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.329,
+   "scaffold_match_fraction": 0.0,
+   "positive_cohesion": 0.141,
+   "predicted_primary": 0.886,
+   "predicted_secondary": 0.839,
+   "measured_efficiency": 0.25,
+   "abs_err_primary": 0.636,
+   "abs_err_secondary": 0.589,
+   "within_0.20_primary": false
+  },
+  "CHEMBL3833502": {
+   "status": "OK",
+   "n_pos": 25,
+   "n_decoy": 167,
+   "p90": 0.355,
+   "scaffold_match_fraction": 0.024,
+   "positive_cohesion": 0.162,
+   "predicted_primary": 0.877,
+   "predicted_secondary": 0.828,
+   "measured_efficiency": 0.688,
+   "abs_err_primary": 0.189,
+   "abs_err_secondary": 0.14,
+   "within_0.20_primary": true
+  }
+ },
+ "summary": {
+  "n_eligible": 8,
+  "n_within_0.20": 3,
+  "pass_rule": "主模型 ≥6/8 靶点 |Δ| ≤ 0.2",
+  "passed": false,
+  "median_abs_err_primary": 0.361
+ },
+ "post_hoc_diagnosis": {
+  "label": "POST HOC：非预注册，不得作为结论，只用于设计下一轮",
+  "spearman_vs_measured": {
+   "p90": {
+    "rho": -0.02,
+    "p": 0.955,
+    "n": 8
+   },
+   "scaffold_match_fraction": {
+    "rho": -0.12,
+    "p": 0.776,
+    "n": 8
+   },
+   "positive_cohesion": {
+    "rho": 0.89,
+    "p": 0.003,
+    "n": 8
+   }
+  },
+  "reading": "若 positive_cohesion 的相关明显强于 P90，则下一轮的输入应是『阳性集内聚力 + P90』，而不是 P90 单独；这解释了为什么 TCM 上拟合的模型在 ChEMBL 上系统性偏高——TCM 阳性是同一化学型的黄酮，ChEMBL 阳性跨系列，排序本身的难度不同。"
+ },
+ "verdict": "P90_MODEL_FAILED：二次失败 → 撤回 §4.s.5 的 P90 假设，效率只作池内描述统计"
+}

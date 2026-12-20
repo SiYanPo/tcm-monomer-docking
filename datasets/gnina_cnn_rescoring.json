@@ -1,0 +1,67 @@
+{
+ "per_target": {
+  "1e66": {
+   "auc_cnnscore": 0.989,
+   "auc_cnnaffinity": 0.945,
+   "auc_vina": 0.567,
+   "n_active": 5,
+   "n_decoy": 91
+  },
+  "1mq6": {
+   "auc_cnnscore": 0.768,
+   "auc_cnnaffinity": 0.838,
+   "auc_vina": 0.623,
+   "n_active": 5,
+   "n_decoy": 95
+  },
+  "1nvq": {
+   "auc_cnnscore": 0.889,
+   "auc_cnnaffinity": 0.928,
+   "auc_vina": 0.802,
+   "n_active": 5,
+   "n_decoy": 92
+  },
+  "1o3f": {
+   "auc_cnnscore": 0.783,
+   "auc_cnnaffinity": 0.372,
+   "auc_vina": 0.596,
+   "n_active": 5,
+   "n_decoy": 94
+  },
+  "1u1b": {
+   "auc_cnnscore": 0.872,
+   "auc_cnnaffinity": 0.865,
+   "auc_vina": 0.9,
+   "n_active": 5,
+   "n_decoy": 92
+  },
+  "2al5": {
+   "auc_cnnscore": 0.732,
+   "auc_cnnaffinity": 0.323,
+   "auc_vina": 0.6,
+   "n_active": 5,
+   "n_decoy": 94
+  },
+  "2cet": {
+   "auc_cnnscore": 0.236,
+   "auc_cnnaffinity": 0.24,
+   "auc_vina": 0.843,
+   "n_active": 5,
+   "n_decoy": 94
+  }
+ },
+ "pooled_cnnscore": 0.727,
+ "pooled_cnnaffinity": 0.627,
+ "cnnscore_ci": [
+  0.612,
+  0.84
+ ],
+ "shuffle_mean": 0.498,
+ "shuffle_p95": 0.574,
+ "baselines": {
+  "usrcat": 0.785,
+  "ecfp4": 0.877,
+  "rank_fusion": 0.786
+ },
+ "n_total": 687
+}

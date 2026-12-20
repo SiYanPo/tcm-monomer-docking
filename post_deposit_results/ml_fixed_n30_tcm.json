@@ -1,0 +1,232 @@
+{
+ "design": {
+  "N": 30,
+  "bins": "0-0.7",
+  "topn": 10,
+  "protocol": "per-active"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_bins": 8,
+   "auc_gin": 0.792,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 30,
+     "sim": 0.084,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 1,
+     "n_decoy": 30,
+     "sim": 0.113,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 30,
+     "sim": 0.169,
+     "ecfp4": 1.0,
+     "gin": 0.875,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 30,
+     "sim": 0.217,
+     "ecfp4": 0.875,
+     "gin": 0.875,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 4,
+     "n_decoy": 30,
+     "sim": 0.265,
+     "ecfp4": 0.625,
+     "gin": 0.875,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 5,
+     "n_decoy": 30,
+     "sim": 0.333,
+     "ecfp4": 0.625,
+     "gin": 0.875,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 6,
+     "n_decoy": 30,
+     "sim": 0.453,
+     "ecfp4": 0.625,
+     "gin": 0.875,
+     "gbdt": 0.875
+    },
+    {
+     "bin": 7,
+     "n_decoy": 30,
+     "sim": 0.551,
+     "ecfp4": 0.5,
+     "gin": 0.875,
+     "gbdt": 0.875
+    }
+   ],
+   "tau_ecfp4": -0.786,
+   "tau_gin": -0.429,
+   "tau_gbdt": -0.429
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_bins": 8,
+   "auc_gin": 0.91,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 30,
+     "sim": 0.086,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 1,
+     "n_decoy": 30,
+     "sim": 0.115,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 30,
+     "sim": 0.167,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 30,
+     "sim": 0.216,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 4,
+     "n_decoy": 30,
+     "sim": 0.267,
+     "ecfp4": 0.714,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 5,
+     "n_decoy": 30,
+     "sim": 0.33,
+     "ecfp4": 0.714,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 6,
+     "n_decoy": 30,
+     "sim": 0.434,
+     "ecfp4": 0.714,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 7,
+     "n_decoy": 30,
+     "sim": 0.551,
+     "ecfp4": 0.571,
+     "gin": 1.0,
+     "gbdt": 1.0
+    }
+   ],
+   "tau_ecfp4": -0.679,
+   "tau_gin": 0.0,
+   "tau_gbdt": 0.0
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_bins": 8,
+   "auc_gin": 0.883,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 30,
+     "sim": 0.076,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 1,
+     "n_decoy": 30,
+     "sim": 0.116,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 2,
+     "n_decoy": 30,
+     "sim": 0.167,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 3,
+     "n_decoy": 30,
+     "sim": 0.214,
+     "ecfp4": 1.0,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 4,
+     "n_decoy": 30,
+     "sim": 0.27,
+     "ecfp4": 0.833,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 5,
+     "n_decoy": 30,
+     "sim": 0.336,
+     "ecfp4": 0.833,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 6,
+     "n_decoy": 30,
+     "sim": 0.434,
+     "ecfp4": 0.833,
+     "gin": 1.0,
+     "gbdt": 1.0
+    },
+    {
+     "bin": 7,
+     "n_decoy": 30,
+     "sim": 0.551,
+     "ecfp4": 0.667,
+     "gin": 1.0,
+     "gbdt": 1.0
+    }
+   ],
+   "tau_ecfp4": -0.679,
+   "tau_gin": 0.0,
+   "tau_gbdt": 0.0
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "manifest": {
+    "root": "G:\\Work Buddy\\本地文件\\2026-11-16-21-31-31\\datasets\\CASF-2016",
+    "core_dat": "power_screening\\CoreSet.dat",
+    "n_rows": 285,
+    "n_complexes": 285,
+    "n_targets": 57,
+    "declared_targets_in_TargetInfo": 57,
+    "coreset_dirs_present": 285,
+    "missing_complex_dirs": [],
+    "incomplete_complex_dirs": [],
+    "optional_file_coverage": {
+      "_ligand_opt.mol2": 285,
+      "_ligand.sdf": 285,
+      "_pocket.pdb": 285
+    },
+    "affinity_kinds": {
+      "Ki": 178,
+      "Kd": 107
+    },
+    "logKa": {
+      "min": 2.07,
+      "max": 11.82,
+      "mean": 6.486,
+      "median": 6.5,
+      "histogram_10bins": [
+        20,
+        20,
+        32,
+        46,
+        50,
+        37,
+        40,
+        22,
+        10,
+        8
+      ]
+    },
+    "ligands_per_target": {
+      "min": 5,
+      "max": 5,
+      "mean": 5.0
+    },
+    "verdict": "ok",
+    "notes": [
+      "logKa 为实验亲和力（log10 Ka，单位 M^-1），越大结合越强。",
+      "scoring power 需要用同一符号约定把预测值换算后与本列相关，见 --sign。"
+    ]
+  }
+}

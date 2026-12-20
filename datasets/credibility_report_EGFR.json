@@ -1,0 +1,2521 @@
+{
+ "target": "EGFR",
+ "report": "[统一可信度报告] 靶点 EGFR\n\n1. 泄漏审计：未提供报告（运行 leak_audit.py 后再评估可信度）\n\n2. 前置信号 cohesion：0.3356 95% CI [0.2115, 0.5077]\n   判定：COHESION_AMBIGUOUS（样本不足，只做定性分类）\n   统计边界：组内 Spearman 不显著（TCM p=0.333，ChEMBL p=0.233）；0.25–0.32 均可分开两组，0.30 是经验分组界而非硬门槛。\n\n3. LOO 排序质量：0.856 95% CI [0.7723, 0.9247]\n   LOO CI 下界 ≥0.8 时可支持相对排序，证据强于 cohesion 点估计。\n\n4. 零分布对照（固定真实排序，只置换命中标签）：标签置换 p=0.0005；骨架匹配 p=0.1968 → SCAFFOLD_NULL_DEGENERATE_CAVEAT\n   标签置换 p>0.05 表示 Top10 自我富集不高于随机标签零分布；骨架匹配 p>0.05 表示未能与骨架频率分离（不是因果归因）。\n   效应量：观测 Top10 命中 4/10 （零分布 p50=0.0、p95=2.0 命中）；相对 p95 倍数=2.0\n   退化诊断：非阳性成员<2 的阳性骨架 2 个 → 零分布不可解释，已跳过骨架门禁\n   骨架粒度敏感性：结论在粒度间翻转（SCAFFOLD_GRANULARITY_DEPENDENT）\n   零假设期望：E[hits]=0.417，E[EF5_div|固定排序]=0.167，E[EF5_div|随机排序]=0.395\n\n5. EF5_div：1.6 95% CI [0.3, 2.1]（hits×scaffolds/10，启发式评分，非推断统计量；Fieller 不适用）\n   标准 EF5 对照：9.6（若与 EF5_div 方向不一致，EF5_div 不得单独承担决策）\n   结构性上限：ceiling=min(1,10/n_pos)=1.0；归一化效率=0.35（跨池比较必须用归一化值）\n   命中率：点估计=0.35，划分极差=[0.0, 1.0]；区间=未报告（ci_usable=false：区间覆盖率低于名义 0.95，见补充材料）\n   ceiling 机制检验（同池收窄 TopN；点估计，ceiling 见括号）：Top10: 1.0（上限 1.0）；Top8: 1.0（上限 1.0）；Top5: 0.625（上限 0.625）；Top3: 0.425（上限 0.375）\n   反向检验（固定 TopN、收窄 n_pos；效率=观测/ceiling）：k=3/TopN=10 池内阳性=3 → 1.0（效率 1.0）；k=3/TopN=5 池内阳性=3 → 1.0（效率 1.0）；k=4/TopN=10 池内阳性=4 → 1.0（效率 1.0）；k=4/TopN=5 池内阳性=4 → 1.0（效率 1.0）；k=5/TopN=10 池内阳性=5 → 1.0（效率 1.0）；k=5/TopN=5 池内阳性=5 → 1.0（效率 1.0） ⇒ HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT\n   Holdout 盲测：平均百分位=0.8713（区间 未报告（ci_usable=false：区间覆盖率低于名义 0.95，见补充材料））；Top10 命中率=0.35（区间 未报告（ci_usable=false：区间覆盖率低于名义 0.95，见补充材料）），Top5=0.25，主导骨架 Top10=0.7 vs 非主导骨架 Top10=0.0\n   自匹配处理：EXCLUDED_IN_REFERENCE_SCORING；旧口径 Top10 命中率=0.325（伪影升幅 -0.025）\n   证据等级=RETROSPECTIVE_WITH_HOLDOUT；证据范围=DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE（描述性内部划分，不是前瞻性验证）\n   DUD-E 盲测（PPARG/DPP4，未参与调参）——定位：**外部基准的偏差结构演示，不是 TCM 的外部验证**（decoy 刻意拓扑不相似，与 TCM 的库内负样本不同）：pparg=IN_SAMPLE_ENRICHMENT_NOT_REPRODUCED_UNDER_HOLDOUT；dpp4=IN_SAMPLE_ENRICHMENT_NOT_REPRODUCED_UNDER_HOLDOUT\n   TCM 版『DUD-E 式 pool』对照：样本内 hits@10=8/10、holdout=1.0（原生池 4/10、holdout 0.35）→ INFLATION_WEAKER_IN_TCM_SPACE\n5b. 检验功效：n_pos=8 时 π=0.30 的功效=0.617，可检出的最小 π=0.39 → 不显著的解读必须区分「不存在」与「未检出」。\n6. p_bootstrap_lower_ge_1（N≈8）：optimistic=0.0，pessimistic=0.0\n   定义：在固定分析管道与情景参数下，EF5_div 的 bootstrap 下界跨过 1 的重采样频率。**该量不是「至少 1 个命中」的频率概率**，也不覆盖分析选择不确定性。optimistic 是上界，pessimistic 是下界。\n\n7. 概率化决策：\n   双情景区间：P ∈ [0.0, 0.0]（pessimistic–optimistic）\n   · 80% 风险偏好：NO_BUY\n   · 50% 风险偏好：NO_BUY（两种极端情景都 <0.5）\n\n边界声明：cohesion 只度量阳性同质性，不等于完整「可筛性」；完整评估还需口袋可区分性、库覆盖度与计算资源。",
+ "text_policy": {
+  "ci_numbers_in_text": false,
+  "rule": "ci_usable=false → 正文只报点估计与划分极差；任何命中率区间数字进 diagnostics，不进正文",
+  "leaked_ci_strings": [
+   "1.0"
+  ],
+  "check_passed": false
+ },
+ "p_optimistic": 0.0,
+ "p_pessimistic": 0.0,
+ "epistemic_status": "NOT_A_PROBABILITY_OF_HIT",
+ "standard_ef5": 9.6,
+ "effect_size": {
+  "observed_top10_hit_rate": 0.4,
+  "observed_hits10": 4,
+  "null_perm_p50_hits": 0.0,
+  "null_perm_p95_hits": 2.0,
+  "delta_vs_null_p50": 1.6,
+  "ratio_vs_null_p95": 2.0,
+  "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+ },
+ "null_expectation": {
+  "expected_hits_top10": 0.417,
+  "expected_scaffolds_top10_random_ranking": 9.486,
+  "expected_ef5_div_fixed_ranking": 0.167,
+  "expected_ef5_div_random_ranking": 0.395,
+  "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+ },
+ "degenerate_scaffolds": [
+  "C(=C\\c1ccccc1)/c1ccccc1",
+  "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+ ],
+ "granularity_sensitivity": {
+  "rows": {
+   "murcko": {
+    "observed_scaffolds10": 4,
+    "n_positive_scaffolds": 5,
+    "p_perm": 0.002,
+    "p_scaf": 0.2226,
+    "degenerate": [
+     "C(=C\\c1ccccc1)/c1ccccc1",
+     "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+    ],
+    "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+   },
+   "ring_system": {
+    "observed_scaffolds10": 1,
+    "n_positive_scaffolds": 1,
+    "p_perm": 0.002,
+    "p_scaf": 0.0033,
+    "degenerate": [],
+    "verdict": "SELF_ENRICHMENT_ABOVE_SCAFFOLD_NULL"
+   },
+   "generic_murcko": {
+    "observed_scaffolds10": 3,
+    "n_positive_scaffolds": 5,
+    "p_perm": 0.002,
+    "p_scaf": 0.1096,
+    "degenerate": [
+     "C1CCC(CCC2CCCCC2)CC1"
+    ],
+    "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+   }
+  },
+  "consistent": false,
+  "granularity_dependent": true,
+  "flag": "SCAFFOLD_GRANULARITY_DEPENDENT"
+ },
+ "holdout": {
+  "design": {
+   "k_holdout": 2,
+   "repeats": 20,
+   "topn": 10,
+   "n_evaluations": 40
+  },
+  "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+  "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+  "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+  "self_match_note": "参考分子在池内按『对同类其它参考的 max 相似度』计分，不再以 Tanimoto(x,x)=1.0 参与排序；旧口径见 legacy_self_match（仅供复现历史数字与量化伪影）。",
+  "legacy_self_match": {
+   "top10_hit_rate": 0.325,
+   "mean_percentile": 0.8551,
+   "inflation_of_hit_rate": -0.025,
+   "note": "旧口径下 n_pos-k 个参考阳性被钉在 1.0 分，占满前面的槽位；TopN 恰好等于 n_pos 时命中率恒为 1.000、低于该值恒为 0.000，与 ceiling 无关。"
+  },
+  "mean_percentile": 0.8713,
+  "ci95_block_bootstrap": [
+   0.8401,
+   0.9008
+  ],
+  "ci95_naive_percentile": [
+   0.6492,
+   0.9948
+  ],
+  "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+  "top10_hit_rate": 0.35,
+  "top5_hit_rate": 0.25,
+  "cluster_robust_ci": {
+   "method": "cluster_robust_wilson",
+   "rho": 0.554,
+   "design_effect": 1.554,
+   "n_eff": 25.74,
+   "point": 0.35,
+   "ci95": [
+    0.1965,
+    0.5425
+   ]
+  },
+  "top10_block_range": [
+   0.0,
+   1.0
+  ],
+  "hitrate_coverage": {
+   "simulator": "iid Binomial（rho=0）",
+   "n_sim": 1000,
+   "population_mean": 0.35,
+   "coverage_block": 0.943,
+   "coverage_naive": 1.0,
+   "coverage_cluster_robust": 0.954,
+   "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+  },
+  "ci_usable": false,
+  "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+  "holdout_ceiling": 1.0,
+  "top10_efficiency_vs_ceiling": 0.35,
+  "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+  "top10_hit_rate_ci95_block": [
+   0.225,
+   0.475
+  ],
+  "top5_hit_rate_ci95_block": [
+   0.125,
+   0.4
+  ],
+  "dominant_scaffold": {
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "n_pos": 4,
+   "fraction": 0.5
+  },
+  "partition_composition": {
+   "n_partitions": 20,
+   "k_per_partition": 2,
+   "counts_by_dominant_members": {
+    "0": 4,
+    "1": 12,
+    "2": 4
+   },
+   "all_dominant": 4,
+   "mixed": 12,
+   "none_dominant": 4,
+   "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+  },
+  "coverage_simulation": {
+   "population_mean": 0.8713,
+   "n_sim": 1000,
+   "n_boot_per_sim": 400,
+   "coverage_block": 0.918,
+   "coverage_naive": 1.0,
+   "mean_width_block": 0.072,
+   "mean_width_naive": 0.3405,
+   "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+  },
+  "by_scaffold": {
+   "dominant": {
+    "n": 20,
+    "top10_hit_rate": 0.7,
+    "top5_hit_rate": 0.5,
+    "mean_percentile": 0.9704
+   },
+   "non_dominant": {
+    "n": 20,
+    "top10_hit_rate": 0.0,
+    "top5_hit_rate": 0.0,
+    "mean_percentile": 0.7722
+   }
+  },
+  "evaluations": [
+   {
+    "mol": "egcg",
+    "percentile": 0.6492,
+    "top10": false,
+    "top5": false,
+    "rank": 67,
+    "rank_legacy_self_match": 67,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "luteolin",
+    "percentile": 0.9843,
+    "top10": true,
+    "top5": true,
+    "rank": 3,
+    "rank_legacy_self_match": 7,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7539,
+    "top10": false,
+    "top5": false,
+    "rank": 47,
+    "rank_legacy_self_match": 49,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "kaempferol",
+    "percentile": 0.9895,
+    "top10": true,
+    "top5": true,
+    "rank": 2,
+    "rank_legacy_self_match": 8,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "apigenin",
+    "percentile": 0.9738,
+    "top10": true,
+    "top5": false,
+    "rank": 5,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7539,
+    "top10": false,
+    "top5": false,
+    "rank": 47,
+    "rank_legacy_self_match": 49,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7539,
+    "top10": false,
+    "top5": false,
+    "rank": 47,
+    "rank_legacy_self_match": 49,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9843,
+    "top10": true,
+    "top5": true,
+    "rank": 3,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "kaempferol",
+    "percentile": 0.9895,
+    "top10": true,
+    "top5": true,
+    "rank": 2,
+    "rank_legacy_self_match": 8,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "resveratrol",
+    "percentile": 0.7592,
+    "top10": false,
+    "top5": false,
+    "rank": 46,
+    "rank_legacy_self_match": 47,
+    "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "egcg",
+    "percentile": 0.6492,
+    "top10": false,
+    "top5": false,
+    "rank": 67,
+    "rank_legacy_self_match": 67,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9948,
+    "top10": true,
+    "top5": true,
+    "rank": 1,
+    "rank_legacy_self_match": 7,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7539,
+    "top10": false,
+    "top5": false,
+    "rank": 47,
+    "rank_legacy_self_match": 49,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "apigenin",
+    "percentile": 0.9738,
+    "top10": true,
+    "top5": false,
+    "rank": 5,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9843,
+    "top10": true,
+    "top5": true,
+    "rank": 3,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "luteolin",
+    "percentile": 0.9791,
+    "top10": true,
+    "top5": true,
+    "rank": 4,
+    "rank_legacy_self_match": 10,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "egcg",
+    "percentile": 0.6492,
+    "top10": false,
+    "top5": false,
+    "rank": 67,
+    "rank_legacy_self_match": 67,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "luteolin",
+    "percentile": 0.9843,
+    "top10": true,
+    "top5": true,
+    "rank": 3,
+    "rank_legacy_self_match": 7,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "luteolin",
+    "percentile": 0.9319,
+    "top10": false,
+    "top5": false,
+    "rank": 13,
+    "rank_legacy_self_match": 17,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "apigenin",
+    "percentile": 0.9267,
+    "top10": false,
+    "top5": false,
+    "rank": 14,
+    "rank_legacy_self_match": 18,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "kaempferol",
+    "percentile": 0.9424,
+    "top10": false,
+    "top5": false,
+    "rank": 11,
+    "rank_legacy_self_match": 15,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9476,
+    "top10": false,
+    "top5": false,
+    "rank": 10,
+    "rank_legacy_self_match": 14,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "resveratrol",
+    "percentile": 0.7696,
+    "top10": false,
+    "top5": false,
+    "rank": 44,
+    "rank_legacy_self_match": 46,
+    "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "genistein",
+    "percentile": 0.9267,
+    "top10": false,
+    "top5": false,
+    "rank": 14,
+    "rank_legacy_self_match": 16,
+    "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7958,
+    "top10": false,
+    "top5": false,
+    "rank": 39,
+    "rank_legacy_self_match": 40,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "egcg",
+    "percentile": 0.6702,
+    "top10": false,
+    "top5": false,
+    "rank": 63,
+    "rank_legacy_self_match": 63,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "egcg",
+    "percentile": 0.6492,
+    "top10": false,
+    "top5": false,
+    "rank": 67,
+    "rank_legacy_self_match": 67,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9948,
+    "top10": true,
+    "top5": true,
+    "rank": 1,
+    "rank_legacy_self_match": 7,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "genistein",
+    "percentile": 0.9215,
+    "top10": false,
+    "top5": false,
+    "rank": 15,
+    "rank_legacy_self_match": 18,
+    "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "apigenin",
+    "percentile": 0.9738,
+    "top10": true,
+    "top5": false,
+    "rank": 5,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "quercetin",
+    "percentile": 0.9476,
+    "top10": false,
+    "top5": false,
+    "rank": 10,
+    "rank_legacy_self_match": 14,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "kaempferol",
+    "percentile": 0.9424,
+    "top10": false,
+    "top5": false,
+    "rank": 11,
+    "rank_legacy_self_match": 15,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "genistein",
+    "percentile": 0.9267,
+    "top10": false,
+    "top5": false,
+    "rank": 14,
+    "rank_legacy_self_match": 16,
+    "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "resveratrol",
+    "percentile": 0.7696,
+    "top10": false,
+    "top5": false,
+    "rank": 44,
+    "rank_legacy_self_match": 46,
+    "scaffold": "C(=C\\c1ccccc1)/c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "egcg",
+    "percentile": 0.6702,
+    "top10": false,
+    "top5": false,
+    "rank": 63,
+    "rank_legacy_self_match": 63,
+    "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "emodin",
+    "percentile": 0.7958,
+    "top10": false,
+    "top5": false,
+    "rank": 39,
+    "rank_legacy_self_match": 40,
+    "scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "kaempferol",
+    "percentile": 0.9895,
+    "top10": true,
+    "top5": true,
+    "rank": 2,
+    "rank_legacy_self_match": 8,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "genistein",
+    "percentile": 0.9058,
+    "top10": false,
+    "top5": false,
+    "rank": 18,
+    "rank_legacy_self_match": 21,
+    "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+    "is_dominant_scaffold": false
+   },
+   {
+    "mol": "luteolin",
+    "percentile": 0.9738,
+    "top10": true,
+    "top5": false,
+    "rank": 5,
+    "rank_legacy_self_match": 9,
+    "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "is_dominant_scaffold": true
+   },
+   {
+    "mol": "genistein",
+    "percentile": 0.9215,
+    "top10": false,
+    "top5": false,
+    "rank": 15,
+    "rank_legacy_self_match": 18,
+    "scaffold": "O=c1c(-c2ccccc2)coc2ccccc12",
+    "is_dominant_scaffold": false
+   }
+  ]
+ },
+ "blind_test_dude": {
+  "pparg": {
+   "granularity": "murcko",
+   "n_pool": 192,
+   "n_pos": 25,
+   "observed_ef5_div": 9.0,
+   "observed_hits10": 10,
+   "observed_scaffolds10": 9,
+   "standard_ef5": 7.68,
+   "loo_mean_percentile": 0.8873,
+   "null_permutation": {
+    "p50": 0.9,
+    "p95": 2.7,
+    "p99": 3.6,
+    "max_simulated": 4.5,
+    "p_empirical": 0.0005,
+    "k": 2000
+   },
+   "null_scaffold_matched": {
+    "p50": 0.0,
+    "p95": 0.0,
+    "p_empirical": 0.001,
+    "k": 1000,
+    "n_nonact_per_scaffold": {
+     "c1ccc(-c2noc3cc(OCCCOc4cccc5[nH]ccc45)ccc23)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "N=C(c1ccccc1)c1ccc2c(c1)CCCN2CCOc1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2nc(CCOc3cccc(C[C@@H]4CCCNC4)c3)co2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1cc2c(cc1OCCc1coc(C3CCCCC3)n1)CCC2": {
+      "n_pos": 2,
+      "n_nonact": 0
+     },
+     "O=c1[nH]c2ccc(OCc3ccccc3)cc2o1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(OCCC2c3ccccc3Oc3ccccc32)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(NCc1ccccc1)c1ccc(C2CCCCC2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1csc(-c2nc(CCOc3ccc(CC4COCOC4)cc3)co2)c1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C1NC=C[C@@H](c2ccc(OCCCOc3cccc4[nH]c5ccccc5c34)cc2)N1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=S(=O)(/N=C/c1cc2ccccc2n1Cc1ccccc1)c1cccs1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2ccc(-c3nc(CCOc4cccc5sccc45)co3)cc2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CN(c2ncccn2)CC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "[NH2+]=C1C=C(c2ccccc2)c2ccc(OCC[NH+]3CCOCC3)cc21": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(CCCc2ccc(OCCc3ccccc3)cc2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2nc(CCOc3ccc(CCN4CCOCC4)cc3)co2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2nc(CCNc3ccc(CCn4cccc4)cc3)co2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=S(=O)(/C=C/c1ccccc1)Oc1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CNCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2noc3cc(OCCCOc4ccc5[nH]ccc5c4)ccc23)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2nc(CCOc3ccc4c(c3)CCC4)cs2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1coc(-c2nc(CCOc3ccc4c(c3)CCC4)co2)c1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1cc(-c2nc3c(s2)CCCC3)ccc1OCCCOc1ccc2c(c1)CCC2": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(CCOc2ccc(OCCc3coc(-c4ccccc4)n3)cc2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(NCc1cccc(OCc2coc(-c3ccccc3)n2)c1)Oc1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     }
+    },
+    "degenerate_scaffolds": [
+     "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CN(c2ncccn2)CC1",
+     "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CNCC1",
+     "N=C(c1ccccc1)c1ccc2c(c1)CCCN2CCOc1ccccc1",
+     "O=C(NCc1cccc(OCc2coc(-c3ccccc3)n2)c1)Oc1ccccc1",
+     "O=C(NCc1ccccc1)c1ccc(C2CCCCC2)cc1",
+     "O=C1NC=C[C@@H](c2ccc(OCCCOc3cccc4[nH]c5ccccc5c34)cc2)N1",
+     "O=S(=O)(/C=C/c1ccccc1)Oc1ccccc1",
+     "O=S(=O)(/N=C/c1cc2ccccc2n1Cc1ccccc1)c1cccs1",
+     "O=c1[nH]c2ccc(OCc3ccccc3)cc2o1",
+     "[NH2+]=C1C=C(c2ccccc2)c2ccc(OCC[NH+]3CCOCC3)cc21",
+     "c1cc(-c2nc3c(s2)CCCC3)ccc1OCCCOc1ccc2c(c1)CCC2",
+     "c1cc2c(cc1OCCc1coc(C3CCCCC3)n1)CCC2",
+     "c1ccc(-c2ccc(-c3nc(CCOc4cccc5sccc45)co3)cc2)cc1",
+     "c1ccc(-c2nc(CCNc3ccc(CCn4cccc4)cc3)co2)cc1",
+     "c1ccc(-c2nc(CCOc3ccc(CCN4CCOCC4)cc3)co2)cc1",
+     "c1ccc(-c2nc(CCOc3ccc4c(c3)CCC4)cs2)cc1",
+     "c1ccc(-c2nc(CCOc3cccc(C[C@@H]4CCCNC4)c3)co2)cc1",
+     "c1ccc(-c2noc3cc(OCCCOc4ccc5[nH]ccc5c4)ccc23)cc1",
+     "c1ccc(-c2noc3cc(OCCCOc4cccc5[nH]ccc45)ccc23)cc1",
+     "c1ccc(CCCc2ccc(OCCc3ccccc3)cc2)cc1",
+     "c1ccc(CCOc2ccc(OCCc3coc(-c4ccccc4)n3)cc2)cc1",
+     "c1ccc(OCCC2c3ccccc3Oc3ccccc32)cc1",
+     "c1coc(-c2nc(CCOc3ccc4c(c3)CCC4)co2)c1",
+     "c1csc(-c2nc(CCOc3ccc(CC4COCOC4)cc3)co2)c1"
+    ],
+    "degenerate_min_nonact": 2,
+    "degenerate_active_fraction": 1.0,
+    "structurally_zero": true,
+    "max_simulated": 0.0
+   },
+   "effect_size": {
+    "observed_top10_hit_rate": 1.0,
+    "observed_hits10": 10,
+    "null_perm_p50_hits": 1.0,
+    "null_perm_p95_hits": 3.0,
+    "delta_vs_null_p50": 8.1,
+    "ratio_vs_null_p95": 3.33,
+    "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+   },
+   "null_expectation": {
+    "expected_hits_top10": 1.302,
+    "expected_scaffolds_top10_random_ranking": 9.973,
+    "expected_ef5_div_fixed_ranking": 1.172,
+    "expected_ef5_div_random_ranking": 1.299,
+    "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+   },
+   "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE",
+   "verdict_text": "Top10 全部由阳性占据，而伪命中只能从非阳性抽取 → 骨架零分布恒为 0，p 值不可解释。该场景应改用标签置换 + holdout，不使用骨架归因。",
+   "granularity_sensitivity": {
+    "rows": {
+     "murcko": {
+      "observed_scaffolds10": 9,
+      "n_positive_scaffolds": 24,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [
+       "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CN(c2ncccn2)CC1",
+       "C1=C(Cc2cccc(OCCc3coc(-c4ccccc4)n3)c2)CNCC1",
+       "N=C(c1ccccc1)c1ccc2c(c1)CCCN2CCOc1ccccc1",
+       "O=C(NCc1cccc(OCc2coc(-c3ccccc3)n2)c1)Oc1ccccc1",
+       "O=C(NCc1ccccc1)c1ccc(C2CCCCC2)cc1",
+       "O=C1NC=C[C@@H](c2ccc(OCCCOc3cccc4[nH]c5ccccc5c34)cc2)N1",
+       "O=S(=O)(/C=C/c1ccccc1)Oc1ccccc1",
+       "O=S(=O)(/N=C/c1cc2ccccc2n1Cc1ccccc1)c1cccs1",
+       "O=c1[nH]c2ccc(OCc3ccccc3)cc2o1",
+       "[NH2+]=C1C=C(c2ccccc2)c2ccc(OCC[NH+]3CCOCC3)cc21",
+       "c1cc(-c2nc3c(s2)CCCC3)ccc1OCCCOc1ccc2c(c1)CCC2",
+       "c1cc2c(cc1OCCc1coc(C3CCCCC3)n1)CCC2",
+       "c1ccc(-c2ccc(-c3nc(CCOc4cccc5sccc45)co3)cc2)cc1",
+       "c1ccc(-c2nc(CCNc3ccc(CCn4cccc4)cc3)co2)cc1",
+       "c1ccc(-c2nc(CCOc3ccc(CCN4CCOCC4)cc3)co2)cc1",
+       "c1ccc(-c2nc(CCOc3ccc4c(c3)CCC4)cs2)cc1",
+       "c1ccc(-c2nc(CCOc3cccc(C[C@@H]4CCCNC4)c3)co2)cc1",
+       "c1ccc(-c2noc3cc(OCCCOc4ccc5[nH]ccc5c4)ccc23)cc1",
+       "c1ccc(-c2noc3cc(OCCCOc4cccc5[nH]ccc45)ccc23)cc1",
+       "c1ccc(CCCc2ccc(OCCc3ccccc3)cc2)cc1",
+       "c1ccc(CCOc2ccc(OCCc3coc(-c4ccccc4)n3)cc2)cc1",
+       "c1ccc(OCCC2c3ccccc3Oc3ccccc32)cc1",
+       "c1coc(-c2nc(CCOc3ccc4c(c3)CCC4)co2)c1",
+       "c1csc(-c2nc(CCOc3ccc(CC4COCOC4)cc3)co2)c1"
+      ],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     },
+     "ring_system": {
+      "observed_scaffolds10": 1,
+      "n_positive_scaffolds": 1,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     },
+     "generic_murcko": {
+      "observed_scaffolds10": 8,
+      "n_positive_scaffolds": 22,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [
+       "C(CC1CCC2CCCC2C1)CC1CCC(C2CCCC2)C1",
+       "C(CCC1CCC(C2CC3CCCCC3C2)CC1)CCC1CCC2CCCC2C1",
+       "C(CCC1CCC2C(CCC2C2CCCCC2)C1)CCC1CCCC2CCCC12",
+       "C(CCC1CCC2CCCC2C1)CCC1CCC2C(CCC2C2CCCCC2)C1",
+       "C1CCC(C2CCC(C3CCC(CCCC4CCCC5CCCC45)C3)CC2)CC1",
+       "C1CCC(C2CCC(CCCC3CCC(CCC4CCCC4)CC3)C2)CC1",
+       "C1CCC(C2CCC(CCCC3CCC4CCCC4C3)C2)CC1",
+       "C1CCC(C2CCC(CCCC3CCCC(CC4CCCC(C5CCCCC5)C4)C3)C2)CC1",
+       "C1CCC(CC2CCC(CCCC3CCC(C4CCCC4)C3)CC2)CC1",
+       "C1CCC(CC2CCCC(CCCC3CCC(C4CCCCC4)C3)C2)CC1",
+       "C1CCC(CCC2CCC(CCCC3CCC(C4CCCCC4)C3)CC2)CC1",
+       "C1CCC(CCCC2C3CCCCC3CC3CCCCC32)CC1",
+       "C1CCC(CCCC2CCC(CCCC3CCC(C4CCCCC4)C3)CC2)CC1",
+       "C1CCC(CCCC2CCC(CCCC3CCCCC3)CC2)CC1",
+       "CC(C)(CC1CCCCC1)CCC1CCCCC1",
+       "CC(C)(CCC1CC2CCCCC2C1CC1CCCCC1)C1CCCC1",
+       "CC(C1CCCCC1)C1CCC2C(CCCC3CCCCC3)CCCC2C1",
+       "CC(CCC1CCCC(CCC2CCC(C3CCCCC3)C2)C1)CC1CCCCC1",
+       "CC(CCC1CCCCC1)C1CCC(C2CCCCC2)CC1",
+       "CC1CC(C2CCCCC2)C2CCC(CCCC3CCCCC3)CC21",
+       "CC1CC2CCC(CCC3CCCCC3)CC2C1",
+       "CC1CCCC(C2CCC(CCCCCC3CCCC4CC5CCCCC5C34)CC2)C1"
+      ],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     }
+    },
+    "consistent": true,
+    "granularity_dependent": false,
+    "flag": null
+   },
+   "holdout": {
+    "design": {
+     "k_holdout": 2,
+     "repeats": 20,
+     "topn": 10,
+     "n_evaluations": 40
+    },
+    "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+    "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+    "mean_percentile": 0.8429,
+    "ci95_block_bootstrap": [
+     0.7973,
+     0.8822
+    ],
+    "ci95_naive_percentile": [
+     0.3351,
+     0.9843
+    ],
+    "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+    "top10_hit_rate": 0.05,
+    "top5_hit_rate": 0.05,
+    "cluster_robust_ci": {
+     "method": "cluster_robust_wilson",
+     "rho": 0.053,
+     "design_effect": 1.053,
+     "n_eff": 38.0,
+     "point": 0.05,
+     "ci95": [
+      0.0134,
+      0.1692
+     ]
+    },
+    "top10_block_range": [
+     0.0,
+     0.5
+    ],
+    "hitrate_coverage": {
+     "simulator": "iid Binomial（rho=0）",
+     "n_sim": 1000,
+     "population_mean": 0.05,
+     "coverage_block": 0.854,
+     "coverage_naive": 0.914,
+     "coverage_cluster_robust": 0.961,
+     "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+    },
+    "ci_usable": false,
+    "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+    "holdout_ceiling": 0.4,
+    "top10_efficiency_vs_ceiling": 0.125,
+    "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+    "top10_hit_rate_ci95_block": [
+     0.0,
+     0.125
+    ],
+    "top5_hit_rate_ci95_block": [
+     0.0,
+     0.125
+    ],
+    "dominant_scaffold": {
+     "scaffold": "c1cc2c(cc1OCCc1coc(C3CCCCC3)n1)CCC2",
+     "n_pos": 2,
+     "fraction": 0.08
+    },
+    "partition_composition": {
+     "n_partitions": 20,
+     "k_per_partition": 2,
+     "counts_by_dominant_members": {
+      "0": 17,
+      "1": 3,
+      "2": 0
+     },
+     "all_dominant": 0,
+     "mixed": 3,
+     "none_dominant": 17,
+     "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+    },
+    "coverage_simulation": {
+     "population_mean": 0.8429,
+     "n_sim": 1000,
+     "n_boot_per_sim": 400,
+     "coverage_block": 0.918,
+     "coverage_naive": 0.909,
+     "mean_width_block": 0.082,
+     "mean_width_naive": 0.5192,
+     "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+    },
+    "by_scaffold": {
+     "dominant": {
+      "n": 3,
+      "top10_hit_rate": 0.667,
+      "top5_hit_rate": 0.667,
+      "mean_percentile": 0.9651
+     },
+     "non_dominant": {
+      "n": 37,
+      "top10_hit_rate": 0.0,
+      "top5_hit_rate": 0.0,
+      "mean_percentile": 0.833
+     }
+    }
+   },
+   "contract": {
+    "label": "IN_SAMPLE_ENRICHMENT_NOT_REPRODUCED_UNDER_HOLDOUT",
+    "basis": "holdout Top10 命中率 0.050 < 0.15：把阳性留出后无法复现样本内 Top10 富集",
+    "in_sample_hits10": 10,
+    "holdout_top10_hit_rate": 0.05,
+    "holdout_non_dominant_top10": 0.0,
+    "scaffold_null_unusable": true,
+    "frozen_rules": {
+     "null_p_lt": 0.05,
+     "holdout_top10_ge": 0.15,
+     "p_scaf_le": 0.05,
+     "granularity_must_be_consistent": true,
+     "holdout_non_dominant_top10_gt": 0.0
+    }
+   },
+   "pool_construction": {
+    "actives": "DUD-E actives_final（实验确认活性）",
+    "decoys": "DUD-E decoys_final（**刻意选择与 active 拓扑不相似**、物性匹配）",
+    "decoy_selection_rule": "TOPOLOGICALLY_DISSIMILAR_PROPERTY_MATCHED",
+    "contrast_with_tcm": "TCM 的负样本是库内剩余分子，与阳性共享天然产物化学空间；两者 pool 构造不同，holdout 数字不可直接比较。"
+   },
+   "external_validity_scope": "DEMONSTRATES_REVIEW_BIAS_NOT_TCM_VALIDATION",
+   "data_source": {
+    "actives_file": "C:\\casf_run\\dude\\pparg_actives.sdf",
+    "decoys_file": "C:\\casf_run\\dude\\pparg_decoys.sdf",
+    "example_smiles": {
+     "NEG_0000": "CC(C)OP(=O)(OC(C)C)[C@H](Nc1ccc(C(=O)[O-])cc1)c1ccccc1",
+     "NEG_0001": "C=CCOc1cccc(C(=O)C2=C([O-])C(=O)N(CC=C)[C@H]2c2ccc(N(CC)CC)cc2)c1",
+     "NEG_0002": "C[C@H](Sc1nnc(C2CC2)n1Cc1ccco1)C(=O)Nc1ccc([N+](=O)[O-])cc1"
+    },
+    "n_actives_available": 723,
+    "n_decoys_available": 25790,
+    "n_pos_used": 25,
+    "n_pool": 192,
+    "seed": 4242,
+    "note": "DUD-E 属于跨系列药化库，与 TCM 天然产物同系列库形成对照。"
+   }
+  },
+  "dpp4": {
+   "granularity": "murcko",
+   "n_pool": 192,
+   "n_pos": 25,
+   "observed_ef5_div": 9.0,
+   "observed_hits10": 10,
+   "observed_scaffolds10": 9,
+   "standard_ef5": 7.68,
+   "loo_mean_percentile": 0.9099,
+   "null_permutation": {
+    "p50": 0.9,
+    "p95": 2.7,
+    "p99": 3.6,
+    "max_simulated": 5.4,
+    "p_empirical": 0.0005,
+    "k": 2000
+   },
+   "null_scaffold_matched": {
+    "p50": 0.0,
+    "p95": 0.0,
+    "p_empirical": 0.001,
+    "k": 1000,
+    "n_nonact_per_scaffold": {
+     "O=C(CCc1ccc(-c2ccc(=O)[nH]c2)cc1)N1CCSC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C([C@@H]1C[C@H]([NH+]2CCN(Cc3ccccc3)CC2)CN1)N1CCSC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CC1CCCCCC1)N1CC[C@@H]2C[C@@H]21": {
+      "n_pos": 2,
+      "n_nonact": 0
+     },
+     "O=C([C@@H]1C[C@H](N2CCN(c3ncccn3)CC2)C[NH2+]1)N1CCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C([C@H]1CCN(Cc2ccc(-c3ccn[nH]3)cc2)C1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCCc1ccccc1)N1CCn2cnnc2C1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCc1ccc(-c2ccncc2)cc1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCC(=O)N1CCc2ccccc2C1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCc1ccc(-c2cccc(-c3nnn[n-]3)c2)cc1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(c1cn2c(-c3ccccc3)ccnc2n1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(C[C@H]1CCc2ncsc2C1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCCc1ccccc1)N1CCc2conc2C1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(C[NH2+]Cc1ccccn1)c1cn2c(-c3ccccc3)ccnc2n1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C([C@@H]1C[C@@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc([C@H]2CCN(c3cc(-c4ccsc4)ncn3)C2)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(NC[C@@H]1CCCN1C(=O)CCCc1ccccc1)c1cccnc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(NCCc1c[nH]c[nH+]1)c1cn2c(-c3ccccc3)ccnc2n1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=c1cc(N2CCCCC2)n(Cc2ccccc2)c(=O)[nH]1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C([C@@H]1C[C@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(NCc1cccs1)c1cn2c(-c3ccccc3)ccnc2n1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(c1nnc(C2CCCCC2)o1)[C@@H]1CCCN1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "c1ccc(-c2ccnc3ncnn23)cc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C(CCc1nc(-c2ccccc2)no1)N1CCCC1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     },
+     "O=C1c2ccccc2C(=O)c2c1nc(N1CCCCC1)n2Cc1ccccc1": {
+      "n_pos": 1,
+      "n_nonact": 0
+     }
+    },
+    "degenerate_scaffolds": [
+     "O=C(CC1CCCCCC1)N1CC[C@@H]2C[C@@H]21",
+     "O=C(CCC(=O)N1CCc2ccccc2C1)N1CCCC1",
+     "O=C(CCCc1ccccc1)N1CCc2conc2C1",
+     "O=C(CCCc1ccccc1)N1CCn2cnnc2C1",
+     "O=C(CCc1ccc(-c2ccc(=O)[nH]c2)cc1)N1CCSC1",
+     "O=C(CCc1ccc(-c2cccc(-c3nnn[n-]3)c2)cc1)N1CCCC1",
+     "O=C(CCc1ccc(-c2ccncc2)cc1)N1CCCC1",
+     "O=C(CCc1nc(-c2ccccc2)no1)N1CCCC1",
+     "O=C(C[C@H]1CCc2ncsc2C1)N1CCCC1",
+     "O=C(C[NH2+]Cc1ccccn1)c1cn2c(-c3ccccc3)ccnc2n1",
+     "O=C(NCCc1c[nH]c[nH+]1)c1cn2c(-c3ccccc3)ccnc2n1",
+     "O=C(NC[C@@H]1CCCN1C(=O)CCCc1ccccc1)c1cccnc1",
+     "O=C(NCc1cccs1)c1cn2c(-c3ccccc3)ccnc2n1",
+     "O=C([C@@H]1C[C@@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21",
+     "O=C([C@@H]1C[C@H](N2CCN(c3ncccn3)CC2)C[NH2+]1)N1CCC1",
+     "O=C([C@@H]1C[C@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21",
+     "O=C([C@@H]1C[C@H]([NH+]2CCN(Cc3ccccc3)CC2)CN1)N1CCSC1",
+     "O=C([C@H]1CCN(Cc2ccc(-c3ccn[nH]3)cc2)C1)N1CCCC1",
+     "O=C(c1cn2c(-c3ccccc3)ccnc2n1)N1CCCC1",
+     "O=C(c1nnc(C2CCCCC2)o1)[C@@H]1CCCN1",
+     "O=C1c2ccccc2C(=O)c2c1nc(N1CCCCC1)n2Cc1ccccc1",
+     "O=c1cc(N2CCCCC2)n(Cc2ccccc2)c(=O)[nH]1",
+     "c1ccc(-c2ccnc3ncnn23)cc1",
+     "c1ccc([C@H]2CCN(c3cc(-c4ccsc4)ncn3)C2)cc1"
+    ],
+    "degenerate_min_nonact": 2,
+    "degenerate_active_fraction": 1.0,
+    "structurally_zero": true,
+    "max_simulated": 0.0
+   },
+   "effect_size": {
+    "observed_top10_hit_rate": 1.0,
+    "observed_hits10": 10,
+    "null_perm_p50_hits": 1.0,
+    "null_perm_p95_hits": 3.0,
+    "delta_vs_null_p50": 8.1,
+    "ratio_vs_null_p95": 3.33,
+    "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+   },
+   "null_expectation": {
+    "expected_hits_top10": 1.302,
+    "expected_scaffolds_top10_random_ranking": 9.965,
+    "expected_ef5_div_fixed_ranking": 1.172,
+    "expected_ef5_div_random_ranking": 1.298,
+    "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+   },
+   "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE",
+   "verdict_text": "Top10 全部由阳性占据，而伪命中只能从非阳性抽取 → 骨架零分布恒为 0，p 值不可解释。该场景应改用标签置换 + holdout，不使用骨架归因。",
+   "granularity_sensitivity": {
+    "rows": {
+     "murcko": {
+      "observed_scaffolds10": 9,
+      "n_positive_scaffolds": 24,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [
+       "O=C(CC1CCCCCC1)N1CC[C@@H]2C[C@@H]21",
+       "O=C(CCC(=O)N1CCc2ccccc2C1)N1CCCC1",
+       "O=C(CCCc1ccccc1)N1CCc2conc2C1",
+       "O=C(CCCc1ccccc1)N1CCn2cnnc2C1",
+       "O=C(CCc1ccc(-c2ccc(=O)[nH]c2)cc1)N1CCSC1",
+       "O=C(CCc1ccc(-c2cccc(-c3nnn[n-]3)c2)cc1)N1CCCC1",
+       "O=C(CCc1ccc(-c2ccncc2)cc1)N1CCCC1",
+       "O=C(CCc1nc(-c2ccccc2)no1)N1CCCC1",
+       "O=C(C[C@H]1CCc2ncsc2C1)N1CCCC1",
+       "O=C(C[NH2+]Cc1ccccn1)c1cn2c(-c3ccccc3)ccnc2n1",
+       "O=C(NCCc1c[nH]c[nH+]1)c1cn2c(-c3ccccc3)ccnc2n1",
+       "O=C(NC[C@@H]1CCCN1C(=O)CCCc1ccccc1)c1cccnc1",
+       "O=C(NCc1cccs1)c1cn2c(-c3ccccc3)ccnc2n1",
+       "O=C([C@@H]1C[C@@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21",
+       "O=C([C@@H]1C[C@H](N2CCN(c3ncccn3)CC2)C[NH2+]1)N1CCC1",
+       "O=C([C@@H]1C[C@H](Nc2ccccc2)CN1)N1CC[C@@H]2C[C@@H]21",
+       "O=C([C@@H]1C[C@H]([NH+]2CCN(Cc3ccccc3)CC2)CN1)N1CCSC1",
+       "O=C([C@H]1CCN(Cc2ccc(-c3ccn[nH]3)cc2)C1)N1CCCC1",
+       "O=C(c1cn2c(-c3ccccc3)ccnc2n1)N1CCCC1",
+       "O=C(c1nnc(C2CCCCC2)o1)[C@@H]1CCCN1",
+       "O=C1c2ccccc2C(=O)c2c1nc(N1CCCCC1)n2Cc1ccccc1",
+       "O=c1cc(N2CCCCC2)n(Cc2ccccc2)c(=O)[nH]1",
+       "c1ccc(-c2ccnc3ncnn23)cc1",
+       "c1ccc([C@H]2CCN(c3cc(-c4ccsc4)ncn3)C2)cc1"
+      ],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     },
+     "ring_system": {
+      "observed_scaffolds10": 1,
+      "n_positive_scaffolds": 1,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     },
+     "generic_murcko": {
+      "observed_scaffolds10": 8,
+      "n_positive_scaffolds": 22,
+      "p_perm": 0.002,
+      "p_scaf": 0.0033,
+      "degenerate": [
+       "C1CCC(C2CCC(C3CCCC(C4CCCC4)C3)C2)CC1",
+       "C1CCC(C2CCCC3CCCC32)CC1",
+       "CC(C1CCC(CC2CCCCC2)C1)C1CCC2CC21",
+       "CC(C1CCC1)C1CCC(C2CCC(C3CCCCC3)CC2)C1",
+       "CC(C1CCCC1)C1CC2CCCC(C3CCCCC3)C2C1",
+       "CC(C1CCCC1)C1CCC(C2CCC(CC3CCCCC3)CC2)C1",
+       "CC(C1CCCC1)C1CCC(C2CCCCC2)C1",
+       "CC(C1CCCC1)C1CCC(CC2CCC(C3CCCC3)CC2)C1",
+       "CC(CC1CCC2CCCC2C1)C1CCCC1",
+       "CC(CC1CCCCCC1)C1CCC2CC21",
+       "CC(CCC(C)C1CCC2CCCCC2C1)C1CCCC1",
+       "CC(CCC1CCC(C2CCCC(C3CCCC3)C2)CC1)C1CCCC1",
+       "CC(CCC1CCC(C2CCCCC2)C1)C1CCCC1",
+       "CC(CCC1CCC(C2CCCCC2)CC1)C1CCCC1",
+       "CC(CCC1CCCC1)C1CC2CCCC(C3CCCCC3)C2C1",
+       "CC(CCC1CCCC1C(C)CCCC1CCCCC1)C1CCCCC1",
+       "CC(CCCC1CCCC1)C1CC2CCCC(C3CCCCC3)C2C1",
+       "CC(CCCC1CCCCC1)C1CC2CCCC(C3CCCCC3)C2C1",
+       "CC(CCCC1CCCCC1)C1CCC2CCCC2C1",
+       "CC1C2CCCCC2C(C)C2C1CC(C1CCCCC1)C2CC1CCCCC1",
+       "CC1CC(C)C(CC2CCCCC2)C(C2CCCCC2)C1",
+       "CC1CCC(C2CCC(CCC(C)C3CCCC3)CC2)CC1"
+      ],
+      "verdict": "SCAFFOLD_NULL_STRUCTURALLY_ZERO_UNUSABLE"
+     }
+    },
+    "consistent": true,
+    "granularity_dependent": false,
+    "flag": null
+   },
+   "holdout": {
+    "design": {
+     "k_holdout": 2,
+     "repeats": 20,
+     "topn": 10,
+     "n_evaluations": 40
+    },
+    "evidence_level": "RETROSPECTIVE_WITH_HOLDOUT",
+    "evidence_scope": "DESCRIPTIVE_HOLDOUT_NOT_PROSPECTIVE",
+    "mean_percentile": 0.866,
+    "ci95_block_bootstrap": [
+     0.8334,
+     0.8859
+    ],
+    "ci95_naive_percentile": [
+     0.7936,
+     0.9385
+    ],
+    "ci_note": "block_bootstrap 以重复划分为重采样单位（诚实反映划分相关）；naive 版本把 40 次评估当独立样本，系统性过窄，仅作对照。",
+    "top10_hit_rate": 0.025,
+    "top5_hit_rate": 0.025,
+    "cluster_robust_ci": {
+     "method": "cluster_robust_wilson",
+     "rho": 0.053,
+     "design_effect": 1.053,
+     "n_eff": 38.0,
+     "point": 0.025,
+     "ci95": [
+      0.0043,
+      0.133
+     ]
+    },
+    "top10_block_range": [
+     0.0,
+     0.5
+    ],
+    "hitrate_coverage": {
+     "simulator": "iid Binomial（rho=0）",
+     "n_sim": 1000,
+     "population_mean": 0.025,
+     "coverage_block": 0.606,
+     "coverage_naive": 0.601,
+     "coverage_cluster_robust": 0.921,
+     "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+    },
+    "ci_usable": false,
+    "ci_usable_reason": "块 bootstrap 覆盖率 <0.95（TCM 0.905–0.915、DPP4 0.629），故任何 CI 均不作为命中率的置信声明；主表只报点估计与划分极差，区间放补充材料。",
+    "holdout_ceiling": 0.4,
+    "top10_efficiency_vs_ceiling": 0.062,
+    "ceiling_note": "ceiling = min(1, topn/n_pos)；命中率不能跨 n_pos 直接比较，必须除以 ceiling。n_pos<=topn 时 ceiling=1（不构成约束），n_pos>topn 时 ceiling=topn/n_pos（槽位饱和）。",
+    "top10_hit_rate_ci95_block": [
+     0.0,
+     0.075
+    ],
+    "top5_hit_rate_ci95_block": [
+     0.0,
+     0.075
+    ],
+    "dominant_scaffold": {
+     "scaffold": "O=C(CC1CCCCCC1)N1CC[C@@H]2C[C@@H]21",
+     "n_pos": 2,
+     "fraction": 0.08
+    },
+    "partition_composition": {
+     "n_partitions": 20,
+     "k_per_partition": 2,
+     "counts_by_dominant_members": {
+      "0": 16,
+      "1": 4,
+      "2": 0
+     },
+     "all_dominant": 0,
+     "mixed": 4,
+     "none_dominant": 16,
+     "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+    },
+    "coverage_simulation": {
+     "population_mean": 0.866,
+     "n_sim": 1000,
+     "n_boot_per_sim": 400,
+     "coverage_block": 0.629,
+     "coverage_naive": 0.717,
+     "mean_width_block": 0.0457,
+     "mean_width_naive": 0.2418,
+     "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+    },
+    "by_scaffold": {
+     "dominant": {
+      "n": 4,
+      "top10_hit_rate": 0.25,
+      "top5_hit_rate": 0.25,
+      "mean_percentile": 0.911
+     },
+     "non_dominant": {
+      "n": 36,
+      "top10_hit_rate": 0.0,
+      "top5_hit_rate": 0.0,
+      "mean_percentile": 0.861
+     }
+    }
+   },
+   "contract": {
+    "label": "IN_SAMPLE_ENRICHMENT_NOT_REPRODUCED_UNDER_HOLDOUT",
+    "basis": "holdout Top10 命中率 0.025 < 0.15：把阳性留出后无法复现样本内 Top10 富集",
+    "in_sample_hits10": 10,
+    "holdout_top10_hit_rate": 0.025,
+    "holdout_non_dominant_top10": 0.0,
+    "scaffold_null_unusable": true,
+    "frozen_rules": {
+     "null_p_lt": 0.05,
+     "holdout_top10_ge": 0.15,
+     "p_scaf_le": 0.05,
+     "granularity_must_be_consistent": true,
+     "holdout_non_dominant_top10_gt": 0.0
+    }
+   },
+   "pool_construction": {
+    "actives": "DUD-E actives_final（实验确认活性）",
+    "decoys": "DUD-E decoys_final（**刻意选择与 active 拓扑不相似**、物性匹配）",
+    "decoy_selection_rule": "TOPOLOGICALLY_DISSIMILAR_PROPERTY_MATCHED",
+    "contrast_with_tcm": "TCM 的负样本是库内剩余分子，与阳性共享天然产物化学空间；两者 pool 构造不同，holdout 数字不可直接比较。"
+   },
+   "external_validity_scope": "DEMONSTRATES_REVIEW_BIAS_NOT_TCM_VALIDATION",
+   "data_source": {
+    "actives_file": "C:\\casf_run\\dude\\dpp4_actives.sdf",
+    "decoys_file": "C:\\casf_run\\dude\\dpp4_decoys.sdf",
+    "example_smiles": {
+     "NEG_0000": "Cc1cc(C)cc(N(CC(=O)Nc2cc(C)[nH]n2)C2=[NH+][C@@H]3CS(=O)(=O)C[C@H]3S2)c1",
+     "NEG_0001": "CC1=C([C@@H](C)NC(=O)[C@@H]2CN(C(=O)c3cccnc3Oc3ccccc3)CC23CC[NH2+]CC3)[C@@H](C)N=N1",
+     "NEG_0002": "Cc1c(Nc2ccc(C[NH2+]CC3(N4CCOCC4)CCCCC3)cc2)c(=O)n(-c2ccccc2)n1C"
+    },
+    "n_actives_available": 1079,
+    "n_decoys_available": 41317,
+    "n_pos_used": 25,
+    "n_pool": 192,
+    "seed": 4242,
+    "note": "DUD-E 属于跨系列药化库，与 TCM 天然产物同系列库形成对照。"
+   }
+  }
+ },
+ "blind_test_scope": "DEMONSTRATES_REVIEW_BIAS_NOT_TCM_VALIDATION",
+ "tcm_dude_style_pool": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_pool": 175,
+   "positive_fraction": 0.046,
+   "decoy_max_sim_range": [
+    0.025,
+    0.067
+   ],
+   "in_sample_hits10": 8,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 5.6,
+   "standard_ef5": 17.5,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 1.4,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.625,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9805,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.625,
+     "holdout_hit_rate": 0.625
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.375,
+     "holdout_hit_rate": 0.425
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.717,
+      "efficiency_vs_ceiling": 1.147,
+      "block_range": [
+       0.333,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.675,
+      "efficiency_vs_ceiling": 1.08,
+      "block_range": [
+       0.5,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 8,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 8,
+      "ceiling": 0.625,
+      "hit_rate": 0.64,
+      "efficiency_vs_ceiling": 1.024,
+      "block_range": [
+       0.4,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_pool": 174,
+   "positive_fraction": 0.04,
+   "decoy_max_sim_range": [
+    0.0,
+    0.056
+   ],
+   "in_sample_hits10": 7,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 4.9,
+   "standard_ef5": 17.4,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 1.4,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.775,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9834,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.714,
+     "holdout_hit_rate": 0.775
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.429,
+     "holdout_hit_rate": 0.475
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.817,
+      "efficiency_vs_ceiling": 1.143,
+      "block_range": [
+       0.667,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.688,
+      "efficiency_vs_ceiling": 0.963,
+      "block_range": [
+       0.5,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 7,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 7,
+      "ceiling": 0.714,
+      "hit_rate": 0.74,
+      "efficiency_vs_ceiling": 1.036,
+      "block_range": [
+       0.6,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_pool": 173,
+   "positive_fraction": 0.035,
+   "decoy_max_sim_range": [
+    0.0,
+    0.049
+   ],
+   "in_sample_hits10": 6,
+   "in_sample_scaffolds10": 7,
+   "in_sample_ef5_div": 4.2,
+   "standard_ef5": 17.3,
+   "null_perm_p": 0.0005,
+   "null_perm_p95_hits": 0.7,
+   "holdout_top10": 1.0,
+   "holdout_top5": 0.85,
+   "holdout_non_dominant_top10": 1.0,
+   "holdout_mean_percentile": 0.9881,
+   "native_pool_reference": "见 datasets/null_calibration.json 同名靶点",
+   "holdout_interpretation": "TRIVIAL_CEILING_EFFECT_NOT_RANKING_EVIDENCE",
+   "ceiling": 1.0,
+   "ceiling_mechanism_test": [
+    {
+     "topn": 10,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 8,
+     "ceiling": 1.0,
+     "holdout_hit_rate": 1.0
+    },
+    {
+     "topn": 5,
+     "ceiling": 0.833,
+     "holdout_hit_rate": 0.85
+    },
+    {
+     "topn": 3,
+     "ceiling": 0.5,
+     "holdout_hit_rate": 0.65
+    }
+   ],
+   "ceiling_mechanism_note": "固定池与阳性集、只收窄 TopN：topn<n_pos 时上限降为 topn/n_pos，命中率随之下降。反向检验（固定 topn、收窄 n_pos）见 ceiling_mechanism_test_reverse：若 k≤topn 时回到 1.000，则『1.000 度量槽位容量』得到双向确认；否则头部排序不稳定不可排除。",
+   "ceiling_mechanism_test_reverse": {
+    "design": {
+     "k_values": [
+      3,
+      4,
+      5
+     ],
+     "topn_values": [
+      10,
+      5
+     ],
+     "repeats": 20,
+     "holdout": "leave-one-out",
+     "seed": 2026,
+     "n_decoy": 167,
+     "designs": {
+      "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+      "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+     }
+    },
+    "cells": [
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 3,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 4,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "pool_restricted",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 5,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 3,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.817,
+      "efficiency_vs_ceiling": 0.98,
+      "block_range": [
+       0.667,
+       1.0
+      ],
+      "n_evaluations": 60,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 4,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.825,
+      "efficiency_vs_ceiling": 0.99,
+      "block_range": [
+       0.75,
+       1.0
+      ],
+      "n_evaluations": 80,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 10,
+      "n_pos_present": 6,
+      "ceiling": 1.0,
+      "hit_rate": 1.0,
+      "efficiency_vs_ceiling": 1.0,
+      "block_range": [
+       1.0,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     },
+     {
+      "design": "competitors_retained",
+      "k": 5,
+      "topn": 5,
+      "n_pos_present": 6,
+      "ceiling": 0.833,
+      "hit_rate": 0.84,
+      "efficiency_vs_ceiling": 1.008,
+      "block_range": [
+       0.8,
+       1.0
+      ],
+      "n_evaluations": 100,
+      "interpretation": "CONSISTENT_WITH_CEILING"
+     }
+    ],
+    "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+    "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+   }
+  }
+ },
+ "ceiling_reverse_test": {
+  "design": {
+   "k_values": [
+    3,
+    4,
+    5
+   ],
+   "topn_values": [
+    10,
+    5
+   ],
+   "repeats": 20,
+   "holdout": "leave-one-out",
+   "seed": 2026,
+   "n_decoy": 167,
+   "designs": {
+    "pool_restricted": "池 = k 阳性 + decoy；未抽中阳性移出池（评审原意）",
+    "competitors_retained": "池 = 全部阳性 + decoy；仅 k 个标注阳性，其余作竞争者"
+   }
+  },
+  "cells": [
+   {
+    "design": "pool_restricted",
+    "k": 3,
+    "topn": 10,
+    "n_pos_present": 3,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 60,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "pool_restricted",
+    "k": 3,
+    "topn": 5,
+    "n_pos_present": 3,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 60,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "pool_restricted",
+    "k": 4,
+    "topn": 10,
+    "n_pos_present": 4,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 80,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "pool_restricted",
+    "k": 4,
+    "topn": 5,
+    "n_pos_present": 4,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 80,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "pool_restricted",
+    "k": 5,
+    "topn": 10,
+    "n_pos_present": 5,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 100,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "pool_restricted",
+    "k": 5,
+    "topn": 5,
+    "n_pos_present": 5,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 100,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 3,
+    "topn": 10,
+    "n_pos_present": 8,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 60,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 3,
+    "topn": 5,
+    "n_pos_present": 8,
+    "ceiling": 0.625,
+    "hit_rate": 0.717,
+    "efficiency_vs_ceiling": 1.147,
+    "block_range": [
+     0.333,
+     1.0
+    ],
+    "n_evaluations": 60,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 4,
+    "topn": 10,
+    "n_pos_present": 8,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 80,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 4,
+    "topn": 5,
+    "n_pos_present": 8,
+    "ceiling": 0.625,
+    "hit_rate": 0.675,
+    "efficiency_vs_ceiling": 1.08,
+    "block_range": [
+     0.5,
+     1.0
+    ],
+    "n_evaluations": 80,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 5,
+    "topn": 10,
+    "n_pos_present": 8,
+    "ceiling": 1.0,
+    "hit_rate": 1.0,
+    "efficiency_vs_ceiling": 1.0,
+    "block_range": [
+     1.0,
+     1.0
+    ],
+    "n_evaluations": 100,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   },
+   {
+    "design": "competitors_retained",
+    "k": 5,
+    "topn": 5,
+    "n_pos_present": 8,
+    "ceiling": 0.625,
+    "hit_rate": 0.64,
+    "efficiency_vs_ceiling": 1.024,
+    "block_range": [
+     0.4,
+     1.0
+    ],
+    "n_evaluations": 100,
+    "interpretation": "CONSISTENT_WITH_CEILING"
+   }
+  ],
+  "verdict": "HIT_RATE_IS_SLOT_ARITHMETIC_NO_RANKING_CONTENT",
+  "note": "反向检验：固定 TopN、收窄 n_pos。k≤topn 时设计 A≈1.0 → ceiling 解释成立；设计 B 塌陷 → 塌陷由未标注阳性占据槽位驱动。"
+ },
+ "diagnostics": {
+  "hitrate_coverage": {
+   "simulator": "iid Binomial（rho=0）",
+   "n_sim": 1000,
+   "population_mean": 0.35,
+   "coverage_block": 0.943,
+   "coverage_naive": 1.0,
+   "coverage_cluster_robust": 0.954,
+   "note": "模型内模拟，比较三种区间的相对覆盖表现；不构成对真实命中率的置信声明。"
+  },
+  "cluster_robust_ci": [
+   0.1965,
+   0.5425
+  ],
+  "block_bootstrap_ci": [
+   0.225,
+   0.475
+  ],
+  "note": "这些是区间诊断量，按 text_policy 不进正文；DPP4 覆盖率 0.921 < 名义 0.95，低事件率下任何区间都不是精确置信声明。"
+ },
+ "holdout_coverage_simulation": {
+  "population_mean": 0.8713,
+  "n_sim": 1000,
+  "n_boot_per_sim": 400,
+  "coverage_block": 0.918,
+  "coverage_naive": 1.0,
+  "mean_width_block": 0.072,
+  "mean_width_naive": 0.3405,
+  "note": "块 bootstrap 覆盖率若显著低于 0.95，则不能作为主 CI；该模拟以个体百分位经验分布为总体，检验的是估计量的覆盖性能，不检验靶点层面的真实命中率。"
+ },
+ "partition_composition": {
+  "n_partitions": 20,
+  "k_per_partition": 2,
+  "counts_by_dominant_members": {
+   "0": 4,
+   "1": 12,
+   "2": 4
+  },
+  "all_dominant": 4,
+  "mixed": 12,
+  "none_dominant": 4,
+  "note": "若 all_dominant 或 none_dominant 占比不可忽略，则『块内一高一低负相关』的解释不成立，块 CI 窄化另有原因。"
+ },
+ "power": {
+  "n_pos": 8,
+  "grid": {
+   "0.042": 0.007,
+   "0.100": 0.07,
+   "0.200": 0.322,
+   "0.300": 0.617,
+   "0.400": 0.833
+  },
+  "min_detectable_pi": {
+   "min_pi_at_80pct_power": 0.39,
+   "no_pi_achieves_80pct": false,
+   "critical_hits": 3,
+   "note": "alpha=0.05、N_pool=192、Top10 下，要 80% 功效需 Top10 阳性占比 >= min_pi；None 表示扫描范围内任何 pi 都达不到 80%。"
+  }
+ },
+ "null_calibration": {
+  "granularity": "murcko",
+  "n_pool": 192,
+  "n_pos": 8,
+  "observed_ef5_div": 1.6,
+  "observed_hits10": 4,
+  "observed_scaffolds10": 4,
+  "standard_ef5": 9.6,
+  "loo_mean_percentile": 0.8619,
+  "null_permutation": {
+   "p50": 0.0,
+   "p95": 0.8,
+   "p99": 0.8,
+   "max_simulated": 1.2,
+   "p_empirical": 0.0005,
+   "k": 2000
+  },
+  "null_scaffold_matched": {
+   "p50": 1.2,
+   "p95": 1.6,
+   "p_empirical": 0.1968,
+   "k": 1000,
+   "n_nonact_per_scaffold": {
+    "O=c1cc(-c2ccccc2)oc2ccccc12": {
+     "n_pos": 4,
+     "n_nonact": 6
+    },
+    "C(=C\\c1ccccc1)/c1ccccc1": {
+     "n_pos": 1,
+     "n_nonact": 1
+    },
+    "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1": {
+     "n_pos": 1,
+     "n_nonact": 1
+    },
+    "O=C1c2ccccc2C(=O)c2ccccc21": {
+     "n_pos": 1,
+     "n_nonact": 4
+    },
+    "O=c1c(-c2ccccc2)coc2ccccc12": {
+     "n_pos": 1,
+     "n_nonact": 3
+    }
+   },
+   "degenerate_scaffolds": [
+    "C(=C\\c1ccccc1)/c1ccccc1",
+    "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+   ],
+   "degenerate_min_nonact": 2,
+   "degenerate_active_fraction": 0.25,
+   "structurally_zero": false,
+   "max_simulated": 2.0
+  },
+  "effect_size": {
+   "observed_top10_hit_rate": 0.4,
+   "observed_hits10": 4,
+   "null_perm_p50_hits": 0.0,
+   "null_perm_p95_hits": 2.0,
+   "delta_vs_null_p50": 1.6,
+   "ratio_vs_null_p95": 2.0,
+   "note": "p 值只说明观测超过零分布最大值；效应量说明超出幅度。ratio_vs_null_p95=None 表示零分布 p95=0（极度稀疏），比值无定义。"
+  },
+  "null_expectation": {
+   "expected_hits_top10": 0.417,
+   "expected_scaffolds_top10_random_ranking": 9.486,
+   "expected_ef5_div_fixed_ranking": 0.167,
+   "expected_ef5_div_random_ranking": 0.395,
+   "note": "fixed_ranking = 保留真实排序，只随机化命中标签（与置换零分布一致）；random_ranking = 连排序也随机（随机抽 10 个分子）。"
+  },
+  "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT",
+  "verdict_text": "骨架匹配零分布不显著，但存在退化层（非阳性成员<2），该零分布的可抽取空间过窄/过宽，不能解释为「富集可归因于骨架」。",
+  "granularity_sensitivity": {
+   "rows": {
+    "murcko": {
+     "observed_scaffolds10": 4,
+     "n_positive_scaffolds": 5,
+     "p_perm": 0.002,
+     "p_scaf": 0.2226,
+     "degenerate": [
+      "C(=C\\c1ccccc1)/c1ccccc1",
+      "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1"
+     ],
+     "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+    },
+    "ring_system": {
+     "observed_scaffolds10": 1,
+     "n_positive_scaffolds": 1,
+     "p_perm": 0.002,
+     "p_scaf": 0.0033,
+     "degenerate": [],
+     "verdict": "SELF_ENRICHMENT_ABOVE_SCAFFOLD_NULL"
+    },
+    "generic_murcko": {
+     "observed_scaffolds10": 3,
+     "n_positive_scaffolds": 5,
+     "p_perm": 0.002,
+     "p_scaf": 0.1096,
+     "degenerate": [
+      "C1CCC(CCC2CCCCC2)CC1"
+     ],
+     "verdict": "SCAFFOLD_NULL_DEGENERATE_CAVEAT"
+    }
+   },
+   "consistent": false,
+   "granularity_dependent": true,
+   "flag": "SCAFFOLD_GRANULARITY_DEPENDENT"
+  }
+ },
+ "cohesion": {
+  "mean": 0.3356,
+  "ci95": [
+   0.2115,
+   0.5077
+  ]
+ },
+ "loo": {
+  "config": "TCM/EGFR",
+  "library": "TCM",
+  "n_pool": 192,
+  "n_pos": 8,
+  "cohesion": {
+   "mean": 0.3356,
+   "ci95": [
+    0.2115,
+    0.5077
+   ]
+  },
+  "cohesion_ambiguous": true,
+  "loo_mean_percentile": 0.856,
+  "loo_median_percentile": 0.9267,
+  "loo_min_percentile": 0.6492,
+  "loo_ci95": [
+   0.7723,
+   0.9247
+  ],
+  "loo_hits_at_10pct": 5,
+  "loo_ef5": 2.4
+ },
+ "ef5_div": 1.6,
+ "ef5_div_ci95": [
+  0.3,
+  2.1
+ ],
+ "p_promise": 0.0,
+ "leak_summary": null
+}

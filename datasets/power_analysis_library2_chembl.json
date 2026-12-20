@@ -1,0 +1,593 @@
+{
+ "library": "ChEMBL CHEMBL203 (EGFR) 小分子抑制剂",
+ "library_character": "喹唑啉/嘧啶/丙烯酰胺为主的药化库，与中药黄酮的骨架与物性分布不同",
+ "n_molecules_total": 5992,
+ "n_active_candidates": 2424,
+ "design": {
+  "pool_size": 192,
+  "n_pos": 8,
+  "active_definition": "pIC50 >= 8.0 (IC50 <= 1 uM)"
+ },
+ "draws": [
+  {
+   "draw": 0,
+   "n_pool": 192,
+   "n_pool_scaffolds": 167,
+   "pool_scaffold_ratio": 0.87,
+   "n_pos": 8,
+   "positive_scaffolds": 8,
+   "mean_positive_similarity": 0.1695,
+   "threshold_n": 12,
+   "threshold_n_80": 12,
+   "scenarios": {
+    "optimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 3.6,
+      "ci_lower_median": 0.599,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 6.3,
+      "ci_lower_median": 1.6,
+      "p_promise": 1.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 6.3,
+      "ci_lower_median": 2.391,
+      "p_promise": 1.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 8.1,
+      "ci_lower_median": 2.8,
+      "p_promise": 1.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 6.3,
+      "ci_lower_median": 1.89,
+      "p_promise": 1.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 7.2,
+      "ci_lower_median": 2.487,
+      "p_promise": 1.0
+     }
+    },
+    "pessimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 0.36,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 0.75,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 0.58,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 0.86,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 1.115,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     }
+    }
+   },
+   "positive_ids": [
+    "CHEMBL5839323",
+    "CHEMBL5591805",
+    "CHEMBL312818",
+    "CHEMBL5815927",
+    "CHEMBL515082",
+    "CHEMBL3758582",
+    "CHEMBL3944698",
+    "CHEMBL91009"
+   ]
+  },
+  {
+   "draw": 1,
+   "n_pool": 192,
+   "n_pool_scaffolds": 168,
+   "pool_scaffold_ratio": 0.875,
+   "n_pos": 8,
+   "positive_scaffolds": 8,
+   "mean_positive_similarity": 0.1484,
+   "threshold_n": 12,
+   "threshold_n_80": 15,
+   "scenarios": {
+    "optimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 4.0,
+      "ci_lower_median": 0.6,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 6.0,
+      "ci_lower_median": 1.446,
+      "p_promise": 0.75
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 8.0,
+      "ci_lower_median": 2.492,
+      "p_promise": 1.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 7.0,
+      "ci_lower_median": 1.993,
+      "p_promise": 1.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 9.0,
+      "ci_lower_median": 4.0,
+      "p_promise": 1.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 7.0,
+      "ci_lower_median": 1.988,
+      "p_promise": 1.0
+     }
+    },
+    "pessimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 0.1,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 0.19,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 0.775,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 0.835,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 0.855,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     }
+    }
+   },
+   "positive_ids": [
+    "CHEMBL6023158",
+    "CHEMBL3960853",
+    "CHEMBL5787019",
+    "CHEMBL3663928",
+    "CHEMBL5416252",
+    "CHEMBL4171543",
+    "CHEMBL6007835",
+    "CHEMBL524132"
+   ]
+  },
+  {
+   "draw": 2,
+   "n_pool": 192,
+   "n_pool_scaffolds": 169,
+   "pool_scaffold_ratio": 0.88,
+   "n_pos": 8,
+   "positive_scaffolds": 7,
+   "mean_positive_similarity": 0.1635,
+   "threshold_n": 15,
+   "threshold_n_80": 15,
+   "scenarios": {
+    "optimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 1.6,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 4.5,
+      "ci_lower_median": 0.599,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 4.0,
+      "ci_lower_median": 0.6,
+      "p_promise": 0.3
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 6.3,
+      "ci_lower_median": 2.884,
+      "p_promise": 1.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 6.3,
+      "ci_lower_median": 2.395,
+      "p_promise": 1.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 7.2,
+      "ci_lower_median": 2.5,
+      "p_promise": 1.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 8.1,
+      "ci_lower_median": 3.987,
+      "p_promise": 1.0
+     }
+    },
+    "pessimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 1.6,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 1.715,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 1.905,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 1.78,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 1.085,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 0.795,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 0.44,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     }
+    }
+   },
+   "positive_ids": [
+    "CHEMBL3787662",
+    "CHEMBL5931975",
+    "CHEMBL3759725",
+    "CHEMBL473428",
+    "CHEMBL5182567",
+    "CHEMBL5414782",
+    "CHEMBL3416447",
+    "CHEMBL3965262"
+   ]
+  },
+  {
+   "draw": 3,
+   "n_pool": 192,
+   "n_pool_scaffolds": 155,
+   "pool_scaffold_ratio": 0.807,
+   "n_pos": 8,
+   "positive_scaffolds": 8,
+   "mean_positive_similarity": 0.163,
+   "threshold_n": 12,
+   "threshold_n_80": 15,
+   "scenarios": {
+    "optimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 2.8,
+      "ci_lower_median": 0.497,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 3.5,
+      "ci_lower_median": 1.19,
+      "p_promise": 0.6
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 4.9,
+      "ci_lower_median": 1.794,
+      "p_promise": 0.95
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 7.0,
+      "ci_lower_median": 3.0,
+      "p_promise": 1.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 7.2,
+      "ci_lower_median": 3.0,
+      "p_promise": 1.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 7.2,
+      "ci_lower_median": 3.0,
+      "p_promise": 1.0
+     }
+    },
+    "pessimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 0.0,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 0.08,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 0.16,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 0.23,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 0.7,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 0.565,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 0.595,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     }
+    }
+   },
+   "positive_ids": [
+    "CHEMBL92937",
+    "CHEMBL1645466",
+    "CHEMBL3360610",
+    "CHEMBL6011854",
+    "CHEMBL5218754",
+    "CHEMBL3939913",
+    "CHEMBL5182567",
+    "CHEMBL5901017"
+   ]
+  },
+  {
+   "draw": 4,
+   "n_pool": 192,
+   "n_pool_scaffolds": 157,
+   "pool_scaffold_ratio": 0.818,
+   "n_pos": 8,
+   "positive_scaffolds": 8,
+   "mean_positive_similarity": 0.1803,
+   "threshold_n": 12,
+   "threshold_n_80": 12,
+   "scenarios": {
+    "optimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 1.6,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 3.2,
+      "ci_lower_median": 0.795,
+      "p_promise": 0.1
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 4.8,
+      "ci_lower_median": 1.499,
+      "p_promise": 1.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 6.4,
+      "ci_lower_median": 2.244,
+      "p_promise": 1.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 7.2,
+      "ci_lower_median": 2.389,
+      "p_promise": 1.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 9.0,
+      "ci_lower_median": 3.989,
+      "p_promise": 1.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 8.0,
+      "ci_lower_median": 3.49,
+      "p_promise": 1.0
+     }
+    },
+    "pessimistic": {
+     "8": {
+      "n_pos": 8,
+      "ef5_div_mean": 1.6,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "10": {
+      "n_pos": 10,
+      "ef5_div_mean": 0.855,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "12": {
+      "n_pos": 12,
+      "ef5_div_mean": 0.395,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "15": {
+      "n_pos": 15,
+      "ef5_div_mean": 0.08,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "20": {
+      "n_pos": 20,
+      "ef5_div_mean": 0.425,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "25": {
+      "n_pos": 25,
+      "ef5_div_mean": 0.33,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     },
+     "30": {
+      "n_pos": 30,
+      "ef5_div_mean": 1.015,
+      "ci_lower_median": 0.0,
+      "p_promise": 0.0
+     }
+    }
+   },
+   "positive_ids": [
+    "CHEMBL3699588",
+    "CHEMBL5940893",
+    "CHEMBL1914461",
+    "CHEMBL516365",
+    "CHEMBL5772446",
+    "CHEMBL5761064",
+    "CHEMBL3655349",
+    "CHEMBL3219133"
+   ]
+  }
+ ],
+ "tcm_baseline": {
+  "threshold_n": 12,
+  "pool": 192,
+  "n_pos": 8,
+  "source": "power_analysis.json（中药库 EGFR）"
+ },
+ "summary": {
+  "thresholds": [
+   12,
+   12,
+   15,
+   12,
+   12
+  ],
+  "median": 12.0,
+  "min": 12,
+  "max": 15
+ },
+ "caveats": [
+  "阳性由 IC50<=1μM 定义，与中药库的「文献报道的活性天然产物」口径不同：ChEMBL 阳性彼此更同质（多为同一骨架系列的优化物），会系统性抬高 ECFP4 表现。",
+  "池是随机抽样（不是对接子集），因此不含「大分子被排除」的偏倚，这一点比中药库更干净。",
+  "本脚本未做对接，只做 2D 排序模拟；结论仅针对「排序功效」，不涉及位姿质量。"
+ ],
+ "verdict": "CROSS_LIBRARY_CONSISTENT",
+ "verdict_text": "第二套库（ChEMBL EGFR，5992 分子）在 5 次独立抽池下，门槛为 [12, 12, 15, 12, 12]（中位 12），TCM 库基线为 12。 → **量级一致，门槛不是中药库特有**。"
+}

@@ -1,0 +1,554 @@
+{
+ "purpose": "H-M1 assay-level provenance for the 18 positives",
+ "rule": "pIC50 >= 7.0, 8 per target, seed 2026",
+ "source": "ChEMBL API activity endpoint, queried 2026-12-14",
+ "targets": {
+  "AChE": {
+   "target_chembl_id": "CHEMBL220",
+   "n_eligible": 1558,
+   "positives": [
+    {
+     "molecule_chembl_id": "CHEMBL1643944",
+     "pic50_max": 7.3,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human recombinant AChE by Lineweaver-Burk plot analysis"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL173607",
+     "pic50_max": 7.78,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibitory concentration against acetylcholinesterase from human erythrocytes"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL2448076",
+     "pic50_max": 8.02,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "Inhibition"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of AChE in human erythrocytes by Ellman's method",
+      "Inhibition of human recombinant AChE-induced amyloid beta (1-40) aggregation at "
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL3416996",
+     "pic50_max": 7.16,
+     "n_records": 4,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "k_off",
+      "kon"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human erythrocyte AChE pre-incubated for 5 mins before acetylthioc",
+      "Inhibition Assay: Acetylcholinesterase extracted from human erythrocytes (buffer"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL4467130",
+     "pic50_max": 7.1,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of AChE (unknown origin) using acetylthiocholine iodide as substrate "
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL4524111",
+     "pic50_max": 8.34,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8
+     ],
+     "standard_types": [
+      "Fold IC50",
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of acetylcholinesterase isolated from Human erythrocytes.",
+      "Inhibitory activity against acetylcholinesterase compared to the IC50 of (-)-9M-"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL5088541",
+     "pic50_max": 7.33,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of recombinant human AChE using acetylthiocholine iodide as substrate"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL538573",
+     "pic50_max": 9.48,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibitory concentration against Acetylcholinesterase from human erythrocytes"
+     ]
+    }
+   ]
+  },
+  "DPP4": {
+   "target_chembl_id": "CHEMBL284",
+   "n_eligible": 2323,
+   "positives": [
+    {
+     "molecule_chembl_id": "CHEMBL1082707",
+     "pic50_max": 7.41,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of DPP4"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL1951421",
+     "pic50_max": 7.7,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human C-terminal step-tagged DPP4 expressed using baculovirus syst"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL3093916",
+     "pic50_max": 7.74,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of 6xHis-tagged recombinant human DPP4 expressed in baculovirus expre",
+      "Inhibition of DPP-4 (unknown origin)"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL4563476",
+     "pic50_max": 7.54,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of DPP4 (unknown origin) using Gly-Pro-AMC as substrate preincubated "
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL474409",
+     "pic50_max": 8.25,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human recombinant DPP4"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL5280469",
+     "pic50_max": 7.3,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of DPP-4 (unknown origin)"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL5976169",
+     "pic50_max": 7.48,
+     "n_records": 3,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "k_off",
+      "kon"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition Activity Assay: Screening Method:Name of method: Activity Evaluation "
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL6142483",
+     "pic50_max": 8.54,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of DPP-4 (unknown origin)"
+     ]
+    }
+   ]
+  },
+  "BACE1": {
+   "target_chembl_id": "CHEMBL4822",
+   "n_eligible": 3972,
+   "positives": [
+    {
+     "molecule_chembl_id": "CHEMBL1098733",
+     "pic50_max": 7.77,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8
+     ],
+     "standard_types": [
+      "IC50",
+      "Ki"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of BACE1",
+      "Inhibition of BACE1 assessed as amyloid beta (1-40) production"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL2151181",
+     "pic50_max": 7.96,
+     "n_records": 3,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "Ki"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human recombinant BACE1 by FRET assay",
+      "Inhibition of BACE1 in HEK293 cells expressing APPswe/lon assessed as inhibition"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL2177307",
+     "pic50_max": 7.04,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of BACE1 in human SH-SY5Y cells assessed as inhibition of sAPPbeta re",
+      "Inhibition of human recombinant BACE1 using (europium)CEVNLDAEFK(Qsy7) as substr"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL3653723",
+     "pic50_max": 8.92,
+     "n_records": 12,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8,
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "k_off",
+      "kon"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "TR-FRET Assay: The beta-secretase enzyme used in the TR-FRET is prepared as foll",
+      "Diluted TR-FRET Assay: TR-FRET AssayThe beta-secretase enzyme used in the TR-FRE"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL3910073",
+     "pic50_max": 8.18,
+     "n_records": 2,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      8
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "In Vitro Enzymatic BACE FRET Assay: The assay buffer used in this screen is 0.05",
+      "In Vitro BACE Cell-Based Assay: The cell-based assay measures inhibition or redu"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL5828499",
+     "pic50_max": 7.51,
+     "n_records": 9,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "k_off",
+      "kon"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Cell-Free Assay: Beta-secretase (BACE) is one of the enzymes involved in the gen"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL5832115",
+     "pic50_max": 8.3,
+     "n_records": 6,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50",
+      "k_off",
+      "kon"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "In Vitro Enzymatic BACE1 and BACE2 FRET (Fluorescence Resonance Energy Transfer)",
+      "In Vitro BACE1 Cell-Based Assay: The cell-based assay measures inhibition or red"
+     ]
+    },
+    {
+     "molecule_chembl_id": "CHEMBL595065",
+     "pic50_max": 7.72,
+     "n_records": 1,
+     "assay_types": [
+      "B"
+     ],
+     "confidence_scores": [
+      9
+     ],
+     "standard_types": [
+      "IC50"
+     ],
+     "mutant_flags": [
+      "Homo sapiens"
+     ],
+     "assay_variants": [],
+     "assay_descriptions": [
+      "Inhibition of human recombinant BACE1 expressed in Escherichia coli"
+     ]
+    }
+   ]
+  }
+ }
+}

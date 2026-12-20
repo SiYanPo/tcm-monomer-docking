@@ -1,0 +1,51 @@
+{
+ "vina": {
+  "mean_auc": 0.5,
+  "pooled_auc": 0.5,
+  "mean_ef10": 1.0,
+  "n_targets": 7
+ },
+ "vinardo": {
+  "mean_auc": 0.518,
+  "pooled_auc": 0.511,
+  "mean_ef10": 1.707,
+  "n_targets": 7
+ },
+ "rank_avg": {
+  "mean_auc": 0.53,
+  "pooled_auc": 0.528,
+  "mean_ef10": 1.707,
+  "n_targets": 7
+ },
+ "size_corr_vina": {
+  "mean_auc": 0.521,
+  "pooled_auc": 0.541,
+  "mean_ef10": 0.853,
+  "n_targets": 7
+ },
+ "size_corr_vin": {
+  "mean_auc": 0.503,
+  "pooled_auc": 0.522,
+  "mean_ef10": 1.422,
+  "n_targets": 7
+ },
+ "rank_avg_corr": {
+  "mean_auc": 0.513,
+  "pooled_auc": 0.507,
+  "mean_ef10": 1.422,
+  "n_targets": 7
+ },
+ "ligand_eff": {
+  "mean_auc": 0.541,
+  "pooled_auc": 0.527,
+  "mean_ef10": 1.422,
+  "n_targets": 7
+ },
+ "verdict": {
+  "baseline_vina_pooled_auc": 0.5,
+  "best_strategy": "size_corr_vina",
+  "best_pooled_auc": 0.541,
+  "gain": 0.041,
+  "usable_for_screening": false
+ }
+}

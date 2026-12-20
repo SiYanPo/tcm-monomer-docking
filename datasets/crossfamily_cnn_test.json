@@ -1,0 +1,49 @@
+{
+ "n": 190,
+ "n_pos": 8,
+ "non_flav": [
+  "resveratrol",
+  "egcg",
+  "emodin"
+ ],
+ "flav": [
+  "quercetin",
+  "luteolin",
+  "apigenin",
+  "kaempferol",
+  "genistein"
+ ],
+ "pct": {
+  "ECFP4": {
+   "nonflav": [
+    0.6211,
+    0.7289,
+    0.7237
+   ],
+   "nonflav_mean": 0.6912,
+   "flav_mean": 0.9616
+  },
+  "CNN": {
+   "nonflav": [
+    0.5342,
+    0.8868,
+    0.9921
+   ],
+   "nonflav_mean": 0.8044,
+   "flav_mean": 0.8005
+  },
+  "Vina": {
+   "nonflav": [
+    0.8605,
+    0.8289,
+    0.4711
+   ],
+   "nonflav_mean": 0.7202,
+   "flav_mean": 0.6721
+  }
+ },
+ "definition": "百分位 = (低于数 + 0.5×相等数)/N；N=190（含自身）",
+ "caveat": "参考集含被测阳性本身 → ECFP4 百分位是循环上界；本文件只做通道间相对比较。留出后的真实值见 dual_channel_split_validation.json（ECFP4 0.68 / CNN 0.80）",
+ "supersedes": "crossfamily_cnn_test.json（原版 caveat 误写 n=2）",
+ "_file_note": "本文件由 crossfamily_signal_test.py 重算生成；原版 caveat 误写 'n=2'（实际 3 个非黄酮），且与 skip_ecfp4 口径不一致。请以 crossfamily_signal_test.json 为准。"
+}

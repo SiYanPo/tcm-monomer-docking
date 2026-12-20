@@ -1,0 +1,235 @@
+{
+ "created_utc": "2026-12-08T09:38:31+00:00",
+ "purpose": "把 v5.50 的事后 P90 诊断升级为可判定的验证：先冻结模型与靶点，再跑，避免 HARKing。",
+ "frozen": true,
+ "train": {
+  "targets": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "n_points": 27,
+  "source": "decoy_similarity_gradient_absolute.json + top10_slot_mechanism.json"
+ },
+ "model": {
+  "primary": "efficiency = a + b*P90",
+  "secondary": "efficiency = a + b*P90 + c*scaffold_match_fraction",
+  "fitting": "OLS on TCM bins; no regularization; no per-target intercept"
+ },
+ "validation": {
+  "targets": [
+   "CHEMBL1973",
+   "CHEMBL220",
+   "CHEMBL221",
+   "CHEMBL230",
+   "CHEMBL235",
+   "CHEMBL284",
+   "CHEMBL4822",
+   "CHEMBL3833502"
+  ],
+  "positives": "pIC50 >= 6.0",
+  "decoys": "pIC50 <= 5.0, random 167 (or all if fewer)",
+  "n_pos_cap": 25,
+  "seed": 2026,
+  "note": "8 个靶点均未参与 v5.39–v5.51 的任何调参"
+ },
+ "pass_rule": {
+  "min_within_tol": 6,
+  "tol": 0.2,
+  "n_required": 8,
+  "statement": "主模型 ≥6/8 靶点 |Δ| ≤ 0.2"
+ },
+ "fallback_if_fail": "撤回 §4.s.5 的 P90 假设，效率仅作池内描述统计；在论文中报告二次失败",
+ "script_sha256_16": "1c2e1f671eb54e92",
+ "train_points": [
+  {
+   "target": "EGFR",
+   "bin": 1,
+   "p90": 0.094,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "EGFR",
+   "bin": 2,
+   "p90": 0.14,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "EGFR",
+   "bin": 3,
+   "p90": 0.196,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "EGFR",
+   "bin": 4,
+   "p90": 0.246,
+   "scaf": 0.0,
+   "eff": 0.85
+  },
+  {
+   "target": "EGFR",
+   "bin": 5,
+   "p90": 0.291,
+   "scaf": 0.0,
+   "eff": 0.725
+  },
+  {
+   "target": "EGFR",
+   "bin": 6,
+   "p90": 0.389,
+   "scaf": 0.4,
+   "eff": 0.625
+  },
+  {
+   "target": "EGFR",
+   "bin": 7,
+   "p90": 0.48,
+   "scaf": 0.2,
+   "eff": 0.625
+  },
+  {
+   "target": "EGFR",
+   "bin": 8,
+   "p90": 0.689,
+   "scaf": 0.833,
+   "eff": 0.55
+  },
+  {
+   "target": "EGFR",
+   "bin": 9,
+   "p90": 0.942,
+   "scaf": 0.8,
+   "eff": 0.675
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 1,
+   "p90": 0.091,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 2,
+   "p90": 0.138,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 3,
+   "p90": 0.194,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 4,
+   "p90": 0.237,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 5,
+   "p90": 0.29,
+   "scaf": 0.0,
+   "eff": 0.825
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 6,
+   "p90": 0.39,
+   "scaf": 0.4,
+   "eff": 0.775
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 7,
+   "p90": 0.481,
+   "scaf": 0.2,
+   "eff": 0.775
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 8,
+   "p90": 0.69,
+   "scaf": 0.833,
+   "eff": 0.7
+  },
+  {
+   "target": "VEGFR2",
+   "bin": 9,
+   "p90": 0.796,
+   "scaf": 1.0,
+   "eff": 1.0
+  },
+  {
+   "target": "CDK2",
+   "bin": 1,
+   "p90": 0.089,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "CDK2",
+   "bin": 2,
+   "p90": 0.141,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "CDK2",
+   "bin": 3,
+   "p90": 0.194,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "CDK2",
+   "bin": 4,
+   "p90": 0.238,
+   "scaf": 0.0,
+   "eff": 1.0
+  },
+  {
+   "target": "CDK2",
+   "bin": 5,
+   "p90": 0.285,
+   "scaf": 0.0,
+   "eff": 0.85
+  },
+  {
+   "target": "CDK2",
+   "bin": 6,
+   "p90": 0.369,
+   "scaf": 0.0,
+   "eff": 0.875
+  },
+  {
+   "target": "CDK2",
+   "bin": 7,
+   "p90": 0.481,
+   "scaf": 0.2,
+   "eff": 0.85
+  },
+  {
+   "target": "CDK2",
+   "bin": 8,
+   "p90": 0.668,
+   "scaf": 0.8,
+   "eff": 0.85
+  },
+  {
+   "target": "CDK2",
+   "bin": 9,
+   "p90": 0.796,
+   "scaf": 1.0,
+   "eff": 1.0
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "target": "EGFR",
+ "grid": [
+  8,
+  10,
+  12,
+  15,
+  20,
+  25,
+  30
+ ],
+ "scenarios": {
+  "optimistic": {
+   "8": {
+    "n_pos": 8,
+    "ef5_div_mean": 1.2,
+    "ci_lower_median": 0.398,
+    "ci_lower_p10": 0.2,
+    "p_promise": 0.0
+   },
+   "10": {
+    "n_pos": 10,
+    "ef5_div_mean": 2.1,
+    "ci_lower_median": 0.992,
+    "ci_lower_p10": 0.69,
+    "p_promise": 0.4
+   },
+   "12": {
+    "n_pos": 12,
+    "ef5_div_mean": 3.0,
+    "ci_lower_median": 1.495,
+    "ci_lower_p10": 1.0,
+    "p_promise": 1.0
+   },
+   "15": {
+    "n_pos": 15,
+    "ef5_div_mean": 3.0,
+    "ci_lower_median": 2.0,
+    "ci_lower_p10": 1.938,
+    "p_promise": 1.0
+   },
+   "20": {
+    "n_pos": 20,
+    "ef5_div_mean": 3.0,
+    "ci_lower_median": 2.0,
+    "ci_lower_p10": 1.878,
+    "p_promise": 1.0
+   },
+   "25": {
+    "n_pos": 25,
+    "ef5_div_mean": 4.0,
+    "ci_lower_median": 2.0,
+    "ci_lower_p10": 2.0,
+    "p_promise": 1.0
+   },
+   "30": {
+    "n_pos": 30,
+    "ef5_div_mean": 4.0,
+    "ci_lower_median": 2.0,
+    "ci_lower_p10": 2.0,
+    "p_promise": 1.0
+   }
+  },
+  "pessimistic": {
+   "8": {
+    "n_pos": 8,
+    "ef5_div_mean": 1.2,
+    "ci_lower_median": 0.3,
+    "ci_lower_p10": 0.0,
+    "p_promise": 0.0
+   },
+   "10": {
+    "n_pos": 10,
+    "ef5_div_mean": 1.53,
+    "ci_lower_median": 0.4,
+    "ci_lower_p10": 0.299,
+    "p_promise": 0.0
+   },
+   "12": {
+    "n_pos": 12,
+    "ef5_div_mean": 1.68,
+    "ci_lower_median": 0.449,
+    "ci_lower_p10": 0.283,
+    "p_promise": 0.0
+   },
+   "15": {
+    "n_pos": 15,
+    "ef5_div_mean": 1.85,
+    "ci_lower_median": 0.449,
+    "ci_lower_p10": 0.299,
+    "p_promise": 0.0
+   },
+   "20": {
+    "n_pos": 20,
+    "ef5_div_mean": 2.14,
+    "ci_lower_median": 0.595,
+    "ci_lower_p10": 0.38,
+    "p_promise": 0.0
+   },
+   "25": {
+    "n_pos": 25,
+    "ef5_div_mean": 2.69,
+    "ci_lower_median": 0.8,
+    "ci_lower_p10": 0.4,
+    "p_promise": 0.25
+   },
+   "30": {
+    "n_pos": 30,
+    "ef5_div_mean": 2.72,
+    "ci_lower_median": 0.799,
+    "ci_lower_p10": 0.351,
+    "p_promise": 0.3
+   }
+  }
+ },
+ "real_n_pos": 8,
+ "scaffold_stats": {
+  "n_pool_molecules": 100,
+  "n_pool_scaffolds": 73,
+  "pool_scaffold_ratio": 0.73,
+  "n_real_scaffolds": 5,
+  "real_scaffold_ratio": 0.625,
+  "note": "骨架越少 → Top10 的 scaffolds@10 上限越低 → EF5_div 上限越低，承诺门槛会被推高。跨库比较时必须同时报这一行。"
+ },
+ "signal_strength": {
+  "n_pairs": 28,
+  "mean_pairwise_tanimoto": 0.3356,
+  "median_pairwise_tanimoto": 0.2415,
+  "min_pairwise_tanimoto": 0.1509,
+  "max_pairwise_tanimoto": 0.7838,
+  "note": "阳性内部相似度 = 「已知活性物彼此有多像」。它高说明该靶点的构效关系已被一个化学系列主导（ECFP4 排序更可能有效）；低说明阳性跨多个系列，同系列互认的先验弱。**这是用户在买之前就能算的导航指标。**"
+ },
+ "seed": 11,
+ "pool_subsampled": 100,
+ "definition": {
+  "optimistic": "额外阳性取池中与真实阳性最相似者（ECFP4 完全有效的最佳情形）",
+  "pessimistic": "额外阳性随机取（ECFP4 无效的最差情形）",
+  "promise": "EF5_div 的 95% CI 下界 >= 1"
+ },
+ "conclusion": {
+  "min_n_pos_ci_lower_ge_1": 12,
+  "min_n_pos_promise_80pct": 12,
+  "target": "EGFR",
+  "pool_scaffolds": 73,
+  "pessimistic_never_reaches_1": true,
+  "text": "[EGFR，池 100 分子 / 73 骨架] 在「ECFP4 完全有效」的最佳情形下，阳性数达到 **12** 时 `EF5_div` 的 CI 下界中位数首次 ≥1；达到 **12** 时 80% 的重复能做出该承诺。 在「ECFP4 无效」的最差情形下，无论阳性多少都跨不过 1 —— 承诺能力取决于信号本身，不只是样本量。"
+ },
+ "caveat": "① 这是**模拟**：optimistic 用「与真实阳性最相似」构造额外阳性，等价于假设 ECFP4 完全有效，属上界；pessimistic 用随机阳性，属下界。真实靶点的表现介于两者之间，具体取决于该靶点的构效关系强度。② 池固定为 EGFR 的 100 个分子（73 个骨架），骨架组成固定；**换库会改变骨架数与 EF5_div 的绝对水平，门槛必须重算**——本项结论是「量级参考」，不是跨库通用常数。"
+}

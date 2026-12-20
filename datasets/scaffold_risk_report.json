@@ -1,0 +1,51 @@
+{
+ "positive_set": {
+  "n_pos": 8,
+  "dominant_scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "dominant_fraction": 0.5,
+  "n_distinct_scaffolds": 5,
+  "verdict": "HOMOGENEOUS_SINGLE_SERIES"
+ },
+ "topn_preview": [
+  {
+   "name": "gallocatechin gallate",
+   "is_active": false,
+   "scaffold": "O=C(O[C@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+   "scaffold_shared_with_positive": false,
+   "max_sim_to_positive": 1.0
+  },
+  {
+   "name": "ECG",
+   "is_active": false,
+   "scaffold": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+   "scaffold_shared_with_positive": true,
+   "max_sim_to_positive": 0.854
+  },
+  {
+   "name": "galangin",
+   "is_active": false,
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "scaffold_shared_with_positive": true,
+   "max_sim_to_positive": 0.806
+  },
+  {
+   "name": "kaempferol",
+   "is_active": true,
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "scaffold_shared_with_positive": true,
+   "max_sim_to_positive": 0.784
+  },
+  {
+   "name": "quercetin",
+   "is_active": true,
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "scaffold_shared_with_positive": true,
+   "max_sim_to_positive": 0.784
+  }
+ ],
+ "nonpos_slots": 3,
+ "nonpos_scaffold_shared": 2,
+ "prediction": "如果不控骨架，Top-5 中的非阳性槽位预计以**骨架类似物**为主（机制：最高相似箱非阳性槽位 83% 为骨架类似物）；按骨架覆盖 ≥3 采购应降低假阳性率",
+ "why_it_matters": "骨架集中度高 → Top-N 的非阳性槽位会被同骨架类似物占据，采购清单的化学多样性被稀释；这是 ECFP4 头部判别的结构性质，不是打分函数调参能消除的。",
+ "testable_in_experiment": "买 Top-5 后测活性：若假阳性中骨架类似物占多数 → 机制成立；若假阳性为骨架无关分子 → 机制被证伪，'强制覆盖 ≥3 骨架'规则需撤回。"
+}

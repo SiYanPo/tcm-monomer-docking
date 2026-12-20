@@ -1,0 +1,64 @@
+{
+ "definition": "skip_ecfp4 的真实语义：ECFP4 百分位 < 0.9 的分子构成盲区子集，在此子集内重算三信号百分位，检验其他通道能否补位",
+ "n_blind": 171,
+ "blind_ids_sample": [
+  "1_8_cineole",
+  "aconitine",
+  "albiflorin",
+  "alkannin",
+  "aloe_emodin",
+  "alpha_pinene",
+  "andrographolide",
+  "anethole",
+  "apiol",
+  "arctigenin",
+  "arecoline",
+  "artemisinin",
+  "artesunate",
+  "astragaloside_iv",
+  "atractylenolide_i",
+  "atractylenolide_iii",
+  "aucubin",
+  "baicalin",
+  "berberine",
+  "bergenin"
+ ],
+ "nonflav_in_blind": [
+  "egcg",
+  "emodin",
+  "resveratrol"
+ ],
+ "flav_in_blind": [],
+ "pct_in_blind": {
+  "ECFP4": {
+   "nonflav": [
+    0.6901,
+    0.8099,
+    0.8041
+   ],
+   "nonflav_mean": 0.768,
+   "flav_mean": null
+  },
+  "CNN": {
+   "nonflav": [
+    0.5526,
+    0.9094,
+    0.9912
+   ],
+   "nonflav_mean": 0.8177,
+   "flav_mean": null
+  },
+  "Vina": {
+   "nonflav": [
+    0.8626,
+    0.8333,
+    0.5175
+   ],
+   "nonflav_mean": 0.7378,
+   "flav_mean": null
+  }
+ },
+ "caveat": "盲区子集内 CNN 百分位仍以黄酮为参照（黄酮也在子集内），故非黄酮均值 >0.5 才算真正补位；<0.5 说明 CNN 在 ECFP4 失明区同样失明",
+ "supersedes": "skip_ecfp4_test.json（原版 pct_non_flav 全为 NaN）",
+ "_file_note": "本文件原为 n=80 子集、pct_non_flav 三个值全为 NaN（静默失败）。现改为 'ECFP4 盲区子集' 定义并全量重算，NaN 已消除。语义与历史版本不同，引用时须读 definition 字段。"
+}

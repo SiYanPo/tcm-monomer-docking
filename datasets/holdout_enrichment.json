@@ -1,0 +1,142 @@
+{
+ "EGFR": {
+  "cycling_baseline": {
+   "auc": 0.87,
+   "ef5": 9.75,
+   "ef10": 6.09,
+   "bedroc": 0.477
+  },
+  "holdout_runs": 200,
+  "holdout_median": {
+   "ef5": 9.75,
+   "ef10": 5.91,
+   "auc": 0.89,
+   "bedroc": 0.49
+  },
+  "holdout_ci95": {
+   "ef5": [
+    6.63,
+    12.87
+   ],
+   "ef10": [
+    3.94,
+    9.65
+   ],
+   "auc": [
+    0.87,
+    0.96
+   ],
+   "bedroc": [
+    0.4,
+    0.67
+   ]
+  },
+  "ef5_significant": true,
+  "verdict": "TRANSFERABLE"
+ },
+ "COX-2": {
+  "cycling_baseline": {
+   "auc": 0.816,
+   "ef5": 4.33,
+   "ef10": 5.42,
+   "bedroc": 0.39
+  },
+  "holdout_runs": 200,
+  "holdout_median": {
+   "ef5": 7.84,
+   "ef10": 5.88,
+   "auc": 0.83,
+   "bedroc": 0.34
+  },
+  "holdout_ci95": {
+   "ef5": [
+    0.0,
+    11.76
+   ],
+   "ef10": [
+    3.92,
+    7.84
+   ],
+   "auc": [
+    0.73,
+    0.91
+   ],
+   "bedroc": [
+    0.18,
+    0.54
+   ]
+  },
+  "ef5_significant": false,
+  "verdict": "SELF_VALIDATION_ONLY"
+ },
+ "VEGFR2": {
+  "cycling_baseline": {
+   "auc": 0.924,
+   "ef5": 11.14,
+   "ef10": 6.96,
+   "bedroc": 0.647
+  },
+  "holdout_runs": 200,
+  "holdout_median": {
+   "ef5": 11.88,
+   "ef10": 6.47,
+   "auc": 0.93,
+   "bedroc": 0.6
+  },
+  "holdout_ci95": {
+   "ef5": [
+    7.92,
+    19.2
+   ],
+   "ef10": [
+    4.9,
+    9.7
+   ],
+   "auc": [
+    0.89,
+    0.99
+   ],
+   "bedroc": [
+    0.5,
+    0.95
+   ]
+  },
+  "ef5_significant": true,
+  "verdict": "TRANSFERABLE"
+ },
+ "CDK2": {
+  "cycling_baseline": {
+   "auc": 0.954,
+   "ef5": 13.0,
+   "ef10": 8.12,
+   "bedroc": 0.733
+  },
+  "holdout_runs": 200,
+  "holdout_median": {
+   "ef5": 13.0,
+   "ef10": 7.39,
+   "auc": 0.94,
+   "bedroc": 0.68
+  },
+  "holdout_ci95": {
+   "ef5": [
+    9.85,
+    19.5
+   ],
+   "ef10": [
+    6.5,
+    9.75
+   ],
+   "auc": [
+    0.91,
+    0.99
+   ],
+   "bedroc": [
+    0.61,
+    0.95
+   ]
+  },
+  "ef5_significant": true,
+  "verdict": "TRANSFERABLE"
+ }
+}

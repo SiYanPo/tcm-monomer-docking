@@ -1,0 +1,33 @@
+{
+ "purpose": "K-M2: within-target label permutation on frozen bin-level hits",
+ "null": "bin labels exchangeable with hits under no association; one-sided rho<0",
+ "statistic": "Spearman rho between bin median similarity and per-active hits@10",
+ "targets": {
+  "EGFR": {
+   "n_bins": 5,
+   "rho": -0.8944,
+   "p_one_sided": 0.057851,
+   "n_permutations": 120,
+   "exact": true,
+   "resolution": 0.008264
+  },
+  "VEGFR2": {
+   "n_bins": 5,
+   "rho": -0.8944,
+   "p_one_sided": 0.057851,
+   "n_permutations": 120,
+   "exact": true,
+   "resolution": 0.008264
+  },
+  "CDK2": {
+   "n_bins": 5,
+   "rho": -0.7071,
+   "p_one_sided": 0.206612,
+   "n_permutations": 120,
+   "exact": true,
+   "resolution": 0.008264
+  }
+ },
+ "fisher_combined_p": 0.02403011,
+ "n_targets": 3
+}

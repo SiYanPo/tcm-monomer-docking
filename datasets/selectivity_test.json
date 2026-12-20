@@ -1,0 +1,43 @@
+{
+ "selectivity_auc": 0.589,
+ "frac_own_closer": 0.486,
+ "mean_d_own": 7.37,
+ "mean_d_other": 7.96,
+ "per_target": {
+  "1e66": {
+   "mean_d_own": 3.66,
+   "mean_d_other": 8.53,
+   "delta": 4.86
+  },
+  "1mq6": {
+   "mean_d_own": 8.61,
+   "mean_d_other": 8.19,
+   "delta": -0.42
+  },
+  "1nvq": {
+   "mean_d_own": 6.56,
+   "mean_d_other": 7.92,
+   "delta": 1.36
+  },
+  "1o3f": {
+   "mean_d_own": 7.58,
+   "mean_d_other": 7.4,
+   "delta": -0.19
+  },
+  "1u1b": {
+   "mean_d_own": 11.27,
+   "mean_d_other": 9.62,
+   "delta": -1.65
+  },
+  "2al5": {
+   "mean_d_own": 6.21,
+   "mean_d_other": 5.89,
+   "delta": -0.32
+  },
+  "2cet": {
+   "mean_d_own": 7.71,
+   "mean_d_other": 8.2,
+   "delta": 0.49
+  }
+ }
+}

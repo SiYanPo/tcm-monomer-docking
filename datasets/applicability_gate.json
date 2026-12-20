@@ -1,0 +1,51 @@
+{
+ "1e66": {
+  "n": 5,
+  "median_pairwise": 0.25,
+  "min": 0.08,
+  "max": 1.0,
+  "verdict": "OK"
+ },
+ "1mq6": {
+  "n": 5,
+  "median_pairwise": 0.129,
+  "min": 0.085,
+  "max": 0.262,
+  "verdict": "HIGH_DIVERSITY(ECFP4不可外推)"
+ },
+ "1nvq": {
+  "n": 5,
+  "median_pairwise": 0.109,
+  "min": 0.081,
+  "max": 0.729,
+  "verdict": "HIGH_DIVERSITY(ECFP4不可外推)"
+ },
+ "1o3f": {
+  "n": 5,
+  "median_pairwise": 0.136,
+  "min": 0.067,
+  "max": 0.267,
+  "verdict": "HIGH_DIVERSITY(ECFP4不可外推)"
+ },
+ "1u1b": {
+  "n": 5,
+  "median_pairwise": 0.384,
+  "min": 0.214,
+  "max": 0.66,
+  "verdict": "OK"
+ },
+ "2al5": {
+  "n": 5,
+  "median_pairwise": 0.112,
+  "min": 0.083,
+  "max": 0.449,
+  "verdict": "HIGH_DIVERSITY(ECFP4不可外推)"
+ },
+ "2cet": {
+  "n": 5,
+  "median_pairwise": 0.133,
+  "min": 0.091,
+  "max": 0.192,
+  "verdict": "HIGH_DIVERSITY(ECFP4不可外推)"
+ }
+}

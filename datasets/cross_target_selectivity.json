@@ -1,0 +1,55 @@
+{
+ "existing_selectivity_auc": 0.589,
+ "rebuilt_auc": 0.5,
+ "bootstrap_95ci": [
+  0.364,
+  0.628
+ ],
+ "shuffle_mean": 0.489,
+ "shuffle_p95": 0.76,
+ "per_target": {
+  "1e66": {
+   "auc": 0.18,
+   "delta": 4.33,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "1mq6": {
+   "auc": 0.76,
+   "delta": -1.44,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "1nvq": {
+   "auc": 0.447,
+   "delta": 0.95,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "1o3f": {
+   "auc": 0.58,
+   "delta": -0.25,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "1u1b": {
+   "auc": 0.64,
+   "delta": -4.55,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "2al5": {
+   "auc": 0.393,
+   "delta": 1.36,
+   "n_own": 5,
+   "n_other": 30
+  },
+  "2cet": {
+   "auc": 0.5,
+   "delta": -0.39,
+   "n_own": 5,
+   "n_other": 30
+  }
+ },
+ "verdict": "FAIL"
+}

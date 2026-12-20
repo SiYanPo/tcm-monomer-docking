@@ -1,0 +1,1637 @@
+{
+ "audit_version": "v1",
+ "question": "归档代码是否就是论文描述的方法学版本？（v5.48 用『本地==归档』推断『论文方法 == DOI 代码』，缺一步）",
+ "record": {
+  "id": 24982154,
+  "doi": "10.5281/zenodo.24982154",
+  "conceptdoi": "10.5281/zenodo.24939277",
+  "title": "tcm-monomer-docking: leakage-audit CLI and analysis pipeline (methods release)",
+  "version": "v1.1.3-methods",
+  "created_utc": "2026-12-08T17:17:31.881395+00:00",
+  "n_files": 2,
+  "archive_total_bytes": 1008097
+ },
+ "archive_members": [
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip",
+   "basename": "leak_audit-v1.0.2.zip",
+   "size": 13599,
+   "sha256": "022b9bb23db5436c819f64a160a01fa5cca41d08c1115d9a5adddb47580e2eb7",
+   "kind": "outer"
+  },
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip::SiYanPo-leak_audit-93cbc43/LICENSE",
+   "basename": "LICENSE",
+   "size": 1064,
+   "sha256": "a0d627c6cdf5d8bf6176e63f99c74b10cab023985bc3f35b2ae16625425d4583",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip::SiYanPo-leak_audit-93cbc43/README.md",
+   "basename": "README.md",
+   "size": 7906,
+   "sha256": "e2677fd0072c264f3c0b016dffb8b5dab17333e499adf786db7530127da1407b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip::SiYanPo-leak_audit-93cbc43/leak_audit.py",
+   "basename": "leak_audit.py",
+   "size": 14939,
+   "sha256": "895a8bebc954ed751db579a8f9ea2be70f42267362dfd771b6d2c65782fb4103",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip::SiYanPo-leak_audit-93cbc43/requirements.txt",
+   "basename": "requirements.txt",
+   "size": 16,
+   "sha256": "99d390b53081620cce89c636d09b8875a8ee0ac7fdb165f626f8248ec3035157",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "SiYanPo/leak_audit-v1.0.2.zip::SiYanPo-leak_audit-93cbc43/streamlit_app.py",
+   "basename": "streamlit_app.py",
+   "size": 2184,
+   "sha256": "be57e011f572f53f22920b140c2f80f7b168816e1dbb9a57ae07215e73deed9d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz",
+   "basename": "tcm-docking-methods-v1.1.0-methods.tar.gz",
+   "size": 994498,
+   "sha256": "ad9ef6ab136d7e144b42f4b1e1966c0cb882fd7e69d52df3ccccfe54c1814f23",
+   "kind": "outer"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/Makefile",
+   "basename": "Makefile",
+   "size": 769,
+   "sha256": "669279c2032e0ffed88741da0f4ee778b580c5cf6a82c6c0e55b3f4577e075ef",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/MANIFEST.sha256",
+   "basename": "MANIFEST.sha256",
+   "size": 20493,
+   "sha256": "e78eab6b8707d62784fcb6deaab263a4aa4542e6f03f94da23288a41ccb43035",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/audit_selfmatch_all.py",
+   "basename": "audit_selfmatch_all.py",
+   "size": 15163,
+   "sha256": "dcf50503152b6ad7994a4c8ac841518592c8f9c842002bdafec0a743faf0ff36",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/benchmark_blind_test.py",
+   "basename": "benchmark_blind_test.py",
+   "size": 9747,
+   "sha256": "eef69a88cbd74b2101c3ea861561dc65a46b03d120558ef8bdc31168c8f1e64f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/ceiling_reverse_test.py",
+   "basename": "ceiling_reverse_test.py",
+   "size": 17778,
+   "sha256": "d634f64a814292e3fb51c790ef9baf95a9a61fe37f7165efc53841684569fd02",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/cohesion_p90_prereg.py",
+   "basename": "cohesion_p90_prereg.py",
+   "size": 11530,
+   "sha256": "7955673c70b0c064b54bc8a633cff56454ed45ef70d403464e7e39d041114a82",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/credibility_report.py",
+   "basename": "credibility_report.py",
+   "size": 15695,
+   "sha256": "6ffc8ea2992b377d4aff240cf23c1a82eec7f53a52b0448eac393e3104dbeac4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/cross_scorer_gradient.py",
+   "basename": "cross_scorer_gradient.py",
+   "size": 11633,
+   "sha256": "85acdb35aa57b74f1250d77fcca1cf6f60cc68d142801b386362d666356b3a05",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/decoy_similarity_gradient.py",
+   "basename": "decoy_similarity_gradient.py",
+   "size": 19250,
+   "sha256": "1236594e44e159b68f47b74e930724a87dca1026a8ae826fc65ff08fac8e9624",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/descriptor_prereg.py",
+   "basename": "descriptor_prereg.py",
+   "size": 16315,
+   "sha256": "f1b0b6012c29d4afcf7da27b7dfca8215f7db2479cf6de8fc4c6fafaee3efcf8",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/ef5_with_diversity.py",
+   "basename": "ef5_with_diversity.py",
+   "size": 17484,
+   "sha256": "b6d5fa3ba728d818420b4c643ed1cb58672c30d103bdb76de56b458ff9b9dde9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/enrichment_report_check.py",
+   "basename": "enrichment_report_check.py",
+   "size": 5819,
+   "sha256": "e30d99a7f17df89d96c088a0e02f14065f107f145eb56d0e4ab7490cf56d93e1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/gradient_multi_target.py",
+   "basename": "gradient_multi_target.py",
+   "size": 18491,
+   "sha256": "ff853ed7de512a31af1d38f38ef2cf1e87cb5dc97143f118e7adea1494b5ffd1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/holdout_validation.py",
+   "basename": "holdout_validation.py",
+   "size": 18590,
+   "sha256": "e0f3bc2e3cee48660161b4d2578f5a320431821b9c19423680d3075043a162b6",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/legacy_caliber_scan.py",
+   "basename": "legacy_caliber_scan.py",
+   "size": 4361,
+   "sha256": "f61ef91f920de6683635509721aca84579eaf33a7beb6039376767d4ebba4a35",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/lit_pcba_leakage_control.py",
+   "basename": "lit_pcba_leakage_control.py",
+   "size": 8908,
+   "sha256": "0cdcb5188b402afab314699d97576691dda063dbf9c4c2d644a8b2aa4e5c4e86",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/lit_pcba_multi_pool.py",
+   "basename": "lit_pcba_multi_pool.py",
+   "size": 10586,
+   "sha256": "eccefce5cf35303353843d1eccf10e0826259297237580314a8e700c87a5786a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/make_paper_figures.py",
+   "basename": "make_paper_figures.py",
+   "size": 6655,
+   "sha256": "564a14e3bdeebdfd2c2ce711dc3a9ea6673e00c8f34a7922b985f63f2bc9d928",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/null_calibration.py",
+   "basename": "null_calibration.py",
+   "size": 16430,
+   "sha256": "424fd9fe899c336f5e9df799eb88a04e5df822cd5e2c58d8b392f7c470b797a4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/null_power.py",
+   "basename": "null_power.py",
+   "size": 5192,
+   "sha256": "5e70bcc0ef5fc05f0c86f7a25498077698cb478e6faf20c9a9c8f1452014ba7d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/p90_prereg_validation.py",
+   "basename": "p90_prereg_validation.py",
+   "size": 13847,
+   "sha256": "968847e0e9340613784d980fef46079e7736fb4a4e314aca3a29cdcb17967a2c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/pool_diagnostic.py",
+   "basename": "pool_diagnostic.py",
+   "size": 7736,
+   "sha256": "f30f32a342c211afa10220a9f2e26a473c6493abc94d71626238996de2029ed3",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/prospective_equivalence.py",
+   "basename": "prospective_equivalence.py",
+   "size": 10090,
+   "sha256": "22b9828ea3d70126b9b1d8167a07e870791048a31061eddeb2059bd34d797e9e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/scaffold_risk_report.py",
+   "basename": "scaffold_risk_report.py",
+   "size": 6869,
+   "sha256": "b55cc3c8a44acc83b80f308b1035dabf891355c54b0f87bb89981df696bba589",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/scaffold_vs_sidechain.py",
+   "basename": "scaffold_vs_sidechain.py",
+   "size": 7914,
+   "sha256": "e51358c1b976c372c74a4be5bc3127c97aae284edd818c066bad42f91511ab2d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/screening_decision.py",
+   "basename": "screening_decision.py",
+   "size": 37843,
+   "sha256": "c92d342637bce934f119f3e8ea863308ea9534099e9b3bef411194582020d485",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/signal_navigation.py",
+   "basename": "signal_navigation.py",
+   "size": 14128,
+   "sha256": "937f6dbf85679322d78c3d946192bf62ba9b42b33e1983b66e1d48d817086bad",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/tcm_dude_style_pool.py",
+   "basename": "tcm_dude_style_pool.py",
+   "size": 15537,
+   "sha256": "627edcc8bc6eb51822c1b2f7a916d6e698883585153f38064f80fce6fe8b143f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/tcm_target_enrichment.py",
+   "basename": "tcm_target_enrichment.py",
+   "size": 9600,
+   "sha256": "7ba45c2b85afb7cc7b02a07415cb43148103be36dc01142effd8fd5decb0ca37",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/top10_slot_mechanism.py",
+   "basename": "top10_slot_mechanism.py",
+   "size": 7444,
+   "sha256": "5cad8c321beb16b8f2fa31b550e79cf47a31d53f2aa07531713780b96c26fdb3",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/ultimate_pipeline.py",
+   "basename": "ultimate_pipeline.py",
+   "size": 24793,
+   "sha256": "e958aa6cdec2e988ad218e96f0de7cf2d3f6e1c54690fcd23f02945c7b2cdf0c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/upload_to_zenodo.py",
+   "basename": "upload_to_zenodo.py",
+   "size": 8412,
+   "sha256": "8150acedd502307916c80ea203e1c8b56d91b00ed0025d90bdd64c57a0681e65",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/scripts/zenodo_audit.py",
+   "basename": "zenodo_audit.py",
+   "size": 11115,
+   "sha256": "441112674813ebf88021bb3aa1b893b80ea57cd597ca22d9f7af01feb79860de",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/docs/ANALYSIS_REPORT_v5.52.0.md",
+   "basename": "ANALYSIS_REPORT_v5.52.0.md",
+   "size": 8990,
+   "sha256": "1f09c9140a644b5e8d71bd4b0b9b00f49c6a878001b9a33549129bc0579eb006",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/docs/CHANGELOG_v5.46_v5.48_retracted_claims.md",
+   "basename": "CHANGELOG_v5.46_v5.48_retracted_claims.md",
+   "size": 3901,
+   "sha256": "2fa2606d011de830c3fe417c73cc490fcd604c7858912995f4f9874db57dbfad",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/docs/PAPER_VERSION_v5.52.md",
+   "basename": "PAPER_VERSION_v5.52.md",
+   "size": 3385,
+   "sha256": "be58e42e869e8a079dc536ba078bc6363acf5e04470be6c6116e0edb01be5457",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/docs/REPORTING_CHECKLIST.md",
+   "basename": "REPORTING_CHECKLIST.md",
+   "size": 3014,
+   "sha256": "47d7fd524d873ea50e0e70d889aff99c12ebc2072148c597e23d08a5b710af44",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/aglycone_delta_threshold.json",
+   "basename": "aglycone_delta_threshold.json",
+   "size": 2427,
+   "sha256": "1161ce3f86ed2ee17bb32c7c6a3aebc32e536100634a2ea04a700552c04a9c0a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/applicability_auc_link.json",
+   "basename": "applicability_auc_link.json",
+   "size": 1028,
+   "sha256": "38ae77a9f6d6d5c8d91a8ff4c7c8054dcb1c77a5dc64a43ab9248dbb303d4b78",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/applicability_gate.json",
+   "basename": "applicability_gate.json",
+   "size": 923,
+   "sha256": "c9f4bd54ff8945abf0d3b28703abf37125b1e454a594b2cb309419f783644ea7",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/audit_selfmatch_all.json",
+   "basename": "audit_selfmatch_all.json",
+   "size": 17019,
+   "sha256": "23fe96245e9682ae5e1dd3048c2fcce1c26ef61ac297837bb63e592cb3d65d5f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/bedroc_primary.json",
+   "basename": "bedroc_primary.json",
+   "size": 828,
+   "sha256": "0abd0f7aa9ea85421fcc975b0ac38eb5b8823f13da8fcc2901516ac59704f7ff",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/blind_test_dude.json",
+   "basename": "blind_test_dude.json",
+   "size": 28961,
+   "sha256": "7fc6f41c892bab3b3b540a75446ca513930e85dfab857dd1cf998353140907ff",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/butina_casf.json",
+   "basename": "butina_casf.json",
+   "size": 39837,
+   "sha256": "0b09997ce756a42e77140c97bfa9a07d22e84800af0f620cbc5f9431641c8c29",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2007_holdout_audit.json",
+   "basename": "casf2007_holdout_audit.json",
+   "size": 2087,
+   "sha256": "9658e86b214eea535a85e3c117d34ee0cc5a124b0f1eff4c9d7024319aa4a89d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2007_holdout_scoring.json",
+   "basename": "casf2007_holdout_scoring.json",
+   "size": 806,
+   "sha256": "d1144d8fe6707f035da8ee2195eadd88c36daf5d43f70950a3e4036ea3e6164f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2016_confound_audit.json",
+   "basename": "casf2016_confound_audit.json",
+   "size": 2119,
+   "sha256": "75308185b30da060b6ed5964e0b4a35de747a11057624ea34e30448da42d70ce",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2016_confound_audit_all.json",
+   "basename": "casf2016_confound_audit_all.json",
+   "size": 2261,
+   "sha256": "c449b057163ac4a05d0665c1f7235d62afa629a009c64e54addb7935095e4b0a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2016_manifest.json",
+   "basename": "casf2016_manifest.json",
+   "size": 1171,
+   "sha256": "3f8acc7d83043fec5c7bd5f130aa51a97a686c1d61e797a1f3c046149b9d15bc",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2016_scoring_power.json",
+   "basename": "casf2016_scoring_power.json",
+   "size": 781,
+   "sha256": "ab21faedf3c0958aa82f0e95526fcdaa75e9cc734559de9c64d51ee636014841",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/casf2016_scoring_power_all.json",
+   "basename": "casf2016_scoring_power_all.json",
+   "size": 779,
+   "sha256": "8cca70b73b61d9b6bc455bca433f4e459869e1a8ea6c266d24901d5f1110e224",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ceiling_reverse_test.json",
+   "basename": "ceiling_reverse_test.json",
+   "size": 34725,
+   "sha256": "fd4b460f136af31622616fc6e91d4c7196773434927187871169d65dd62394ca",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/chem_space_coverage.json",
+   "basename": "chem_space_coverage.json",
+   "size": 10523,
+   "sha256": "7079bd338a7586d3c3f5fb425f7df1dfb557774c44100e96b940be913fc97529",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cnn_train_leak_check.json",
+   "basename": "cnn_train_leak_check.json",
+   "size": 12099,
+   "sha256": "c3902959e526c2ec0be24199e6b6cc717aa602c4e8121df06306df9db2b139d9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cnn_vs_ecfp4_egfr_full.json",
+   "basename": "cnn_vs_ecfp4_egfr_full.json",
+   "size": 1573,
+   "sha256": "a098aecbdd4d92aa92a89d8e69a3d01fd3bd0ccd7d9ee0173bba548422d25a21",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cnn_vs_ecfp4_egfr_partial.json",
+   "basename": "cnn_vs_ecfp4_egfr_partial.json",
+   "size": 568,
+   "sha256": "a932cc743a06b50e0b3eaff0b6e66115137f38cda2d0dfb7e4e0a6be83928ff7",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cohesion_p90_validation.json",
+   "basename": "cohesion_p90_validation.json",
+   "size": 9079,
+   "sha256": "f41c2b95ac94d56ac3a964257db81946d7f4fe6bd2d93e3bbd941cb05ae1b7c2",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cohesion_prereg.json",
+   "basename": "cohesion_prereg.json",
+   "size": 1419,
+   "sha256": "245a46251a07091a116a20fd1ad33aa2f26dfa4a7e2eeeebd09989a6fc580ed1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/consensus_rescoring.json",
+   "basename": "consensus_rescoring.json",
+   "size": 939,
+   "sha256": "8d177216705c4300428d65f7a883d72863a22b8dc5c4b94ea803f4f4e9ea96c1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/covalent_check_pilot.json",
+   "basename": "covalent_check_pilot.json",
+   "size": 267,
+   "sha256": "4a1b59aa169e07142ca97227b8fdcb46509d641eda5dc2ff72b18436115fab4c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cox2_bindingdb_validation.json",
+   "basename": "cox2_bindingdb_validation.json",
+   "size": 454,
+   "sha256": "2f2ff7ed19e6cfe9c3db0982df4d3a1e820c66aebf827943742b4d7bdca685ab",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/credibility_report_EGFR.json",
+   "basename": "credibility_report_EGFR.json",
+   "size": 75874,
+   "sha256": "3c084b208e1b397256818989874c3294529bc8c5b3b3e5f05254676b20b972db",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/crossfamily_cnn_test.json",
+   "basename": "crossfamily_cnn_test.json",
+   "size": 1181,
+   "sha256": "ad9c2b15be9b983f81c7e3e91ce23aa9af07aaceb90df9ab0cd0203de6fa914b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/crossfamily_signal_test.json",
+   "basename": "crossfamily_signal_test.json",
+   "size": 969,
+   "sha256": "bbeff610c96c6ac78f4e552359603b5263b98c2562aa84b6998bec6cdf45a064",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cross_decoy_validation.json",
+   "basename": "cross_decoy_validation.json",
+   "size": 249,
+   "sha256": "95a42f41e6cc18c297ea56f4f32d65821fff0e5fe540f5ee33579020ddbd7ad9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cross_scorer_gradient.json",
+   "basename": "cross_scorer_gradient.json",
+   "size": 11674,
+   "sha256": "4b22310ed8458b2d3a056b7f205cf78af5cbe76fafe7b85f73895adc4f436eb1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/cross_target_selectivity.json",
+   "basename": "cross_target_selectivity.json",
+   "size": 827,
+   "sha256": "b943475c4a6c7095c0445ceb60f0bad1df0fd2774dbcb49178eb05497e0b2b3a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/decoy_gradient_absolute.png",
+   "basename": "decoy_gradient_absolute.png",
+   "size": 122267,
+   "sha256": "a7b3d447e1c13feed41e87b62042a9d2b9b1a1fafaca9ba96a214c6cba616637",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/decoy_similarity_gradient.json",
+   "basename": "decoy_similarity_gradient.json",
+   "size": 15334,
+   "sha256": "1006d888441058bb0b9ce3ce85d42507c442419fdf7a45980502ae07a572a452",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/decoy_similarity_gradient.png",
+   "basename": "decoy_similarity_gradient.png",
+   "size": 116887,
+   "sha256": "24fc28b7ddd29086d2783ba542a23919a2b1f67519a77194ddec36c334221094",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/decoy_similarity_gradient_absolute.json",
+   "basename": "decoy_similarity_gradient_absolute.json",
+   "size": 16406,
+   "sha256": "67e4fbb3902ea80fc8c5b4cc3ef2f262432cf1e88c5fa3c5cc5cdc1a4d4f1fac",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/descriptor_prereg.json",
+   "basename": "descriptor_prereg.json",
+   "size": 2281,
+   "sha256": "0f91a898c8e46fde148ac8b616745692abf536eadc3a85ea823baea0b252bd9b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/descriptor_validation.json",
+   "basename": "descriptor_validation.json",
+   "size": 10008,
+   "sha256": "19f5e8159bdbb7b171f2379f49377b2946af254b561bc96ba75dfbbbd23ec23d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/dual_channel_split_validation.json",
+   "basename": "dual_channel_split_validation.json",
+   "size": 34832,
+   "sha256": "c68ccef5228e655973c3bd28739a2b3a34548a4c1c272edd751aae35484f8da9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/early_enrichment.json",
+   "basename": "early_enrichment.json",
+   "size": 392,
+   "sha256": "41e1c4f927dc0f02009ea35e568bdfcbe747eae55ca111b92864f1aab9f5ef0b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/early_enrichment_per_target.json",
+   "basename": "early_enrichment_per_target.json",
+   "size": 2976,
+   "sha256": "11b49d09137fb7e9affd95f70abcd94133268ff4ed6004cb82ee14b2dd862ce1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ecfp4_baseline.json",
+   "basename": "ecfp4_baseline.json",
+   "size": 89506,
+   "sha256": "0b5d5653e03c68a2bcdd804cba78850182eddc6c4583ff78192e499fd54ea5c6",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ecfp4_cnn_fusion.json",
+   "basename": "ecfp4_cnn_fusion.json",
+   "size": 194,
+   "sha256": "71a86ec324ddb0e5b57ca4dac074ddb0cc89449ed603d3cbed6303f20f24093e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ecfp4_cross_target.json",
+   "basename": "ecfp4_cross_target.json",
+   "size": 958,
+   "sha256": "f1a4e543149ed41ebc564a7f6d4dd2dfdd4c0edff926cd0518456cb2066c1896",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ecif_pdbbind.json",
+   "basename": "ecif_pdbbind.json",
+   "size": 228,
+   "sha256": "6541e047526d7353b189ac96ac498b9d70d2abcf0cfc7aa2b886ddd4abddbdb9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ecif_rescoring.json",
+   "basename": "ecif_rescoring.json",
+   "size": 330,
+   "sha256": "2b9a1a31c27f974eb97a9462827126a18aad94abbe1315f2688af1744c414f53",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ef5_with_diversity.json",
+   "basename": "ef5_with_diversity.json",
+   "size": 8237,
+   "sha256": "da590f9f0c1d1951fa1c094bea401941598cc60e1579f80cf3af0b1ebc1f9812",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/egfr_full_bootstrap_ci.json",
+   "basename": "egfr_full_bootstrap_ci.json",
+   "size": 643,
+   "sha256": "f1a362ee8c8c21cc338ea66d9a44fbe7719a44a7c032888eb1bcb120197deb04",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/enrichment_report_bundle.json",
+   "basename": "enrichment_report_bundle.json",
+   "size": 1001,
+   "sha256": "4050982b6a377e1d83ea75a9408ab73460199633a0b148b06376453c3eb6c1c4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/family_transfer.json",
+   "basename": "family_transfer.json",
+   "size": 1197,
+   "sha256": "c0a1a167507230eb67154591cd23a34aa2f635f7411173b663ff4179dcf4491e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/fig1_gradient_and_efficiency.png",
+   "basename": "fig1_gradient_and_efficiency.png",
+   "size": 252732,
+   "sha256": "8cff2c6a94b8231623f8e377da79c128d726dd86cc5750ee1a7d262cf347a57f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/fig2_cross_scorer.png",
+   "basename": "fig2_cross_scorer.png",
+   "size": 131021,
+   "sha256": "f7b13b3240e42446db7f24729a11e7fbe14a909e0619b83b2595ffc9af1681f4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/flavonoid_expansion.json",
+   "basename": "flavonoid_expansion.json",
+   "size": 1414,
+   "sha256": "67b7aa24f2df58351d2f0599fc110911faa3a1eefd24d739b4967d1768a2d9a1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/flavonoid_expansion_CHEMBL203.json",
+   "basename": "flavonoid_expansion_CHEMBL203.json",
+   "size": 1414,
+   "sha256": "67b7aa24f2df58351d2f0599fc110911faa3a1eefd24d739b4967d1768a2d9a1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/fpocket_xcheck.json",
+   "basename": "fpocket_xcheck.json",
+   "size": 1570,
+   "sha256": "1f65510d043736561e237e72fabe44f4471791f9ccc15c35c1dfb495d7ca036e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/gfn2_estrain.json",
+   "basename": "gfn2_estrain.json",
+   "size": 171,
+   "sha256": "901db49214d6f8c19c184ee930bc9b0af49a58dd09fad48a7b92cb237874e60b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/glycoside_strip.json",
+   "basename": "glycoside_strip.json",
+   "size": 2547,
+   "sha256": "c21b479a7d44ef0a1091f0ab2bf61ac526d6245572053672e2f21f8ea5f09911",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/gnina_cnn_rescoring.json",
+   "basename": "gnina_cnn_rescoring.json",
+   "size": 1225,
+   "sha256": "840cd1a721aef968ab0a612f7dd876e2d880b927520314bfbca8e98bcfe6834e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/gradient_multi_prereg.json",
+   "basename": "gradient_multi_prereg.json",
+   "size": 1246,
+   "sha256": "156bcb11152abe9d2d7b2a1d4cee6c70be110e4369babd3dc9e7fa130db3c817",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/gradient_multi_target.json",
+   "basename": "gradient_multi_target.json",
+   "size": 33593,
+   "sha256": "6da776c0b5000f058dad23990c10ab275e79f5ecbf31a7c6da6259b9b86109f1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/hard_decoy_plif.json",
+   "basename": "hard_decoy_plif.json",
+   "size": 245,
+   "sha256": "1e45f89efeddf61688d00962ee4745a63298855383c8d273fe1a471282a86262",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/holdout_enrichment.json",
+   "basename": "holdout_enrichment.json",
+   "size": 1994,
+   "sha256": "4ed0cda151163229d3dfc9a638c42aadcccd0dab6bb0b30cc09726bbfd7f5f42",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/holdout_validation.json",
+   "basename": "holdout_validation.json",
+   "size": 41315,
+   "sha256": "db1005696b80a6da42382cac5fe8675984f6562350c3b9f53203ff97827ddef9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ic50_blind_test.json",
+   "basename": "ic50_blind_test.json",
+   "size": 365,
+   "sha256": "713145eeca1ec79ac89773d237667ddbccaf5b748dfeb74ba940921bf6dd8eb0",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ic50_multi_target.json",
+   "basename": "ic50_multi_target.json",
+   "size": 876,
+   "sha256": "50a23831cade0c65f7285e2f58dd8f51b6490a80b5b991d46a3bafe5cbc0c5cb",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/joint_eval_matrix.json",
+   "basename": "joint_eval_matrix.json",
+   "size": 2665,
+   "sha256": "e25c36d59edbefa4eed0a0335f885d7f96f32e4a2b78746397b46ebd6bb881f0",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/key_residue_match.json",
+   "basename": "key_residue_match.json",
+   "size": 106441,
+   "sha256": "b4b444f58f24b85a23feb9304cbfc3870d1145725edc28c82152c39e79b3950d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/leak_rcsb_verify.json",
+   "basename": "leak_rcsb_verify.json",
+   "size": 2396,
+   "sha256": "0f68c67e301d3f7ebb6476cce050700293cf9be78e2bcfc48c596acb478f5720",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/lit_pcba_leakage_control.json",
+   "basename": "lit_pcba_leakage_control.json",
+   "size": 13762,
+   "sha256": "3b7781688afbb5893aa989bf226b4345111593fe55b39acbe64bbbd93d3c6eda",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/lit_pcba_multi_pool.json",
+   "basename": "lit_pcba_multi_pool.json",
+   "size": 17725,
+   "sha256": "b5b1029e0abd3e9cbb42f3f46ac43f83055da11421689808710fe788ca63c142",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/lude_equivalent.json",
+   "basename": "lude_equivalent.json",
+   "size": 1255,
+   "sha256": "b1250b47140d383e33cfed08c9a50109d650b6a91b505cee941e56dd2375f420",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/matrix_threshold_sensitivity.json",
+   "basename": "matrix_threshold_sensitivity.json",
+   "size": 1089,
+   "sha256": "a4966a9b1bc0e2b63e100530d848445e2e41998e9dae9e5dd790ef1414577c27",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/mechanism_tags.json",
+   "basename": "mechanism_tags.json",
+   "size": 182355,
+   "sha256": "588013405f71b450efd340cc9532559f408724a3dfc08cfb23da28350dc4b7ff",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/metal_scan_casf.json",
+   "basename": "metal_scan_casf.json",
+   "size": 10211,
+   "sha256": "74b822905a2f8bb1c32f2015ffddc3d31deae3959aef70e70330465883306687",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/mmgbsa_night_full.json",
+   "basename": "mmgbsa_night_full.json",
+   "size": 35879,
+   "sha256": "0d254e7f661c2bb44df459abafdc446b1af59c84b5ef90a31f277d05db8d7fbf",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/mmgb_lite_batch.json",
+   "basename": "mmgb_lite_batch.json",
+   "size": 9356,
+   "sha256": "170e77f1bbe47bdac5acbe90c620229dc2c80c79c6babb5636afba8d6d2d9472",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/mm_energy_all.json",
+   "basename": "mm_energy_all.json",
+   "size": 333379,
+   "sha256": "038c6a12a4ad3966eb2e42e8b93c3d7fb8b3f45c7eaebb842a7e303742e9bdd0",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/mm_energy_batch.json",
+   "basename": "mm_energy_batch.json",
+   "size": 12651,
+   "sha256": "c6740f69dbcc2e357323284e120f1e6bfd9572a42074e9d026fd323a46613bc6",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/nan_audit.json",
+   "basename": "nan_audit.json",
+   "size": 80,
+   "sha256": "6e59d22b3e6eb324fa4c2434d77cc66ea46978a83b9af7d486e02c8464250c23",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/nha_bias_check.json",
+   "basename": "nha_bias_check.json",
+   "size": 205,
+   "sha256": "62fa6407ed404f71e69eb04ef4bc8844feee2fe8bff9667b7689daad1e10181b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/null_calibration.json",
+   "basename": "null_calibration.json",
+   "size": 10152,
+   "sha256": "99364d9636914f6201c386802591031063e273709e5f55cf8cab9354d420ac7e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/null_power.json",
+   "basename": "null_power.json",
+   "size": 5037,
+   "sha256": "e1a271d6756aece2110ac109145c30db22a4daf4515841385f10ff66460d24ae",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/p90_prereg.json",
+   "basename": "p90_prereg.json",
+   "size": 3941,
+   "sha256": "8596bd62881f2c80a58e62c941cf6118af9d2526e480631b932dfa57f7751de1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/p90_validation.json",
+   "basename": "p90_validation.json",
+   "size": 4389,
+   "sha256": "08cb8c348988705197a45135f0af29966c8b6aea7b09fc1971cd9639ed58bc18",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pains_ablation.json",
+   "basename": "pains_ablation.json",
+   "size": 2841,
+   "sha256": "03f36faad50ab587b152b84c49cea34ac9bfbb4194520ce81fc4df3b085bfd83",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pains_auc_control.json",
+   "basename": "pains_auc_control.json",
+   "size": 515,
+   "sha256": "aef936a5a82a5a7a317e5e11e03590b6f7051f7cf7ed2f10b8ec1a23469421ef",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pains_positive_attribution.json",
+   "basename": "pains_positive_attribution.json",
+   "size": 1312,
+   "sha256": "f67f8829ddeb1a92cae3bb9f46ec2ee89bdc3e9e89d60b7e2d6bd80030796462",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pains_subtype_stratified.json",
+   "basename": "pains_subtype_stratified.json",
+   "size": 1765,
+   "sha256": "40d85acb2df4d61aa9987b8fca941c2ff19b2fd88546a2134adaee4d0070fc9b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pan_target_risk.json",
+   "basename": "pan_target_risk.json",
+   "size": 4941,
+   "sha256": "79340a6eb40f74616cbd4d535d7d3145ffb3bc0022d76d62a22c7af3748b9719",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pan_target_risk_4t.json",
+   "basename": "pan_target_risk_4t.json",
+   "size": 8705,
+   "sha256": "97652ffc734f9761da70f232252530f626f1d22dd413dbb5397e598672fc4c63",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pdbind_internal_similarity.json",
+   "basename": "pdbind_internal_similarity.json",
+   "size": 943,
+   "sha256": "1b21ea5537f686213808dc3ffa2cd4f205ec640827e169577abba54d0d922c00",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pharmacophore_crossfamily.json",
+   "basename": "pharmacophore_crossfamily.json",
+   "size": 669,
+   "sha256": "9284f899f8001e2551120d81626114fb1ced75fe515fe5ea566c20677cb43def",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pharm_ef5.json",
+   "basename": "pharm_ef5.json",
+   "size": 303,
+   "sha256": "dfa1d66c5ec9049ebff4315d7ec0afceedf85ee721b0d33c08a9ca5ee4e5c0c2",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pharm_fusion.json",
+   "basename": "pharm_fusion.json",
+   "size": 645,
+   "sha256": "40191e2832f46731f44ff72755e952d4a26866b1b43b9ad16768549b4d05a8c4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pharm_fusion_ci.json",
+   "basename": "pharm_fusion_ci.json",
+   "size": 494,
+   "sha256": "24384fef80ddc8cd6d1c1736ec4b81fa5778469296c6089919b7c60d4318386e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/ph_regaloside_a.json",
+   "basename": "ph_regaloside_a.json",
+   "size": 786,
+   "sha256": "7291123e89c40dd7118ad654c614f35c3b18276fe646932699c6463b5c3e0e11",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pi_audit_2007.json",
+   "basename": "pi_audit_2007.json",
+   "size": 422,
+   "sha256": "daed5ab1e1410ab5f4f3cecf48efd38c651b6702b8faf46b171d08d221b977fa",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pi_audit_2016.json",
+   "basename": "pi_audit_2016.json",
+   "size": 422,
+   "sha256": "2bc17a526a6a0a8a080302780fae03d127ebe49c859639fc1526342ac12ffc6d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/plif_matched_full.json",
+   "basename": "plif_matched_full.json",
+   "size": 100333,
+   "sha256": "0f2b1486d7812fd91e6a2c63adb0db63fe690fb535238c1acd651edbe541db43",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/plif_matched_pilot.json",
+   "basename": "plif_matched_pilot.json",
+   "size": 28788,
+   "sha256": "5445da88c69ce8802a4203d10d16d7524fcef614ac900e56c4683537b3efaefc",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/plif_rescoring.json",
+   "basename": "plif_rescoring.json",
+   "size": 562,
+   "sha256": "53340db5712686ddad37049671a2bc4144cc82523528dd1b88549b63bce4cc6f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pocket_complementarity.json",
+   "basename": "pocket_complementarity.json",
+   "size": 672,
+   "sha256": "0d611a977efa19600ffd851298ae4ea081b58bc8d67534bfa13b7e1a312004ab",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pocket_pharmacophore.json",
+   "basename": "pocket_pharmacophore.json",
+   "size": 74919,
+   "sha256": "df0c8be5b1f05e57ff0aa98e449956f48b2e83c84ecd71e5105184968aa12425",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pool_diagnostic.json",
+   "basename": "pool_diagnostic.json",
+   "size": 1561,
+   "sha256": "d16b9d544cabf8a51ab19bac76b392a957a8c42d43ac28ae5e5ff580dcc86cce",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/pose_sanity_relax.json",
+   "basename": "pose_sanity_relax.json",
+   "size": 157541,
+   "sha256": "89a40f3a8906a2c415be789111dc7d58c29372f1d2cb7dcc0662cb08fd46da74",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis.json",
+   "basename": "power_analysis.json",
+   "size": 4350,
+   "sha256": "ea1c1537812bde9941bd6aec66822f53d48e4bd383b26b93c7116325d4c10fc5",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_CDK2.json",
+   "basename": "power_analysis_CDK2.json",
+   "size": 4338,
+   "sha256": "5fb23a0a7650aae6e1904985857de1c364a60123ceabb02282162be1184837fc",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_cross_library.json",
+   "basename": "power_analysis_cross_library.json",
+   "size": 3904,
+   "sha256": "23f8c08f4d8adece3ccd66f9665f88bbc44f5c82e13665846ad31076011261ce",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_customlib.json",
+   "basename": "power_analysis_customlib.json",
+   "size": 4329,
+   "sha256": "dfa32f5acebb6b8ff29bb19e6eb1049337cfba5fae153c74b28d10e4839a35d9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_library2_chembl.json",
+   "basename": "power_analysis_library2_chembl.json",
+   "size": 12875,
+   "sha256": "585193bf03ec8e21f82f3de8d4f27d0d30ca7774e6c7b012e06842dc8d7a1902",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool100.json",
+   "basename": "power_analysis_pool100.json",
+   "size": 4339,
+   "sha256": "6d9d2c70de69fdb045c1b7843696993bbccc4ceaa25fd5ccacbc83eeb1dfb368",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool100_s12.json",
+   "basename": "power_analysis_pool100_s12.json",
+   "size": 4338,
+   "sha256": "b89fb0df5dbc3fa3798ef74f78285a586b2668c41749b2b2dee2edb650b066c9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool100_s13.json",
+   "basename": "power_analysis_pool100_s13.json",
+   "size": 4343,
+   "sha256": "95483173de5a1a4719f2bd51735a4e3d42e7875e14ee76f23cf58dc81f6afd99",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool120.json",
+   "basename": "power_analysis_pool120.json",
+   "size": 4359,
+   "sha256": "2747654ee46da5220e428aeddffb2ea13e7d40c58af6146e6b1e507d53cc67c4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool120_s12.json",
+   "basename": "power_analysis_pool120_s12.json",
+   "size": 4358,
+   "sha256": "144f483d469575da50a9b4fc7e13926d18c121e19245bb8d2336d305a97ea172",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool120_s13.json",
+   "basename": "power_analysis_pool120_s13.json",
+   "size": 4341,
+   "sha256": "984b3ce44b06cc6e6d14b6fe60fe0f4d3e2800753e5a9dc2a1b9b97dfc9fce3c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool160.json",
+   "basename": "power_analysis_pool160.json",
+   "size": 4348,
+   "sha256": "a5cada3584768936cd2043dc5e3aa6e44dd186845ca1adb2bb0474e27fa0d830",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool160_s12.json",
+   "basename": "power_analysis_pool160_s12.json",
+   "size": 4340,
+   "sha256": "c66386b014e5f93500e7b7fd46cc3396bc447e12550f879ddee09936379d6b64",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool160_s13.json",
+   "basename": "power_analysis_pool160_s13.json",
+   "size": 4346,
+   "sha256": "496ce8a7e5e0cf75948110f57b99b47460ac6e147f696942daaa3d5d6cd41c70",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool60.json",
+   "basename": "power_analysis_pool60.json",
+   "size": 4323,
+   "sha256": "74ad4119ebf78a17b58e4d3a2fac5a340cd76f00b4355f6ff6b7e44180c1b448",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool60_s12.json",
+   "basename": "power_analysis_pool60_s12.json",
+   "size": 4316,
+   "sha256": "8b47a77d69855af6306985cd0e9d03fc9561baab5542a0d4377747a45789859d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool60_s13.json",
+   "basename": "power_analysis_pool60_s13.json",
+   "size": 4316,
+   "sha256": "45568ffa0303ef44de65de3211d3e15c2ceb5468c6f5b746252d319cf2d33505",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool80.json",
+   "basename": "power_analysis_pool80.json",
+   "size": 4317,
+   "sha256": "8e5041a9fdae575c9a3aea77e9988b164cec6c12d95452db4fd47d1c3249b5d9",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool80_s12.json",
+   "basename": "power_analysis_pool80_s12.json",
+   "size": 4357,
+   "sha256": "0e168c15c3ecad34637d35bfdd6f1c45211fe625739144aee5914db51ba916c4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_pool80_s13.json",
+   "basename": "power_analysis_pool80_s13.json",
+   "size": 4320,
+   "sha256": "595771682648f76a9d78bbb19cf79bc204d581ed8d75b55527a45961d2f915f2",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_s12.json",
+   "basename": "power_analysis_s12.json",
+   "size": 4347,
+   "sha256": "34f06c957c7ad83b852d609e244fe1a43086e4af7e9cfbe717db9f9d2e21ef6c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_s13.json",
+   "basename": "power_analysis_s13.json",
+   "size": 4347,
+   "sha256": "92e9da6a254f0afccc112d384fb7545a44acbb687fef2c4646bec38e2f1fd8c1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_scale_sweep.json",
+   "basename": "power_analysis_scale_sweep.json",
+   "size": 3952,
+   "sha256": "42a550b0c9bda7acfe48f3e9ef2d63f055043086caf9a29ff5a9a30e1d9275b2",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/power_analysis_VEGFR2.json",
+   "basename": "power_analysis_VEGFR2.json",
+   "size": 4355,
+   "sha256": "f7c4712e50d837a9a8b0a0e5b46a052f2c12816e15c3435d39929bc715d26165",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/prolif_rescoring.json",
+   "basename": "prolif_rescoring.json",
+   "size": 244,
+   "sha256": "efd5dea6c83ab4f8390b683518237dea1d325fb6b6bee530356febac8730a6b5",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/prospective_equivalence.json",
+   "basename": "prospective_equivalence.json",
+   "size": 4131,
+   "sha256": "e8ede84c47ac83d7c2f525c6d1a913581c48f2e8848b2e753f98c15d0584824a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/public_data_crosscheck.json",
+   "basename": "public_data_crosscheck.json",
+   "size": 1797,
+   "sha256": "ce9b631438fb56b409606a646d81792cf1777dc27875f7866a82f943532815b6",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/rank_fusion.json",
+   "basename": "rank_fusion.json",
+   "size": 357,
+   "sha256": "0fda1cbe9240e50443129f656a79d0caaa7bf456183f48c2dfc814def041a8d1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/rf_rescoring.json",
+   "basename": "rf_rescoring.json",
+   "size": 353,
+   "sha256": "9a9371f3f752c26efbb9d17888908671a971cb2571d465e99bb99af07d62152a",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/rho_vs_diversity.json",
+   "basename": "rho_vs_diversity.json",
+   "size": 4772,
+   "sha256": "ed465c61a401eaae99f80b1b2012d6f2fd00405856e90512634ba99e9e52c58b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/scaffold_risk_report.json",
+   "basename": "scaffold_risk_report.json",
+   "size": 1895,
+   "sha256": "053cb5942aaf04631efeb8f62e3886889b05ab15c05e5aeefb498a98611d6654",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/scaffold_vs_sidechain.json",
+   "basename": "scaffold_vs_sidechain.json",
+   "size": 5523,
+   "sha256": "6274417d70340610db50a92b62e6c98fbfa2a8b260290494eeb0b85a0effd536",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/scorecard.json",
+   "basename": "scorecard.json",
+   "size": 2019,
+   "sha256": "25487607f81fbfade62f1d0e450314c0513fb7f41c7d5de9383c4d7be305027d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/screening_decision.json",
+   "basename": "screening_decision.json",
+   "size": 8567,
+   "sha256": "b8a8f0980d4edcd65a9530e054e2b802b399bdca5a14e11fbd86c8e2cd211503",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/screening_decision_degraded_demo.json",
+   "basename": "screening_decision_degraded_demo.json",
+   "size": 2223,
+   "sha256": "749a5d05799dfd7ee33056733b63c48a63a48206eab929a94dd4618034dfe5f1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/screen_advisor_EGFR.json",
+   "basename": "screen_advisor_EGFR.json",
+   "size": 1243,
+   "sha256": "f48cb1fa516802098b1c133f166647b479e46ece0ab64e320567ad303967d620",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/selectivity_test.json",
+   "basename": "selectivity_test.json",
+   "size": 739,
+   "sha256": "1fca90e7f347848c4b32d25acb66eccfdb205086ce8b27bedc7e2134e23ad51d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_chem_penalty.json",
+   "basename": "shape_chem_penalty.json",
+   "size": 1207,
+   "sha256": "0a9d00f1ff1930d760c2afd7fb9fc1d864376e10eb804b92c5c7c7a1a1a8c917",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_chem_penalty_loo.json",
+   "basename": "shape_chem_penalty_loo.json",
+   "size": 1215,
+   "sha256": "52df2301ac4b06926dcbcfbc1441e0fd0dde2d9f47e81371541f9776e1ab15d4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_dist_cache.json",
+   "basename": "shape_dist_cache.json",
+   "size": 59205,
+   "sha256": "8c8e62166c0501a390ad14376b7bd3a9e7befbc880aca3383bd476fd103b552f",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_rescoring.json",
+   "basename": "shape_rescoring.json",
+   "size": 702,
+   "sha256": "7c3a5269e51d87fcb69e1448f5fdabf69942be6bbe68ca5cad83a7170ba9f688",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_rescoring_etkdg.json",
+   "basename": "shape_rescoring_etkdg.json",
+   "size": 789,
+   "sha256": "7d6b606cd086d51ff9e92806fe1556d97b8d4ae8a8b099c2d393dffc7b2e06cd",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_rescoring_etkdg_unstable_filtered.json",
+   "basename": "shape_rescoring_etkdg_unstable_filtered.json",
+   "size": 789,
+   "sha256": "57c03771b65b5534a2a09ef1c27c183fcd79306a06bc9cba49d6219ecf4d02c0",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_rescoring_final.json",
+   "basename": "shape_rescoring_final.json",
+   "size": 787,
+   "sha256": "24a1427c225b2f5ae83441e5e2385b9376035ad7b6d2d1bdd5c04457f0e9d2ce",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/shape_rescoring_loo.json",
+   "basename": "shape_rescoring_loo.json",
+   "size": 699,
+   "sha256": "541d5d9282a7c8d50b63808b4c249899c2dfbbda2c6a71d91a86ea52e8880a07",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/signal_navigation.json",
+   "basename": "signal_navigation.json",
+   "size": 4787,
+   "sha256": "217c34e0c8beb7b9f7d069bc8f784505c927d490a1ca86c333cdb1b2f02614a4",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/signal_navigation_pic507.json",
+   "basename": "signal_navigation_pic507.json",
+   "size": 4407,
+   "sha256": "ac8e155b958fe6f26758ecfd940c8b1d6ab31a56f102a3db49ca228fa47aa3f3",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/sim_metric_stability.json",
+   "basename": "sim_metric_stability.json",
+   "size": 2485,
+   "sha256": "537d1d027c8fe59a0801cb4b25aa3d7d66fa4088edf7bc20b0a2a3ba012795ca",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/skip_ecfp4_redefined.json",
+   "basename": "skip_ecfp4_redefined.json",
+   "size": 1348,
+   "sha256": "efeebb06fea2dc76e1dbd7f08edf11fbc3d1d2bf52249870f01be222870beb49",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/skip_ecfp4_test.json",
+   "basename": "skip_ecfp4_test.json",
+   "size": 1588,
+   "sha256": "6faef079d858aee5b1b319de1ceacf73cac3a5ae9eeed6a164bfe6ddda50652e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/strain_energy_all.json",
+   "basename": "strain_energy_all.json",
+   "size": 98753,
+   "sha256": "3658d70d2b1ead38d80eeefaec2dc6b9c574a0b64bd4424d5da619ac4faa325d",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/stratified_sampling_control.json",
+   "basename": "stratified_sampling_control.json",
+   "size": 4691,
+   "sha256": "7ec1956591bb86acdb78485efe81fbea801aae311bc30d57d40b4e5eee06d1b1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/tcm_dude_style_pool.json",
+   "basename": "tcm_dude_style_pool.json",
+   "size": 21860,
+   "sha256": "24f81de516d51551d33d6ce5b593bdc4c6a7f75169616599f4db8b6e5ae86ad3",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/tcm_ef_bootstrap.json",
+   "basename": "tcm_ef_bootstrap.json",
+   "size": 714,
+   "sha256": "3d6acc682ae09ec6d1ede3c5476f9f979ec019eca3d6660178eb7f1a192fc5cb",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/tcm_target_enrichment.json",
+   "basename": "tcm_target_enrichment.json",
+   "size": 2540,
+   "sha256": "89949fb32cc4fe22f11751ee9fc70cda2677af9bb05abae1ec98ebef68e4fb77",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/tcm_target_mechanism.json",
+   "basename": "tcm_target_mechanism.json",
+   "size": 451,
+   "sha256": "11aba6992d85f18bb78e6858d13b39fbc19f6693e19f1ba7fe03b70d156b53e2",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/threshold_sensitivity.json",
+   "basename": "threshold_sensitivity.json",
+   "size": 3014,
+   "sha256": "66d928636beed1e66aee245138283f7d06de1c1e8bb8dfa52795b24b774d3227",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/threshold_sensitivity_signal_navigation_pic507.json",
+   "basename": "threshold_sensitivity_signal_navigation_pic507.json",
+   "size": 3293,
+   "sha256": "de0cee363ebfad06b175a0ce60993f96c5ad1693dc20dd55ff8e5c95094e4259",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/top10_slot_mechanism.json",
+   "basename": "top10_slot_mechanism.json",
+   "size": 10375,
+   "sha256": "510c75c277c44634ea1d50d91d24ac15b01de97167edb61911244b0c96f26ad1",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/usrcat_blindspot.json",
+   "basename": "usrcat_blindspot.json",
+   "size": 2879,
+   "sha256": "e266584b2efe1ef1100780c2ebff52e809f03339d54ecbeac446a5625efe798b",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/vina_multitarget_nullity.json",
+   "basename": "vina_multitarget_nullity.json",
+   "size": 4215,
+   "sha256": "e7386c58b720d9897aa5f763eda0329d353127d3eb0ae431eb9a65826540266e",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/within_series_loo.json",
+   "basename": "within_series_loo.json",
+   "size": 6081,
+   "sha256": "88e21c263a0ddee088345ae1e859c0fb57290490998aac11cf2d5549b026143c",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/zenodo_audit.json",
+   "basename": "zenodo_audit.json",
+   "size": 69171,
+   "sha256": "1aa3aaea04b69e0f9b4e9e138cb7fde51868339aa6b8413003240b6610e978a5",
+   "kind": "bundle_member"
+  },
+  {
+   "archive_path": "tcm-docking-methods-v1.1.0-methods.tar.gz::tcm-docking-methods-v1.1.0-methods/datasets/zenodo_deposit.json",
+   "basename": "zenodo_deposit.json",
+   "size": 326,
+   "sha256": "e4ee35f174f10694bd84245782e8229de30a5a0b64d13a59e321046d28de607f",
+   "kind": "bundle_member"
+  }
+ ],
+ "member_comparison": [
+  {
+   "file": "leak_audit.py",
+   "local_path": "scripts/leak_audit.py",
+   "status": "DIFF",
+   "archive_size": 14939,
+   "local_size": 19411,
+   "size_delta": 4472,
+   "archive_sha256": "895a8bebc954ed75",
+   "local_sha256": "db229b11f7a005ef"
+  },
+  {
+   "file": "streamlit_app.py",
+   "local_path": "scripts/streamlit_app.py",
+   "status": "DIFF",
+   "archive_size": 2184,
+   "local_size": 4381,
+   "size_delta": 2197,
+   "archive_sha256": "be57e011f572f53f",
+   "local_sha256": "93dca9812f37ce0f"
+  },
+  {
+   "file": "README.md",
+   "status": "NO_LOCAL_COUNTERPART",
+   "archive_size": 7906,
+   "archive_sha256": "e2677fd0072c264f3c0b016dffb8b5dab17333e499adf786db7530127da1407b"
+  },
+  {
+   "file": "requirements.txt",
+   "status": "NO_LOCAL_COUNTERPART",
+   "archive_size": 16,
+   "archive_sha256": "99d390b53081620cce89c636d09b8875a8ee0ac7fdb165f626f8248ec3035157"
+  },
+  {
+   "file": "LICENSE",
+   "local_path": "LICENSE",
+   "status": "DIFF",
+   "archive_size": 1064,
+   "local_size": 1121,
+   "size_delta": 57,
+   "archive_sha256": "a0d627c6cdf5d8bf",
+   "local_sha256": "00de23b52ecfeb17"
+  }
+ ],
+ "method_scripts": [
+  {
+   "script": "holdout_validation.py",
+   "local_exists": true,
+   "local_size": 18590,
+   "in_archive": true
+  },
+  {
+   "script": "tcm_dude_style_pool.py",
+   "local_exists": true,
+   "local_size": 15537,
+   "in_archive": true
+  },
+  {
+   "script": "benchmark_blind_test.py",
+   "local_exists": true,
+   "local_size": 9747,
+   "in_archive": true
+  },
+  {
+   "script": "null_calibration.py",
+   "local_exists": true,
+   "local_size": 16430,
+   "in_archive": true
+  },
+  {
+   "script": "credibility_report.py",
+   "local_exists": true,
+   "local_size": 15695,
+   "in_archive": true
+  },
+  {
+   "script": "null_power.py",
+   "local_exists": true,
+   "local_size": 5192,
+   "in_archive": true
+  },
+  {
+   "script": "screening_decision.py",
+   "local_exists": true,
+   "local_size": 37843,
+   "in_archive": true
+  },
+  {
+   "script": "ef5_with_diversity.py",
+   "local_exists": true,
+   "local_size": 17484,
+   "in_archive": true
+  },
+  {
+   "script": "cohesion_p90_prereg.py",
+   "local_exists": true,
+   "local_size": 11530,
+   "in_archive": true
+  },
+  {
+   "script": "p90_prereg_validation.py",
+   "local_exists": true,
+   "local_size": 13847,
+   "in_archive": true
+  },
+  {
+   "script": "descriptor_prereg.py",
+   "local_exists": true,
+   "local_size": 16315,
+   "in_archive": true
+  },
+  {
+   "script": "gradient_multi_target.py",
+   "local_exists": true,
+   "local_size": 18491,
+   "in_archive": true
+  },
+  {
+   "script": "ultimate_pipeline.py",
+   "local_exists": true,
+   "local_size": 24793,
+   "in_archive": true
+  },
+  {
+   "script": "tcm_target_enrichment.py",
+   "local_exists": true,
+   "local_size": 9600,
+   "in_archive": true
+  }
+ ],
+ "counts": {
+  "n_archive_members": 211,
+  "n_method_scripts_absent": 0,
+  "n_compared_diff": 3
+ },
+ "verdict": {
+  "new_doi_required": false,
+  "covers_analysis_pipeline": true,
+  "basis": "归档内含打包的分析管线，且 10/10 方法学脚本在包内；CLI 与其 v1.0.2 快照的差异属版本演进，不影响分析管线的覆盖",
+  "must_retract": [],
+  "allowed_wording": "The DOI 10.5281/zenodo.24982154 points to the standalone LeakAudit CLI (vv1.1.3-methods), which implements the nearest-neighbour leakage audit described in §4.x; it does not contain the analysis code for §4.s–§4.v.",
+  "required_action": "无"
+ },
+ "caveat": "哈希比对只能证明『本地文件 == 归档文件』；『论文描述的方法 == 归档的方法』需要文件在场 + 逐段可复算，本审计用『方法学脚本是否在归档内』承担后半段。"
+}

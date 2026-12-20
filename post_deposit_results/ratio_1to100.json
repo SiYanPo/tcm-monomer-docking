@@ -1,0 +1,486 @@
+{
+ "design": {
+  "active:decoy": "1:100",
+  "n_pos_per_target": 18,
+  "decoys_per_bin": 200,
+  "protocol": "per-active; each positive ranked against its own bin's decoys; Top-10",
+  "chance": "10/(1+n_decoy)",
+  "source": "complete ChEMBL 37 reservoir (decoy_library_census_full.json)"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_pos_available": 8,
+   "tau_n10": -0.833,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.086,
+     "hits10_per_active": 8,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.119,
+     "hits10_per_active": 8,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.163,
+     "hits10_per_active": 8,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.216,
+     "hits10_per_active": 7,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 17.587
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.265,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 12.562
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.333,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 12.562
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.435,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 12.562
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.551,
+     "hits10_per_active": 4,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 10.05
+    },
+    {
+     "bin": 8,
+     "n_decoy": 166,
+     "sim_median": 0.75,
+     "hits10_per_active": 0,
+     "chance_rate": 0.0599,
+     "enrichment_over_chance": 0.0
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_pos_available": 7,
+   "tau_n10": -0.75,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.081,
+     "hits10_per_active": 7,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.114,
+     "hits10_per_active": 7,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.164,
+     "hits10_per_active": 7,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.216,
+     "hits10_per_active": 7,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.266,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 14.357
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.333,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 14.357
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.436,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 14.357
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.547,
+     "hits10_per_active": 4,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 11.486
+    },
+    {
+     "bin": 8,
+     "n_decoy": 98,
+     "sim_median": 0.741,
+     "hits10_per_active": 0,
+     "chance_rate": 0.101,
+     "enrichment_over_chance": 0.0
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_pos_available": 6,
+   "tau_n10": -0.75,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.078,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.113,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.167,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.216,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.266,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 16.75
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.333,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 16.75
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.435,
+     "hits10_per_active": 5,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 16.75
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.546,
+     "hits10_per_active": 4,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 13.4
+    },
+    {
+     "bin": 8,
+     "n_decoy": 95,
+     "sim_median": 0.744,
+     "hits10_per_active": 0,
+     "chance_rate": 0.1042,
+     "enrichment_over_chance": 0.0
+    }
+   ]
+  },
+  "AChE": {
+   "n_pos": 18,
+   "n_pos_available": 267,
+   "tau_n10": -0.944,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.085,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.13,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.169,
+     "hits10_per_active": 16,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 17.867
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.2,
+     "hits10_per_active": 12,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 13.4
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.232,
+     "hits10_per_active": 11,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 12.283
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.256,
+     "hits10_per_active": 9,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 10.05
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.316,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 6.7
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.458,
+     "hits10_per_active": 0,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 0.0
+    },
+    {
+     "bin": 8,
+     "n_decoy": 200,
+     "sim_median": 0.518,
+     "hits10_per_active": 0,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 0.0
+    }
+   ]
+  },
+  "DPP4": {
+   "n_pos": 18,
+   "n_pos_available": 593,
+   "tau_n10": -0.917,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.076,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.129,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.162,
+     "hits10_per_active": 17,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 18.983
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.186,
+     "hits10_per_active": 17,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 18.983
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.202,
+     "hits10_per_active": 14,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 15.633
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.223,
+     "hits10_per_active": 12,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 13.4
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.382,
+     "hits10_per_active": 6,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 6.7
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.422,
+     "hits10_per_active": 2,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 2.233
+    },
+    {
+     "bin": 8,
+     "n_decoy": 200,
+     "sim_median": 0.392,
+     "hits10_per_active": 2,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 2.233
+    }
+   ]
+  },
+  "BACE1": {
+   "n_pos": 18,
+   "n_pos_available": 548,
+   "tau_n10": -0.889,
+   "rows": [
+    {
+     "bin": 0,
+     "n_decoy": 200,
+     "sim_median": 0.086,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 1,
+     "n_decoy": 200,
+     "sim_median": 0.127,
+     "hits10_per_active": 18,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 20.1
+    },
+    {
+     "bin": 2,
+     "n_decoy": 200,
+     "sim_median": 0.159,
+     "hits10_per_active": 17,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 18.983
+    },
+    {
+     "bin": 3,
+     "n_decoy": 200,
+     "sim_median": 0.184,
+     "hits10_per_active": 16,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 17.867
+    },
+    {
+     "bin": 4,
+     "n_decoy": 200,
+     "sim_median": 0.206,
+     "hits10_per_active": 15,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 16.75
+    },
+    {
+     "bin": 5,
+     "n_decoy": 200,
+     "sim_median": 0.197,
+     "hits10_per_active": 9,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 10.05
+    },
+    {
+     "bin": 6,
+     "n_decoy": 200,
+     "sim_median": 0.319,
+     "hits10_per_active": 2,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 2.233
+    },
+    {
+     "bin": 7,
+     "n_decoy": 200,
+     "sim_median": 0.396,
+     "hits10_per_active": 0,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 0.0
+    },
+    {
+     "bin": 8,
+     "n_decoy": 200,
+     "sim_median": 0.373,
+     "hits10_per_active": 0,
+     "chance_rate": 0.0498,
+     "enrichment_over_chance": 0.0
+    }
+   ]
+  }
+ }
+}

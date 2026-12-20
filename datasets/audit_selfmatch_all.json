@@ -1,0 +1,498 @@
+{
+ "purpose": "自匹配伪影的全链路审计：静态找调用点，动态真跑一遍数「自己与自己比」的次数。",
+ "static": {
+  "n_call_sites": 89,
+  "by_verdict": {
+   "GUARD_DETECTED": 20,
+   "NOT_A_REDUCTION": 25,
+   "NO_GUARD_DETECTED": 39,
+   "SUSPECT_POOL_SCORING": 5
+  },
+  "risky_call_sites": [
+   {
+    "file": "ceiling_reverse_test.py",
+    "line": 121,
+    "snippet": "maxsim = [max(DataStructs.BulkTanimotoSimilarity(fp, pos_fps)) for fp in dec_fps]",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "扫描 ChEMBL decoy，参考集是阳性，查询不在参考集内",
+    "unresolved": false
+   },
+   {
+    "file": "ceiling_reverse_test.py",
+    "line": 139,
+    "snippet": "maxsim = [max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for fp in ch_fps]",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "同上",
+    "unresolved": false
+   },
+   {
+    "file": "cohesion_p90_prereg.py",
+    "line": 65,
+    "snippet": "pair = [DataStructs.TanimotoSimilarity(pos_fps[i], pos_fps[j])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "阳性两两组合（内聚力）",
+    "unresolved": false
+   },
+   {
+    "file": "cohesion_p90_prereg.py",
+    "line": 69,
+    "snippet": "sims = [max(DataStructs.BulkTanimotoSimilarity(f, pos_fps)) for f in dec_fps]",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "cross_scorer_gradient.py",
+    "line": 132,
+    "snippet": "sim = {k: max(DataStructs.BulkTanimotoSimilarity(fp[k], pos_fps)) for k in decoys}",
+    "verdict": "SUSPECT_POOL_SCORING",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分，查询不在参考集内",
+    "unresolved": false
+   },
+   {
+    "file": "decoy_similarity_gradient.py",
+    "line": 102,
+    "snippet": "s = np.array([max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for _, fp in cand])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "候选 decoy 打分，阳性不在候选内",
+    "unresolved": false
+   },
+   {
+    "file": "decoy_similarity_gradient.py",
+    "line": 232,
+    "snippet": "s = np.array([max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for _, fp in ch])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "候选 decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "descriptor_prereg.py",
+    "line": 171,
+    "snippet": "pair = [DataStructs.TanimotoSimilarity(pos_fps[i], pos_fps[j])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "阳性两两组合，i<j 恒不与自己比",
+    "unresolved": false
+   },
+   {
+    "file": "descriptor_prereg.py",
+    "line": 175,
+    "snippet": "sims = [max(DataStructs.BulkTanimotoSimilarity(fp, pos_fps)) for fp in dec_fps]",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "ecfp4_baseline.py",
+    "line": 73,
+    "snippet": "sim = max(DataStructs.TanimotoSimilarity(f, rr) for rr in use) if use else 0.0",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "第 71 行 use 已用 not(active and c==code) 排除自身",
+    "unresolved": false
+   },
+   {
+    "file": "ecfp4_cross_target.py",
+    "line": 62,
+    "snippet": "own.append(max(DataStructs.TanimotoSimilarity(f, o) for o in others))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "others 已排除自身",
+    "unresolved": false
+   },
+   {
+    "file": "ecfp4_cross_target.py",
+    "line": 68,
+    "snippet": "other_vals.append(max(DataStructs.TanimotoSimilarity(f2, o) for o in refs.values()))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "refs 来自其它靶点，不含查询",
+    "unresolved": false
+   },
+   {
+    "file": "ecfp4_explain.py",
+    "line": 82,
+    "snippet": "sim = float(DataStructs.TanimotoSimilarity(fr, fc))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "解释单对分子，不是池内排名",
+    "unresolved": false
+   },
+   {
+    "file": "flavonoid_expansion_test.py",
+    "line": 261,
+    "snippet": "sc[n] = max(DataStructs.TanimotoSimilarity(fp, r) for r in ref_fps)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DISJOINT_SETS",
+    "disposition_reason": "库内分子 vs ChEMBL 黄酮参考；库内黄酮已从 lib_pool 排除",
+    "unresolved": false
+   },
+   {
+    "file": "flavonoid_expansion_test.py",
+    "line": 263,
+    "snippet": "sc[f\"chembl:{i}\"] = max(DataStructs.TanimotoSimilarity(flav_fps[i], r)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "test_ids 已排除 ref_ids",
+    "unresolved": false
+   },
+   {
+    "file": "gradient_multi_target.py",
+    "line": 176,
+    "snippet": "s = np.array([max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for _, fp in cand_fp])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分（同构体已由 constitution_key 剔除）",
+    "unresolved": false
+   },
+   {
+    "file": "holdout_enrichment.py",
+    "line": 157,
+    "snippet": "sc_all[nm] = max(DataStructs.TanimotoSimilarity(f, o) for o in others)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "others 已排除自身",
+    "unresolved": false
+   },
+   {
+    "file": "holdout_enrichment.py",
+    "line": 189,
+    "snippet": "sc[nm] = max(DataStructs.TanimotoSimilarity(f, o) for o in fps_ref.values())",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_BY_DESIGN",
+    "disposition_reason": "参考成员得 1.0，但下一行 neg 已剔除 ref 成员，不进统计",
+    "unresolved": false
+   },
+   {
+    "file": "leak_audit.py",
+    "line": 111,
+    "snippet": "sims = DataStructs.BulkTanimotoSimilarity(qf, [f for _, f in ref_fps])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "查询分子 vs 参考库，参考库不含查询",
+    "unresolved": false
+   },
+   {
+    "file": "lit_pcba_leakage_control.py",
+    "line": 115,
+    "snippet": "if max(DataStructs.BulkTanimotoSimilarity(fp, pos_fps)) >= LEAK_SIM:",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分（泄漏判定）",
+    "unresolved": false
+   },
+   {
+    "file": "lit_pcba_leakage_control.py",
+    "line": 134,
+    "snippet": "maxsim = np.array([max(DataStructs.BulkTanimotoSimilarity(f, pos_fps)) for f in fps])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分（分箱）",
+    "unresolved": false
+   },
+   {
+    "file": "lit_pcba_multi_pool.py",
+    "line": 152,
+    "snippet": "maxsim = np.array([max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for fp in dec_fps])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy vs 阳性",
+    "unresolved": false
+   },
+   {
+    "file": "p90_prereg_validation.py",
+    "line": 224,
+    "snippet": "sims.append(max(DataStructs.BulkTanimotoSimilarity(fp[k], pos_fps)))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "p90_prereg_validation.py",
+    "line": 228,
+    "snippet": "coh = float(np.mean([DataStructs.TanimotoSimilarity(pos_fps[i], pos_fps[j])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "阳性两两组合，i<j 恒不与自己比",
+    "unresolved": false
+   },
+   {
+    "file": "pharmacophore_crossfamily.py",
+    "line": 100,
+    "snippet": "sims[nm] = max(DataStructs.TanimotoSimilarity(fp, r) for r in rs)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_BY_DESIGN",
+    "disposition_reason": "只统计 hold 成员的分数；参考成员不进 pos/neg",
+    "unresolved": false
+   },
+   {
+    "file": "pool_diagnostic.py",
+    "line": 96,
+    "snippet": "sims = np.array([max(DataStructs.BulkTanimotoSimilarity(fp[k], pos_fps)) for k in decoys])",
+    "verdict": "SUSPECT_POOL_SCORING",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "pool_diagnostic.py",
+    "line": 97,
+    "snippet": "pair = [DataStructs.TanimotoSimilarity(pos_fps[i], pos_fps[j])",
+    "verdict": "SUSPECT_POOL_SCORING",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "阳性两两组合",
+    "unresolved": false
+   },
+   {
+    "file": "power_analysis.py",
+    "line": 197,
+    "snippet": "sim_to_real = {k: max(DataStructs.TanimotoSimilarity(fp_of[k], fp_of[r])",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "第 150 行 cand 已剔除 real",
+    "unresolved": false
+   },
+   {
+    "file": "power_library2_chembl.py",
+    "line": 105,
+    "snippet": "sim_to_real = {k: max(DataStructs.TanimotoSimilarity(fp_of[k], fp_of[r])",
+    "verdict": "SUSPECT_POOL_SCORING",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "第 103 行 cand 已剔除 real",
+    "unresolved": false
+   },
+   {
+    "file": "power_library2_chembl.py",
+    "line": 212,
+    "snippet": "pos_sims = [DataStructs.TanimotoSimilarity(fp_of[i], fp_of[j])",
+    "verdict": "SUSPECT_POOL_SCORING",
+    "guards": [],
+    "disposition": "BENIGN_PAIRWISE",
+    "disposition_reason": "只取 combinations(pos,2)，i≠j 恒成立",
+    "unresolved": false
+   },
+   {
+    "file": "prospective_equivalence.py",
+    "line": 146,
+    "snippet": "dec_sim = [max(DataStructs.BulkTanimotoSimilarity(fp[f\"DEC_{j}\"], pos_fps))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "decoy 对阳性打分",
+    "unresolved": false
+   },
+   {
+    "file": "reverse_dti_consensus.py",
+    "line": 274,
+    "snippet": "s = DataStructs.TanimotoSimilarity(qfp, gen.GetFingerprint(m))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "FIXED",
+    "disposition_reason": "同上（修复后行号下移）",
+    "unresolved": false
+   },
+   {
+    "file": "rho_vs_diversity.py",
+    "line": 226,
+    "snippet": "sim = np.array(DataStructs.BulkTanimotoSimilarity(fps[i], fps))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "下一行 sim[i] = -1.0 显式剔除自身",
+    "unresolved": false
+   },
+   {
+    "file": "strip_glycoside_rescore.py",
+    "line": 127,
+    "snippet": "return max(DataStructs.TanimotoSimilarity(f, r) for r in refs)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DISTINCT_MOLECULES",
+    "disposition_reason": "被评分的是去糖苷/苷元，参考是原糖苷",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_decoy_validation.py",
+    "line": 73,
+    "snippet": "own.append(max(DataStructs.TanimotoSimilarity(f, o) for o in use))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "use 已用 c != code 排除自身",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_decoy_validation.py",
+    "line": 76,
+    "snippet": "other.append(max(DataStructs.TanimotoSimilarity(f2, o) for o in refs.values()))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "中药库 vs 共晶阳性",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_dude_style_pool.py",
+    "line": 114,
+    "snippet": "cands.append((cid, fp, max(DataStructs.BulkTanimotoSimilarity(fp, act_fps))))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "ChEMBL 候选 vs 阳性",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_dude_style_pool.py",
+    "line": 137,
+    "snippet": "scored.append((cid, fp, max(DataStructs.BulkTanimotoSimilarity(fp, all_act_fps))))",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "同上",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_dude_style_pool.py",
+    "line": 187,
+    "snippet": "maxsim = [max(DataStructs.BulkTanimotoSimilarity(fp, act_fps)) for fp in ch_fps]",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "同上",
+    "unresolved": false
+   },
+   {
+    "file": "tcm_target_enrichment.py",
+    "line": 156,
+    "snippet": "scores[nm] = max(DataStructs.TanimotoSimilarity(f, o) for o in others)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "others 已排除自身",
+    "unresolved": false
+   },
+   {
+    "file": "top10_slot_mechanism.py",
+    "line": 80,
+    "snippet": "sim = {k: max(DataStructs.BulkTanimotoSimilarity(fp[k], pos_fps)) for k in decoys}",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DECOY_SCAN",
+    "disposition_reason": "同上（行号随改动下移）",
+    "unresolved": false
+   },
+   {
+    "file": "ultimate_pipeline.py",
+    "line": 302,
+    "snippet": "sim = max((DataStructs.TanimotoSimilarity(f, r) for r in ref_fps), default=0.0)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DISTINCT_MOLECULES",
+    "disposition_reason": "候选糖苷/苷元 vs 参考配体集",
+    "unresolved": false
+   },
+   {
+    "file": "ultimate_pipeline.py",
+    "line": 308,
+    "snippet": "sim_a = max((DataStructs.TanimotoSimilarity(fa, r) for r in ref_fps),",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_DISTINCT_MOLECULES",
+    "disposition_reason": "同上",
+    "unresolved": false
+   },
+   {
+    "file": "within_series_loo.py",
+    "line": 103,
+    "snippet": "s = max(DataStructs.TanimotoSimilarity(mi[\"fp\"], r) for r in refs)",
+    "verdict": "NO_GUARD_DETECTED",
+    "guards": [],
+    "disposition": "BENIGN_PREFILTERED",
+    "disposition_reason": "refs 已用 j != i 排除自身",
+    "unresolved": false
+   }
+  ],
+  "n_unresolved": 0,
+  "unresolved_sites": []
+ },
+ "dynamic": {
+  "self_comparisons_by_function": {
+   "null_calibration._ranking": 0,
+   "holdout_validation.run_holdout": 0,
+   "signal_navigation.loo_metrics": 0,
+   "ceiling_reverse_test.hit_rate": 0
+  },
+  "total_calls": 375,
+  "self_calls": 0
+ },
+ "critical_functions": [
+  {
+   "module": "null_calibration",
+   "function": "_ranking",
+   "why": "in-sample 排序与零分布（EF5_div 的输入）"
+  },
+  {
+   "module": "holdout_validation",
+   "function": "run_holdout",
+   "why": "holdout 命中率（Table V / U）"
+  },
+  {
+   "module": "signal_navigation",
+   "function": "loo_metrics",
+   "why": "LOO 百分位与 CI（PROBE/RELATIVE 的分界）"
+  },
+  {
+   "module": "ceiling_reverse_test",
+   "function": "hit_rate",
+   "why": "反向 ceiling 检验（设计 A/B）"
+  },
+  {
+   "module": "decoy_similarity_gradient",
+   "function": "run_target",
+   "why": "decoy 梯度曲线"
+  }
+ ],
+ "verdict": {
+  "rc": 0,
+  "pass": true,
+  "note": "动态层清零才算过；静态层只报警（library scan 是合法写法）。v5.49 修了 run_holdout，v5.50 修了 signal_navigation.loo_metrics。"
+ }
+}

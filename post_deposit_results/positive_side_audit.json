@@ -1,0 +1,195 @@
+{
+ "catalog": "RDKit PAINS A+B+C",
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_flagged": 4,
+   "n_unspecified_stereo": 0,
+   "rows": [
+    {
+     "name": "quercetin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "luteolin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "resveratrol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "egcg",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 2
+    },
+    {
+     "name": "emodin",
+     "pains": [
+      "quinone_A(370)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "apigenin",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "kaempferol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "genistein",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_flagged": 3,
+   "n_unspecified_stereo": 0,
+   "rows": [
+    {
+     "name": "quercetin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "emodin",
+     "pains": [
+      "quinone_A(370)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "resveratrol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "luteolin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "apigenin",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "kaempferol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "genistein",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_flagged": 2,
+   "n_unspecified_stereo": 0,
+   "rows": [
+    {
+     "name": "quercetin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "luteolin",
+     "pains": [
+      "catechol_A(92)"
+     ],
+     "n_pains": 1,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "apigenin",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "kaempferol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "genistein",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    },
+    {
+     "name": "resveratrol",
+     "pains": [],
+     "n_pains": 0,
+     "unspecified_stereocenters": 0,
+     "n_stereocenters": 0
+    }
+   ]
+  }
+ },
+ "total": {
+  "n_pos": 21,
+  "n_flagged": 9
+ }
+}

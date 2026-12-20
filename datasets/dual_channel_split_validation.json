@@ -1,0 +1,1880 @@
+{
+ "target": "EGFR",
+ "n_pool": 190,
+ "n_pos": 8,
+ "actives": [
+  "quercetin",
+  "luteolin",
+  "resveratrol",
+  "egcg",
+  "emodin",
+  "apigenin",
+  "kaempferol",
+  "genistein"
+ ],
+ "non_flavonoid": [
+  "resveratrol",
+  "egcg",
+  "emodin"
+ ],
+ "n_splits": 25,
+ "denominator_check": {
+  "topn": [
+   10
+  ],
+  "npos": [
+   8
+  ],
+  "n_pos_held": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "n_nonflav_held": [
+   0,
+   1
+  ],
+  "topn_identical": true,
+  "npos_identical": true,
+  "note": "topn = ceil(0.05×N)，N 固定 190 → 各折 topn 恒为 10；npos 恒为 8（阳性总数不变）。因此 EF5 的分母在各折间完全一致，跨折比较不存在分母偏差。变化的是「留出几个阳性」（1–2 个），它影响 pct 的观测数而非 EF5 分母。"
+ },
+ "schemes": {
+  "LOO3": 3,
+  "5FOLD": "5 重复 × 5 折"
+ },
+ "summary": {
+  "ECFP4": {
+   "n_obs": 18,
+   "nonflav_mean": 0.6816,
+   "within_molecule_sd_mean": 0.0079,
+   "within_molecule_sd_max": 0.0108,
+   "per_molecule_mean": {
+    "resveratrol": 0.714,
+    "egcg": 0.622,
+    "emodin": 0.7088
+   },
+   "per_molecule_sd": {
+    "resveratrol": 0.0107,
+    "egcg": 0.0021,
+    "emodin": 0.0108
+   },
+   "between_molecule_sd": 0.0517,
+   "nonflav_min": 0.6211,
+   "nonflav_max": 0.7184
+  },
+  "CNN": {
+   "n_obs": 18,
+   "nonflav_mean": 0.8044,
+   "within_molecule_sd_mean": 0.0,
+   "within_molecule_sd_max": 0.0,
+   "per_molecule_mean": {
+    "resveratrol": 0.9921,
+    "egcg": 0.5342,
+    "emodin": 0.8868
+   },
+   "per_molecule_sd": {
+    "resveratrol": 0.0,
+    "egcg": 0.0,
+    "emodin": 0.0
+   },
+   "between_molecule_sd": 0.2398,
+   "nonflav_min": 0.5342,
+   "nonflav_max": 0.9921
+  },
+  "Vina": {
+   "n_obs": 18,
+   "nonflav_mean": 0.7202,
+   "within_molecule_sd_mean": 0.0,
+   "within_molecule_sd_max": 0.0,
+   "per_molecule_mean": {
+    "resveratrol": 0.4711,
+    "egcg": 0.8605,
+    "emodin": 0.8289
+   },
+   "per_molecule_sd": {
+    "resveratrol": 0.0,
+    "egcg": 0.0,
+    "emodin": 0.0
+   },
+   "between_molecule_sd": 0.2163,
+   "nonflav_min": 0.4711,
+   "nonflav_max": 0.8605
+  }
+ },
+ "per_molecule_nonflav": {
+  "resveratrol": {
+   "ECFP4": [
+    0.7184,
+    0.7184,
+    0.7184,
+    0.7184,
+    0.7184,
+    0.6921
+   ],
+   "CNN": [
+    0.9921,
+    0.9921,
+    0.9921,
+    0.9921,
+    0.9921,
+    0.9921
+   ],
+   "Vina": [
+    0.4711,
+    0.4711,
+    0.4711,
+    0.4711,
+    0.4711,
+    0.4711
+   ]
+  },
+  "egcg": {
+   "ECFP4": [
+    0.6211,
+    0.6211,
+    0.6211,
+    0.6211,
+    0.6263,
+    0.6211
+   ],
+   "CNN": [
+    0.5342,
+    0.5342,
+    0.5342,
+    0.5342,
+    0.5342,
+    0.5342
+   ],
+   "Vina": [
+    0.8605,
+    0.8605,
+    0.8605,
+    0.8605,
+    0.8605,
+    0.8605
+   ]
+  },
+  "emodin": {
+   "ECFP4": [
+    0.7132,
+    0.7132,
+    0.6868,
+    0.7132,
+    0.7132,
+    0.7132
+   ],
+   "CNN": [
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868
+   ],
+   "Vina": [
+    0.8289,
+    0.8289,
+    0.8289,
+    0.8289,
+    0.8289,
+    0.8289
+   ]
+  }
+ },
+ "variant_summary": {
+  "PURE_ECFP4": {
+   "ef5_mean": 15.2,
+   "ef5_sd": 2.057,
+   "ef5_min": 9.5,
+   "ef5_max": 16.625,
+   "ef10_mean": 8.95,
+   "auc_mean": 0.9667
+  },
+  "PURE_CNN": {
+   "ef5_mean": 4.75,
+   "ef5_sd": 0.0,
+   "ef5_min": 4.75,
+   "ef5_max": 4.75,
+   "ef10_mean": 2.5,
+   "auc_mean": 0.8152
+  },
+  "VAR_A_PARALLEL": {
+   "ef5_mean": 9.215,
+   "ef5_sd": 1.425,
+   "ef5_min": 7.125,
+   "ef5_max": 11.875,
+   "ef10_mean": 7.15,
+   "auc_mean": 0.9358
+  },
+  "VAR_B_SERIAL_CNN50": {
+   "ef5_mean": 13.585,
+   "ef5_sd": 1.88,
+   "ef5_min": 7.125,
+   "ef5_max": 16.625,
+   "ef10_mean": 7.85,
+   "auc_mean": 0.9189
+  }
+ },
+ "verdict": "COVERAGE_EXPLAINED_BY_LEAK",
+ "verdict_text": "CNN 看似覆盖了 resveratrol(0.99)，但这些分子的 PDBbind 最大 Tanimoto 均 >=0.7（resveratrol=1.0）：覆盖来自训练集记忆，不是跨家族能力。唯一无泄漏的非黄酮 egcg(CNN 0.53, max_sim 0.3103) 未被 CNN 识别 → 扣除泄漏后 CNN 跨家族覆盖 = 0。",
+ "stability": {
+  "cnn_within_sd_max": 0.0,
+  "ecfp4_within_sd_max": 0.0108,
+  "vina_within_sd_max": 0.0,
+  "note": "within_molecule_sd = 同一分子跨划分的百分位 SD（评审判据）。CNN/Vina 分数不依赖参考集，其 within-SD 应≈0；ECFP4 随参考集变化，within-SD 反映参考集敏感性。"
+ },
+ "coverage": {
+  "n_nonflav": 3,
+  "n_cnn_ge_0.9": 1,
+  "covered": [
+   "resveratrol"
+  ]
+ },
+ "leak_corrected": {
+  "leak_threshold": 0.7,
+  "n_nonflav": 3,
+  "leaked": {
+   "resveratrol": 1.0,
+   "emodin": 1.0
+  },
+  "leak_free": {
+   "egcg": 0.3103
+  },
+  "n_leak_free": 1,
+  "covered_among_leak_free": [],
+  "n_covered_leak_free": 0,
+  "cnn_pct": {
+   "resveratrol": 0.9921,
+   "egcg": 0.5342,
+   "emodin": 0.8868
+  },
+  "verdict": "LEAK_EXPLAINS_COVERAGE"
+ },
+ "caveat": "n_pos=8：EF5 的 95% CI 极宽（见 egfr_full_bootstrap_ci.json），本表只比较点估计与波动幅度，不做显著性声明。EF5 为『部分留出』（留 1–2 个、其余 6–7 个阳性仍在参考集内），仍含循环成分，绝对值偏高；仅用于变体间相对比较。",
+ "splits": [
+  {
+   "scheme": "LOO3",
+   "held_out": [
+    "resveratrol"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.7184
+    },
+    "CNN": {
+     "resveratrol": 0.9921
+    },
+    "Vina": {
+     "resveratrol": 0.4711
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.966,
+     "bedroc20": 0.8727
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9427,
+     "bedroc20": 0.6137
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.92,
+     "bedroc20": 0.8276
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7184,
+    "CNN": 0.9921,
+    "Vina": 0.4711
+   }
+  },
+  {
+   "scheme": "LOO3",
+   "held_out": [
+    "egcg"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6211
+    },
+    "CNN": {
+     "egcg": 0.5342
+    },
+    "Vina": {
+     "egcg": 0.8605
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9557,
+     "bedroc20": 0.9161
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.922,
+     "bedroc20": 0.6661
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9121,
+     "bedroc20": 0.824
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.6211,
+    "CNN": 0.5342,
+    "Vina": 0.8605
+   }
+  },
+  {
+   "scheme": "LOO3",
+   "held_out": [
+    "emodin"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.7132
+    },
+    "CNN": {
+     "emodin": 0.8868
+    },
+    "Vina": {
+     "emodin": 0.8289
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9653,
+     "bedroc20": 0.8584
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.932,
+     "bedroc20": 0.5946
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9172,
+     "bedroc20": 0.8259
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7132,
+    "CNN": 0.8868,
+    "Vina": 0.8289
+   }
+  },
+  {
+   "scheme": "5FOLD_s0_f1",
+   "held_out": [
+    "resveratrol"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.7184
+    },
+    "CNN": {
+     "resveratrol": 0.9921
+    },
+    "Vina": {
+     "resveratrol": 0.4711
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.966,
+     "bedroc20": 0.8727
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9427,
+     "bedroc20": 0.6137
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.92,
+     "bedroc20": 0.8276
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7184,
+    "CNN": 0.9921,
+    "Vina": 0.4711
+   }
+  },
+  {
+   "scheme": "5FOLD_s0_f2",
+   "held_out": [
+    "egcg",
+    "quercetin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6211,
+     "quercetin": 0.9342
+    },
+    "CNN": {
+     "egcg": 0.5342,
+     "quercetin": 0.8553
+    },
+    "Vina": {
+     "egcg": 0.8605,
+     "quercetin": 0.7395
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9516,
+     "bedroc20": 0.8724
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.921,
+     "bedroc20": 0.6566
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.908,
+     "bedroc20": 0.7755
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7776,
+    "CNN": 0.6947,
+    "Vina": 0.8
+   }
+  },
+  {
+   "scheme": "5FOLD_s0_f3",
+   "held_out": [
+    "emodin",
+    "luteolin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.7132,
+     "luteolin": 0.9395
+    },
+    "CNN": {
+     "emodin": 0.8868,
+     "luteolin": 0.4605
+    },
+    "Vina": {
+     "emodin": 0.8289,
+     "luteolin": 0.7132
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9622,
+     "bedroc20": 0.8295
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.9303,
+     "bedroc20": 0.5942
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9162,
+     "bedroc20": 0.8259
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8263,
+    "CNN": 0.6737,
+    "Vina": 0.7711
+   }
+  },
+  {
+   "scheme": "5FOLD_s0_f4",
+   "held_out": [
+    "kaempferol"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "kaempferol": 0.9237
+    },
+    "CNN": {
+     "kaempferol": 0.9605
+    },
+    "Vina": {
+     "kaempferol": 0.6342
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 10.0,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9928,
+     "bedroc20": 0.9122
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.9505,
+     "bedroc20": 0.6876
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9358,
+     "bedroc20": 0.8778
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9237,
+    "CNN": 0.9605,
+    "Vina": 0.6342
+   }
+  },
+  {
+   "scheme": "5FOLD_s0_f5",
+   "held_out": [
+    "apigenin",
+    "genistein"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "apigenin": 0.9342,
+     "genistein": 0.8711
+    },
+    "CNN": {
+     "apigenin": 0.8763,
+     "genistein": 0.85
+    },
+    "Vina": {
+     "apigenin": 0.6974,
+     "genistein": 0.5763
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9821,
+     "bedroc20": 0.8374
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9447,
+     "bedroc20": 0.6305
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9282,
+     "bedroc20": 0.8134
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9026,
+    "CNN": 0.8631,
+    "Vina": 0.6369
+   }
+  },
+  {
+   "scheme": "5FOLD_s1_f1",
+   "held_out": [
+    "resveratrol",
+    "kaempferol"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.7184,
+     "kaempferol": 0.9289
+    },
+    "CNN": {
+     "resveratrol": 0.9921,
+     "kaempferol": 0.9605
+    },
+    "Vina": {
+     "resveratrol": 0.4711,
+     "kaempferol": 0.6342
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9615,
+     "bedroc20": 0.8333
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9423,
+     "bedroc20": 0.5965
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.9166,
+     "bedroc20": 0.7851
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8236,
+    "CNN": 0.9763,
+    "Vina": 0.5526
+   }
+  },
+  {
+   "scheme": "5FOLD_s1_f2",
+   "held_out": [
+    "egcg"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6211
+    },
+    "CNN": {
+     "egcg": 0.5342
+    },
+    "Vina": {
+     "egcg": 0.8605
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9557,
+     "bedroc20": 0.9161
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.922,
+     "bedroc20": 0.6661
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9121,
+     "bedroc20": 0.824
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.6211,
+    "CNN": 0.5342,
+    "Vina": 0.8605
+   }
+  },
+  {
+   "scheme": "5FOLD_s1_f3",
+   "held_out": [
+    "emodin",
+    "genistein"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.6868,
+     "genistein": 0.8868
+    },
+    "CNN": {
+     "emodin": 0.8868,
+     "genistein": 0.85
+    },
+    "Vina": {
+     "emodin": 0.8289,
+     "genistein": 0.5763
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9519,
+     "bedroc20": 0.7934
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 6.25,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9279,
+     "bedroc20": 0.5694
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.9062,
+     "bedroc20": 0.7504
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7868,
+    "CNN": 0.8684,
+    "Vina": 0.7026
+   }
+  },
+  {
+   "scheme": "5FOLD_s1_f4",
+   "held_out": [
+    "luteolin"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "luteolin": 0.9342
+    },
+    "CNN": {
+     "luteolin": 0.4605
+    },
+    "Vina": {
+     "luteolin": 0.7132
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 10.0,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9942,
+     "bedroc20": 0.9216
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.9499,
+     "bedroc20": 0.7296
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9382,
+     "bedroc20": 0.916
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9342,
+    "CNN": 0.4605,
+    "Vina": 0.7132
+   }
+  },
+  {
+   "scheme": "5FOLD_s1_f5",
+   "held_out": [
+    "quercetin",
+    "apigenin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "quercetin": 0.9342,
+     "apigenin": 0.9289
+    },
+    "CNN": {
+     "quercetin": 0.8553,
+     "apigenin": 0.8763
+    },
+    "Vina": {
+     "quercetin": 0.7395,
+     "apigenin": 0.6974
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 10.0,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9897,
+     "bedroc20": 0.8681
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9481,
+     "bedroc20": 0.6607
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9337,
+     "bedroc20": 0.8483
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9315,
+    "CNN": 0.8658,
+    "Vina": 0.7185
+   }
+  },
+  {
+   "scheme": "5FOLD_s2_f1",
+   "held_out": [
+    "resveratrol"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.7184
+    },
+    "CNN": {
+     "resveratrol": 0.9921
+    },
+    "Vina": {
+     "resveratrol": 0.4711
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.966,
+     "bedroc20": 0.8727
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9427,
+     "bedroc20": 0.6137
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.92,
+     "bedroc20": 0.8276
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7184,
+    "CNN": 0.9921,
+    "Vina": 0.4711
+   }
+  },
+  {
+   "scheme": "5FOLD_s2_f2",
+   "held_out": [
+    "egcg",
+    "luteolin",
+    "kaempferol"
+   ],
+   "n_ref": 5,
+   "n_pos_held": 3,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6211,
+     "luteolin": 0.9553,
+     "kaempferol": 0.9605
+    },
+    "CNN": {
+     "egcg": 0.5342,
+     "luteolin": 0.4605,
+     "kaempferol": 0.9605
+    },
+    "Vina": {
+     "egcg": 0.8605,
+     "luteolin": 0.7132,
+     "kaempferol": 0.6342
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.953,
+     "bedroc20": 0.8787
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9224,
+     "bedroc20": 0.6658
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9107,
+     "bedroc20": 0.8044
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8456,
+    "CNN": 0.6517,
+    "Vina": 0.736
+   }
+  },
+  {
+   "scheme": "5FOLD_s2_f3",
+   "held_out": [
+    "emodin"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.7132
+    },
+    "CNN": {
+     "emodin": 0.8868
+    },
+    "Vina": {
+     "emodin": 0.8289
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9653,
+     "bedroc20": 0.8584
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.932,
+     "bedroc20": 0.5946
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9172,
+     "bedroc20": 0.8259
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7132,
+    "CNN": 0.8868,
+    "Vina": 0.8289
+   }
+  },
+  {
+   "scheme": "5FOLD_s2_f4",
+   "held_out": [
+    "quercetin",
+    "apigenin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "quercetin": 0.9342,
+     "apigenin": 0.9289
+    },
+    "CNN": {
+     "quercetin": 0.8553,
+     "apigenin": 0.8763
+    },
+    "Vina": {
+     "quercetin": 0.7395,
+     "apigenin": 0.6974
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 10.0,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9897,
+     "bedroc20": 0.8681
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9481,
+     "bedroc20": 0.6607
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9337,
+     "bedroc20": 0.8483
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9315,
+    "CNN": 0.8658,
+    "Vina": 0.7185
+   }
+  },
+  {
+   "scheme": "5FOLD_s2_f5",
+   "held_out": [
+    "genistein"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "genistein": 0.8711
+    },
+    "CNN": {
+     "genistein": 0.85
+    },
+    "Vina": {
+     "genistein": 0.5763
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9859,
+     "bedroc20": 0.886
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9464,
+     "bedroc20": 0.6769
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.931,
+     "bedroc20": 0.849
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8711,
+    "CNN": 0.85,
+    "Vina": 0.5763
+   }
+  },
+  {
+   "scheme": "5FOLD_s3_f1",
+   "held_out": [
+    "resveratrol",
+    "luteolin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.7184,
+     "luteolin": 0.9395
+    },
+    "CNN": {
+     "resveratrol": 0.9921,
+     "luteolin": 0.4605
+    },
+    "Vina": {
+     "resveratrol": 0.4711,
+     "luteolin": 0.7132
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9629,
+     "bedroc20": 0.8438
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9406,
+     "bedroc20": 0.613
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.919,
+     "bedroc20": 0.8276
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.829,
+    "CNN": 0.7263,
+    "Vina": 0.5921
+   }
+  },
+  {
+   "scheme": "5FOLD_s3_f2",
+   "held_out": [
+    "egcg",
+    "quercetin",
+    "kaempferol",
+    "genistein"
+   ],
+   "n_ref": 4,
+   "n_pos_held": 4,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6263,
+     "quercetin": 0.9237,
+     "kaempferol": 0.9184,
+     "genistein": 0.9026
+    },
+    "CNN": {
+     "egcg": 0.5342,
+     "quercetin": 0.8553,
+     "kaempferol": 0.9605,
+     "genistein": 0.85
+    },
+    "Vina": {
+     "egcg": 0.8605,
+     "quercetin": 0.7395,
+     "kaempferol": 0.6342,
+     "genistein": 0.5763
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 9.5,
+     "ef10": 8.75,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9344,
+     "bedroc20": 0.7066
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9193,
+     "bedroc20": 0.615
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 7.125,
+     "ef10": 7.5,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.8949,
+     "bedroc20": 0.6221
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8427,
+    "CNN": 0.8,
+    "Vina": 0.7026
+   }
+  },
+  {
+   "scheme": "5FOLD_s3_f3",
+   "held_out": [
+    "emodin",
+    "apigenin"
+   ],
+   "n_ref": 6,
+   "n_pos_held": 2,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.7132,
+     "apigenin": 0.9342
+    },
+    "CNN": {
+     "emodin": 0.8868,
+     "apigenin": 0.8763
+    },
+    "Vina": {
+     "emodin": 0.8289,
+     "apigenin": 0.6974
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9615,
+     "bedroc20": 0.8082
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.9293,
+     "bedroc20": 0.5359
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9145,
+     "bedroc20": 0.7902
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8237,
+    "CNN": 0.8816,
+    "Vina": 0.7631
+   }
+  },
+  {
+   "scheme": "5FOLD_s4_f1",
+   "held_out": [
+    "resveratrol",
+    "luteolin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "n_ref": 3,
+   "n_pos_held": 5,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "resveratrol": 0.6921,
+     "luteolin": 0.9289,
+     "apigenin": 0.9079,
+     "kaempferol": 0.9711,
+     "genistein": 0.9026
+    },
+    "CNN": {
+     "resveratrol": 0.9921,
+     "luteolin": 0.4605,
+     "apigenin": 0.8763,
+     "kaempferol": 0.9605,
+     "genistein": 0.85
+    },
+    "Vina": {
+     "resveratrol": 0.4711,
+     "luteolin": 0.7132,
+     "apigenin": 0.6974,
+     "kaempferol": 0.6342,
+     "genistein": 0.5763
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 9.5,
+     "ef10": 8.75,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9399,
+     "bedroc20": 0.666
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.9327,
+     "bedroc20": 0.5096
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.9038,
+     "bedroc20": 0.7114
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.8805,
+    "CNN": 0.8279,
+    "Vina": 0.6184
+   }
+  },
+  {
+   "scheme": "5FOLD_s4_f2",
+   "held_out": [
+    "egcg"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "egcg": 0.6211
+    },
+    "CNN": {
+     "egcg": 0.5342
+    },
+    "Vina": {
+     "egcg": 0.8605
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9557,
+     "bedroc20": 0.9161
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 9.5,
+     "ef10": 7.5,
+     "hits5": 4,
+     "top5n": 10,
+     "auc": 0.922,
+     "bedroc20": 0.6661
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9121,
+     "bedroc20": 0.824
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.6211,
+    "CNN": 0.5342,
+    "Vina": 0.8605
+   }
+  },
+  {
+   "scheme": "5FOLD_s4_f3",
+   "held_out": [
+    "emodin"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 1,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "emodin": 0.7132
+    },
+    "CNN": {
+     "emodin": 0.8868
+    },
+    "Vina": {
+     "emodin": 0.8289
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 8.75,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9653,
+     "bedroc20": 0.8584
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 7.125,
+     "ef10": 6.25,
+     "hits5": 3,
+     "top5n": 10,
+     "auc": 0.932,
+     "bedroc20": 0.5946
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 7.5,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9172,
+     "bedroc20": 0.8259
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.7132,
+    "CNN": 0.8868,
+    "Vina": 0.8289
+   }
+  },
+  {
+   "scheme": "5FOLD_s4_f4",
+   "held_out": [
+    "quercetin"
+   ],
+   "n_ref": 7,
+   "n_pos_held": 1,
+   "n_nonflav_held": 0,
+   "ef5_denom_topn": 10,
+   "ef5_denom_npos": 8,
+   "ef5_denom_N": 190,
+   "pct": {
+    "ECFP4": {
+     "quercetin": 0.9184
+    },
+    "CNN": {
+     "quercetin": 0.8553
+    },
+    "Vina": {
+     "quercetin": 0.7395
+    }
+   },
+   "variants": {
+    "PURE_ECFP4": {
+     "ef5": 16.625,
+     "ef10": 10.0,
+     "hits5": 7,
+     "top5n": 10,
+     "auc": 0.9921,
+     "bedroc20": 0.9082
+    },
+    "PURE_CNN": {
+     "ef5": 4.75,
+     "ef10": 2.5,
+     "hits5": 2,
+     "top5n": 10,
+     "auc": 0.8152,
+     "bedroc20": 0.2963
+    },
+    "VAR_A_PARALLEL": {
+     "ef5": 11.875,
+     "ef10": 7.5,
+     "hits5": 5,
+     "top5n": 10,
+     "auc": 0.9502,
+     "bedroc20": 0.7193
+    },
+    "VAR_B_SERIAL_CNN50": {
+     "ef5": 14.25,
+     "ef10": 8.75,
+     "hits5": 6,
+     "top5n": 10,
+     "auc": 0.9351,
+     "bedroc20": 0.8723
+    }
+   },
+   "held_out_pct_mean": {
+    "ECFP4": 0.9184,
+    "CNN": 0.8553,
+    "Vina": 0.7395
+   }
+  }
+ ]
+}

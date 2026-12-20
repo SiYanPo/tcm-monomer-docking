@@ -1,0 +1,53 @@
+{
+ "target": "EGFR",
+ "n": 190,
+ "n_pos": 8,
+ "n_neg": 182,
+ "signals": [
+  {
+   "signal": "ECFP4",
+   "auc": 0.871,
+   "ef5": 9.5,
+   "ef10": 6.25,
+   "bedroc20": 0.474,
+   "top10_hits": 4
+  },
+  {
+   "signal": "CNN",
+   "auc": 0.81,
+   "ef5": 4.75,
+   "ef10": 2.5,
+   "bedroc20": 0.296,
+   "top10_hits": 2
+  },
+  {
+   "signal": "Vina",
+   "auc": 0.693,
+   "ef5": 0.0,
+   "ef10": 0.0,
+   "bedroc20": 0.02,
+   "top10_hits": 0
+  }
+ ],
+ "note": "对接 190/195。**被剔除的 5 个均为大分子非黄酮**：echinacoside（苯乙醇苷）、ginsenoside Rb1（皂苷）、piceid（白藜芦醇苷）、punicalagin / tannic acid（鞣质）。已实测该排除的影响：纳入全部 195 个时 ECFP4 AUC=0.8753、EF5=9.75（4/10）；190 子集 AUC=0.8760、EF5=9.50（4/10）→ **ΔAUC=0.0007、ΔEF5=0.25**，对结论无实质影响（此前担心'系统性高估 ECFP4 优势'，实测不成立）。但注意：这些分子因超出 Vina/CNN 的可处理尺寸而被排除，任何'全库覆盖'的声明仍须限定为'192 个可对接分子'。",
+ "cohort_check": {
+  "n_library": 195,
+  "n_used": 190,
+  "excluded": [
+   "echinacoside",
+   "ginsenoside_rb1",
+   "piceid",
+   "punicalagin",
+   "tannic_acid"
+  ],
+  "excluded_are_flavonoid": false,
+  "ecfp4_auc_195": 0.8753,
+  "ecfp4_ef5_195": 9.75,
+  "ecfp4_auc_190": 0.876,
+  "ecfp4_ef5_190": 9.5,
+  "delta_auc": 0.0007,
+  "delta_ef5": 0.25,
+  "verdict": "NEGLIGIBLE_EFFECT",
+  "method": "留一法 ECFP4（参考集=8 个 EGFR 阳性，排除自身）"
+ }
+}

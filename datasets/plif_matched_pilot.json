@@ -1,0 +1,1583 @@
+{
+ "n": 196,
+ "n_active": 10,
+ "n_decoy": 186,
+ "auc": 0.645,
+ "auc_shape_similar_subset": 0.553,
+ "fpr_at_90recall": 0.769,
+ "nonempty_fp_ratio": 0.934,
+ "bootstrap_95ci": [
+  0.481,
+  0.792
+ ],
+ "rows": [
+  {
+   "target": "1e66",
+   "code": "1gpk",
+   "kind": "active",
+   "sim": 1.0,
+   "shape": 0.6978965949216416,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1gpn",
+   "kind": "active",
+   "sim": 1.0,
+   "shape": 1.0922889727156784,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66",
+   "kind": "active",
+   "sim": 1.0,
+   "shape": 8.353170715704582,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2p15",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 10.472337824156833,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3g31",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 13.189718205596865,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3e93",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 8.87340406297815,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3cj4",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 6.593303533776288,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1h22",
+   "kind": "active",
+   "sim": 0.3333333333333333,
+   "shape": 2.751524334654688,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1h23",
+   "kind": "active",
+   "sim": 0.3333333333333333,
+   "shape": 5.4145598766448515,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1z9g",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 7.590795093383553,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2w4x",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 13.871129225326468,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2fxs",
+   "kind": "decoy",
+   "sim": 0.14285714285714285,
+   "shape": 10.980497368268017,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1nc3",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.437968375676649,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2brb",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 8.951777035428137,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3dd0",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 9.072587840463905,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4lzs",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.631863173053877,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3b68",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 10.756369208748044,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4crc",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 8.952225503034226,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3ao4",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.96930736997651,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4cr9",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.953189711023343,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3bgz",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 6.845658351273398,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3gc5",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 9.213109766114052,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4eo8",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 7.434966740325546,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1mq6",
+   "kind": "decoy",
+   "sim": 0.42857142857142855,
+   "shape": 11.781624188055632,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3pxf",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 5.991340315794574,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4owm",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 8.770273924124282,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2wtv",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 12.754277120565352,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3b65",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 9.506205097271515,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4w9l",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 13.845493980872854,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1p1q",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 6.462905863162437,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1ps3",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 13.731094879643514,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4x6p",
+   "kind": "decoy",
+   "sim": 0.5714285714285714,
+   "shape": 9.730351210969763,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4mgd",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.853637315254772,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2xys",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 5.705936865453161,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3kr8",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 7.477859010187566,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2v7a",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 11.83635570361924,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3zt2",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 11.17603642292246,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3u5j",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 12.487011907393056,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3d4z",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.512946302473786,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3g0w",
+   "kind": "decoy",
+   "sim": 0.16666666666666666,
+   "shape": 9.916321643051484,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1s38",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.21998825313333,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2yge",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 14.503647001959202,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3prs",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 10.579798244762575,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3gbb",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 10.241890135196378,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2weg",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.681630776852503,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2zcr",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 15.136203918730653,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3n76",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 8.930809626197968,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3mss",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 8.450005906008263,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4e6q",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 10.088784761119179,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4gid",
+   "kind": "decoy",
+   "sim": 0.5714285714285714,
+   "shape": 10.355726448157467,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4de2",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 11.063403175971336,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4cig",
+   "kind": "decoy",
+   "sim": 0.5714285714285714,
+   "shape": 10.37369642934816,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2cbv",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.269636445868052,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3rr4",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.768665854302565,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4j21",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 10.37418533757821,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2yki",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 10.360135900616429,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1o0h",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 15.43571369027851,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3up2",
+   "kind": "decoy",
+   "sim": 0.2857142857142857,
+   "shape": 8.53292480838349,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3ozs",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 9.287566083304378,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2wca",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 10.910279759353905,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2p4y",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 16.25277276763889,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4ddk",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 11.49994730913249,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2pog",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 9.229610679748665,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1pxn",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 12.584922472538755,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4k77",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 5.322698943376839,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_5a7b",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 12.761826410216845,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3coz",
+   "kind": "decoy",
+   "sim": 0.2,
+   "shape": 13.076468400503021,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2ymd",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 5.6107653777554525,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3n86",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 9.02416048928248,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4gr0",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 14.399132756767754,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2zb1",
+   "kind": "decoy",
+   "sim": 0.42857142857142855,
+   "shape": 14.4502315715566,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2hb1",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.406769001010415,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1ydt",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 14.336682460296538,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2yfe",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 8.213474251024397,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3rlr",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 7.11056822242981,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3p5o",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 9.351845372797008,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4m0z",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.683399949274001,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3nx7",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 8.879341235019922,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3kwa",
+   "kind": "decoy",
+   "sim": 0.125,
+   "shape": 14.246147788823063,
+   "n_fp": 6
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4ciw",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 10.56514447471708,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3fv2",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 10.971479536181123,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1z95",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 10.578982667121018,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4ivd",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 7.604682731365266,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4bkt",
+   "kind": "decoy",
+   "sim": 0.16666666666666666,
+   "shape": 7.775652556874525,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3d6q",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 8.06915478418046,
+   "n_fp": 0
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2qbr",
+   "kind": "decoy",
+   "sim": 0.42857142857142855,
+   "shape": 10.722611034768216,
+   "n_fp": 5
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4jsz",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.4914049654599,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3nq9",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 12.464726027851151,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2vvn",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.83354563958056,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_4m0y",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 10.178318780892095,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2j7h",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 13.76289722575754,
+   "n_fp": 1
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3qgy",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 14.601585276463972,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_3pyy",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 7.694801915876188,
+   "n_fp": 4
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_1nc1",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 7.449854681930948,
+   "n_fp": 3
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2xbv",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 11.901636407606526,
+   "n_fp": 2
+  },
+  {
+   "target": "1e66",
+   "code": "1e66_2vkm",
+   "kind": "decoy",
+   "sim": 0.4444444444444444,
+   "shape": 10.319098816347633,
+   "n_fp": 8
+  },
+  {
+   "target": "1mq6",
+   "code": "2y5h",
+   "kind": "active",
+   "sim": 0.6666666666666666,
+   "shape": 8.593688672656295,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "2xbv",
+   "kind": "active",
+   "sim": 0.6666666666666666,
+   "shape": 8.638023019876263,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1z6e",
+   "kind": "active",
+   "sim": 0.5,
+   "shape": 9.272095069726157,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1lpg",
+   "kind": "active",
+   "sim": 0.6666666666666666,
+   "shape": 8.59224614834727,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3d4z",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 20.285119351878503,
+   "n_fp": 0
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3n7a",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 21.141898025645265,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1nvq",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 9.148026407375491,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3g0w",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 10.056453152718225,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6",
+   "kind": "active",
+   "sim": 0.5,
+   "shape": 7.966596196931596,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1syi",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 16.05581447484753,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3b27",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 12.270317245432258,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3zsx",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 8.003902026775002,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4kzq",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 14.087351705862465,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_5c2h",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 6.683318831253671,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4f9w",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 16.01853021368015,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4x6p",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 7.8458381161119295,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2wbg",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 17.65873632774972,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3fv1",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 18.428155277304388,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3wz8",
+   "kind": "decoy",
+   "sim": 0.8,
+   "shape": 8.327901958226505,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2w4x",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 22.273318359266227,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3ebp",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 7.560246692561579,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4de1",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.79619547675113,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3fur",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 7.24606121983468,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3twp",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 19.008933226956827,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3bgz",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 12.581713556405898,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4m0z",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 12.763962559254402,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4k18",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.523624479415062,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2br1",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 9.834239887512668,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1ps3",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 23.51103166388317,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2j7h",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 24.334124222971944,
+   "n_fp": 0
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2wnc",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.492039946462116,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3zso",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 7.483188164626911,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2vw5",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 9.421565351865842,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3k5v",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 7.272299727774909,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4crc",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 7.677233351354412,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2x00",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 15.58212727830695,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4kz6",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 19.517155174371428,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_5dwr",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 7.596356269008047,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3dd0",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 13.612528114152873,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2zy1",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.759057061255575,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3gbb",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 18.989065276024018,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4de2",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 11.332315095520972,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4ih7",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 19.028912736000045,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4ty7",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 9.062890368123968,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3pxf",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 12.086227197791274,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1bzc",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 9.042467998520289,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1qkt",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 13.724277293743956,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4ivb",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 11.512296514161914,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2qnq",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 7.990552543371243,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4e6q",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 10.540954962465625,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_5aba",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.957050714439264,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3uev",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 21.831775799648536,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3uo4",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 8.054644412796542,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3tsk",
+   "kind": "decoy",
+   "sim": 0.42857142857142855,
+   "shape": 8.262168440913833,
+   "n_fp": 6
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2xnb",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 9.004355619264546,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3nw9",
+   "kind": "decoy",
+   "sim": 0.2,
+   "shape": 9.095175770814102,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2weg",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 17.84945905177806,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1qf1",
+   "kind": "decoy",
+   "sim": 0.4,
+   "shape": 7.095194543299777,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1ydr",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 11.639135895257393,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3b68",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 7.7459406384590554,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2vkm",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.388527324237761,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3coz",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 12.418824044584804,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4ivd",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 10.58975193176263,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4dli",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 8.915749722759852,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4e5w",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 10.504189533819435,
+   "n_fp": 0
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1a30",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 16.389841271775133,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3ui7",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 10.096129402957029,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3ejr",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 10.424431890215887,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2al5",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 19.85606601500269,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3f3a",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 13.238405283346689,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2v7a",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 7.689329262000914,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3n76",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.357604791305997,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1q8u",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 10.557623424030455,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3nq9",
+   "kind": "decoy",
+   "sim": 0.25,
+   "shape": 23.28763281185573,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4ddk",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 20.581311878791308,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3kwa",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 21.198503868762412,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2cet",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 10.926914316585904,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2wer",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 11.036093585864611,
+   "n_fp": 0
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4j21",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 11.965514797848423,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1yc1",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 9.817852191927512,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2zcq",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 16.58645655318804,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4jfs",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 11.883622070059342,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3g2n",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 10.030013930302335,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3kgp",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 17.656202931795058,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1ydt",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 10.098613083066484,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2xb8",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 10.932792749038633,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1e66",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 8.451039146099795,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4f09",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 13.666622957433649,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3e93",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 9.743109671450933,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4llx",
+   "kind": "decoy",
+   "sim": 0.6666666666666666,
+   "shape": 19.2196997790648,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2yki",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 6.781471956187397,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_2qbq",
+   "kind": "decoy",
+   "sim": 0.75,
+   "shape": 9.887527763793097,
+   "n_fp": 4
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1nc1",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 10.589480552679854,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3gr2",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 15.742184900951532,
+   "n_fp": 0
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4agn",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 10.469784079070534,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3u8k",
+   "kind": "decoy",
+   "sim": 0.5,
+   "shape": 11.444316310072963,
+   "n_fp": 1
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3e92",
+   "kind": "decoy",
+   "sim": 1.0,
+   "shape": 9.583869368318815,
+   "n_fp": 3
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_4gr0",
+   "kind": "decoy",
+   "sim": 0.6,
+   "shape": 5.831471658628216,
+   "n_fp": 5
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_3fv2",
+   "kind": "decoy",
+   "sim": 0.3333333333333333,
+   "shape": 18.59805633480033,
+   "n_fp": 2
+  },
+  {
+   "target": "1mq6",
+   "code": "1mq6_1o0h",
+   "kind": "decoy",
+   "sim": 0.0,
+   "shape": 18.111534229984198,
+   "n_fp": 1
+  }
+ ]
+}

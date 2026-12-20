@@ -1,0 +1,10 @@
+{
+ "n": 105,
+ "n_active": 21,
+ "n_decoy": 84,
+ "mean_act": 51.5,
+ "mean_dec": 41.3,
+ "auc_gfn2": 0.464,
+ "baseline_mmff94": 0.466,
+ "verdict": "GFN2_ALSO_FAILS"
+}

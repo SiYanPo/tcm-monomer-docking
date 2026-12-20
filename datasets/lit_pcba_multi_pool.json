@@ -1,0 +1,658 @@
+{
+ "benchmark": "LIT-PCBA",
+ "design": {
+  "n_pos": 25,
+  "n_decoy": 167,
+  "seed": 2026,
+  "pool_constructions": [
+   "LIT_NATIVE",
+   "LIT_LOW_TAIL",
+   "LIT_HIGH_TAIL"
+  ],
+  "preregistered": true,
+  "primary_endpoint": "效率（观测/ceiling）在三池间是否随 decoy 相似度单调下降",
+  "decision_rule": "极差 >0.15 且 LOW_TAIL ≥ HIGH_TAIL → 机制复现"
+ },
+ "scope": "LIT-PCBA 的 decoy 为实验确认无活性且物性匹配；与 DUD-E（拓扑不相似）、TCM（库内剩余）构成三种池构造。仍属回顾性基准，不是前瞻性验证。",
+ "targets": {
+  "ALDH1_": {
+   "target": "ALDH1_",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\ALDH1_",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 200,
+   "n_decoys_available": 793,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "null_perm_p": 0.3863,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "holdout_non_dominant_top10": 0.167,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.1,
+      0.506
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 8,
+     "in_sample_ef5_div": 8.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.475,
+     "ceiling": 0.4,
+     "efficiency": 1.187,
+     "holdout_non_dominant_top10": 0.417,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.1,
+      0.176
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "null_perm_p": 1.0,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "holdout_non_dominant_top10": 0.0,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.254,
+      0.506
+     ]
+    }
+   ],
+   "efficiency_spread": 1.187,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "ESR1m_": {
+   "target": "ESR1m_",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\ESR1m_",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 93,
+   "n_decoys_available": 899,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 7,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 4.9,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "holdout_non_dominant_top10": 0.257,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.044,
+      1.0
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 7.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.425,
+     "ceiling": 0.4,
+     "efficiency": 1.062,
+     "holdout_non_dominant_top10": 0.343,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.044,
+      0.141
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 5,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 3.5,
+     "null_perm_p": 0.004,
+     "holdout_top10": 0.175,
+     "ceiling": 0.4,
+     "efficiency": 0.437,
+     "holdout_non_dominant_top10": 0.057,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.2,
+      1.0
+     ]
+    }
+   ],
+   "efficiency_spread": 0.625,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "FEN1__": {
+   "target": "FEN1__",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\FEN1__",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 199,
+   "n_decoys_available": 793,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "null_perm_p": 0.0295,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "holdout_non_dominant_top10": 0.125,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.068,
+      0.511
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 10.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "holdout_non_dominant_top10": 0.375,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.068,
+      0.167
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "null_perm_p": 0.0285,
+     "holdout_top10": 0.125,
+     "ceiling": 0.4,
+     "efficiency": 0.312,
+     "holdout_non_dominant_top10": 0.125,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.226,
+      0.511
+     ]
+    }
+   ],
+   "efficiency_spread": 0.626,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "GBA___": {
+   "target": "GBA___",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\GBA___",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 159,
+   "n_decoys_available": 838,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 9,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 6.3,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "holdout_non_dominant_top10": 0.237,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.065,
+      0.537
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 7,
+     "in_sample_ef5_div": 7.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.35,
+     "ceiling": 0.4,
+     "efficiency": 0.875,
+     "holdout_non_dominant_top10": 0.316,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.065,
+      0.163
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 8,
+     "in_sample_scaffolds10": 8,
+     "in_sample_ef5_div": 6.4,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.275,
+     "ceiling": 0.4,
+     "efficiency": 0.688,
+     "holdout_non_dominant_top10": 0.237,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.239,
+      0.537
+     ]
+    }
+   ],
+   "efficiency_spread": 0.187,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "KAT2A_": {
+   "target": "KAT2A_",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\KAT2A_",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 185,
+   "n_decoys_available": 815,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "null_perm_p": 0.3878,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "holdout_non_dominant_top10": 0.075,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.093,
+      0.576
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 10.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.55,
+     "ceiling": 0.4,
+     "efficiency": 1.375,
+     "holdout_non_dominant_top10": 0.55,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.093,
+      0.169
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "null_perm_p": 1.0,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "holdout_non_dominant_top10": 0.0,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.242,
+      0.576
+     ]
+    }
+   ],
+   "efficiency_spread": 1.375,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "MAPK1_": {
+   "target": "MAPK1_",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\MAPK1_",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 198,
+   "n_decoys_available": 791,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "null_perm_p": 0.0205,
+     "holdout_top10": 0.15,
+     "ceiling": 0.4,
+     "efficiency": 0.375,
+     "holdout_non_dominant_top10": 0.135,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.059,
+      0.704
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 9,
+     "in_sample_ef5_div": 9.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.4,
+     "ceiling": 0.4,
+     "efficiency": 1.0,
+     "holdout_non_dominant_top10": 0.351,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.059,
+      0.177
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "null_perm_p": 0.3863,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "holdout_non_dominant_top10": 0.054,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.256,
+      0.704
+     ]
+    }
+   ],
+   "efficiency_spread": 0.813,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "MTORC1": {
+   "target": "MTORC1",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\MTORC1",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 88,
+   "n_decoys_available": 912,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 1,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 1.0,
+     "null_perm_p": 0.7671,
+     "holdout_top10": 0.025,
+     "ceiling": 0.4,
+     "efficiency": 0.062,
+     "holdout_non_dominant_top10": 0.025,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.134,
+      0.685
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 10.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.3,
+     "ceiling": 0.4,
+     "efficiency": 0.75,
+     "holdout_non_dominant_top10": 0.3,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.134,
+      0.203
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "null_perm_p": 1.0,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "holdout_non_dominant_top10": 0.0,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.299,
+      0.685
+     ]
+    }
+   ],
+   "efficiency_spread": 0.75,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "PKM2__": {
+   "target": "PKM2__",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\PKM2__",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 199,
+   "n_decoys_available": 796,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "null_perm_p": 0.037,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "holdout_non_dominant_top10": 0.075,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.087,
+      0.508
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 10.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.325,
+     "ceiling": 0.4,
+     "efficiency": 0.812,
+     "holdout_non_dominant_top10": 0.325,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.087,
+      0.173
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 4,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 4.0,
+     "null_perm_p": 0.032,
+     "holdout_top10": 0.075,
+     "ceiling": 0.4,
+     "efficiency": 0.187,
+     "holdout_non_dominant_top10": 0.075,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.262,
+      0.508
+     ]
+    }
+   ],
+   "efficiency_spread": 0.625,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  },
+  "VDR___": {
+   "target": "VDR___",
+   "status": "OK",
+   "dir": "C:\\casf_run\\lit_pcba\\subset\\LITPCBA_9t_subset\\VDR___",
+   "files": {
+    "actives": "ligdecs.mol2(actives by name prefix)",
+    "decoys": "ligdecs.mol2"
+   },
+   "n_actives_available": 199,
+   "n_decoys_available": 794,
+   "n_pos_used": 25,
+   "pools": [
+    {
+     "pool": "LIT_NATIVE",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 2,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 2.0,
+     "null_perm_p": 0.3968,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "holdout_non_dominant_top10": 0.0,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.091,
+      0.515
+     ]
+    },
+    {
+     "pool": "LIT_LOW_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 10,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 10.0,
+     "null_perm_p": 0.0005,
+     "holdout_top10": 0.375,
+     "ceiling": 0.4,
+     "efficiency": 0.938,
+     "holdout_non_dominant_top10": 0.375,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.091,
+      0.177
+     ]
+    },
+    {
+     "pool": "LIT_HIGH_TAIL",
+     "n_pos": 25,
+     "n_decoy": 167,
+     "in_sample_hits10": 0,
+     "in_sample_scaffolds10": 10,
+     "in_sample_ef5_div": 0.0,
+     "null_perm_p": 1.0,
+     "holdout_top10": 0.0,
+     "ceiling": 0.4,
+     "efficiency": 0.0,
+     "holdout_non_dominant_top10": 0.0,
+     "self_match_handling": "EXCLUDED_IN_REFERENCE_SCORING",
+     "decoy_max_sim_range": [
+      0.238,
+      0.515
+     ]
+    }
+   ],
+   "efficiency_spread": 0.938,
+   "mechanism_reproduced": true,
+   "note": "mechanism_reproduced 要求：三池效率极差 >0.15 且 eff(LOW_TAIL) ≥ eff(HIGH_TAIL)。"
+  }
+ }
+}

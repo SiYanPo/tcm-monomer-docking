@@ -1,0 +1,130 @@
+{
+ "global_spearman": 0.929,
+ "global_exact_perm_p": 0.00223,
+ "within_group": {
+  "TCM": {
+   "n": 3,
+   "cohesion": [
+    0.3356,
+    0.3871,
+    0.4483
+   ],
+   "loo": [
+    0.856,
+    0.9095,
+    0.9407
+   ],
+   "spearman": 1.0,
+   "exact_perm_p": 0.3333
+  },
+  "ChEMBL": {
+   "n": 5,
+   "cohesion": [
+    0.1796,
+    0.1205,
+    0.1816,
+    0.1644,
+    0.1911
+   ],
+   "loo": [
+    0.6695,
+    0.2847,
+    0.4948,
+    0.377,
+    0.5596
+   ],
+   "spearman": 0.7,
+   "exact_perm_p": 0.2333
+  }
+ },
+ "threshold_sensitivity": [
+  {
+   "threshold": 0.25,
+   "TCM": {
+    "point_ge": 3,
+    "ci_lower_ge": 1,
+    "ci_upper_lt": 0,
+    "ambiguous": 2
+   },
+   "ChEMBL": {
+    "point_ge": 0,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 3,
+    "ambiguous": 2
+   },
+   "separates_by_point_estimate": true,
+   "separates_by_ci_lower": false
+  },
+  {
+   "threshold": 0.28,
+   "TCM": {
+    "point_ge": 3,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 0,
+    "ambiguous": 3
+   },
+   "ChEMBL": {
+    "point_ge": 0,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 4,
+    "ambiguous": 1
+   },
+   "separates_by_point_estimate": true,
+   "separates_by_ci_lower": false
+  },
+  {
+   "threshold": 0.3,
+   "TCM": {
+    "point_ge": 3,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 0,
+    "ambiguous": 3
+   },
+   "ChEMBL": {
+    "point_ge": 0,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 5,
+    "ambiguous": 0
+   },
+   "separates_by_point_estimate": true,
+   "separates_by_ci_lower": false
+  },
+  {
+   "threshold": 0.32,
+   "TCM": {
+    "point_ge": 3,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 0,
+    "ambiguous": 3
+   },
+   "ChEMBL": {
+    "point_ge": 0,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 5,
+    "ambiguous": 0
+   },
+   "separates_by_point_estimate": true,
+   "separates_by_ci_lower": false
+  },
+  {
+   "threshold": 0.35,
+   "TCM": {
+    "point_ge": 2,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 0,
+    "ambiguous": 3
+   },
+   "ChEMBL": {
+    "point_ge": 0,
+    "ci_lower_ge": 0,
+    "ci_upper_lt": 5,
+    "ambiguous": 0
+   },
+   "separates_by_point_estimate": false,
+   "separates_by_ci_lower": false
+  }
+ ],
+ "verdict": "**组间效应确实主导**：TCM 组内 n=3 即使 rho=1.00，精确双侧置换 p=0.333（n=3 的最小可能双侧 p 即 0.333）；ChEMBL 组内 rho=0.70、p=0.233，均不显著 → 整体 rho=0.93 主要来自「TCM 与 ChEMBL 是两个不同的世界」。**cohesion 只在组间（TCM vs ChEMBL）区分两个化学空间；在组内没有证据表明它能预测 LOO 排序质量**。因此 cohesion 的用途是「判断库是否属于同系列化学空间」，不是「判断靶点是否可筛」；可筛性的真正导航指标是 LOO 本身。\n0.30 **不是唯一可分阈值**：[0.25, 0.28, 0.3, 0.32] 都能把两组分开。选 0.30 是因为它落在两组点估计之间且接近 TCM 最低点 0.336，并非独立标定出的临界值 → 阈值应表述为「经验分组界」，不是硬门槛。",
+ "caveat": "n=3 与 n=5 的精确置换检验功效极低；p 不显著不能证明无关，只能说明当前数据不足以支持强宣称。",
+ "nav_file": "G:\\Work Buddy\\本地文件\\2026-11-16-21-31-31\\datasets\\signal_navigation_pic507.json"
+}

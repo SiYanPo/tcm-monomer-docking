@@ -1,0 +1,549 @@
+{
+ "n": 77,
+ "counts": {
+  "METAL_FAR": 53,
+  "METAL_CHELATOR": 23,
+  "METAL_PROXIMITY": 1
+ },
+ "rows": [
+  {
+   "code": "1k1i",
+   "n_metals": 1,
+   "min_dist_A": 22.31,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1lpg",
+   "n_metals": 1,
+   "min_dist_A": 23.06,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1mq6",
+   "n_metals": 1,
+   "min_dist_A": 23.99,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1o3f",
+   "n_metals": 1,
+   "min_dist_A": 21.46,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1oyt",
+   "n_metals": 1,
+   "min_dist_A": 16.01,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1p1q",
+   "n_metals": 3,
+   "min_dist_A": 17.84,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1ps3",
+   "n_metals": 1,
+   "min_dist_A": 2.37,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "1qf1",
+   "n_metals": 5,
+   "min_dist_A": 2.29,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "1r5y",
+   "n_metals": 1,
+   "min_dist_A": 26.57,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1s38",
+   "n_metals": 1,
+   "min_dist_A": 28.77,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1uto",
+   "n_metals": 1,
+   "min_dist_A": 24.54,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "1z9g",
+   "n_metals": 5,
+   "min_dist_A": 2.32,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "2j78",
+   "n_metals": 2,
+   "min_dist_A": 26.35,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2j7h",
+   "n_metals": 1,
+   "min_dist_A": 19.87,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2v7a",
+   "n_metals": 1,
+   "min_dist_A": 5.61,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2w4x",
+   "n_metals": 1,
+   "min_dist_A": 38.01,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2w66",
+   "n_metals": 1,
+   "min_dist_A": 38.25,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2wca",
+   "n_metals": 1,
+   "min_dist_A": 38.84,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2weg",
+   "n_metals": 1,
+   "min_dist_A": 1.9,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "2xbv",
+   "n_metals": 1,
+   "min_dist_A": 23.26,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2xj7",
+   "n_metals": 2,
+   "min_dist_A": 38.97,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "2zcq",
+   "n_metals": 2,
+   "min_dist_A": 2.14,
+   "n_atoms_within_3A": 4,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "2zcr",
+   "n_metals": 1,
+   "min_dist_A": 2.04,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3d4z",
+   "n_metals": 1,
+   "min_dist_A": 2.26,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3dd0",
+   "n_metals": 1,
+   "min_dist_A": 2.01,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3dx1",
+   "n_metals": 1,
+   "min_dist_A": 2.15,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3dx2",
+   "n_metals": 1,
+   "min_dist_A": 2.13,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3ehy",
+   "n_metals": 5,
+   "min_dist_A": 1.88,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3ejr",
+   "n_metals": 1,
+   "min_dist_A": 2.08,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3fcq",
+   "n_metals": 5,
+   "min_dist_A": 2.17,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3gc5",
+   "n_metals": 2,
+   "min_dist_A": 24.12,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3ge7",
+   "n_metals": 2,
+   "min_dist_A": 24.07,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3gy4",
+   "n_metals": 1,
+   "min_dist_A": 22.78,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3kr8",
+   "n_metals": 1,
+   "min_dist_A": 19.51,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3kwa",
+   "n_metals": 1,
+   "min_dist_A": 3.27,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_PROXIMITY"
+  },
+  {
+   "code": "3lka",
+   "n_metals": 5,
+   "min_dist_A": 4.12,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3nw9",
+   "n_metals": 1,
+   "min_dist_A": 2.09,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3nx7",
+   "n_metals": 5,
+   "min_dist_A": 2.12,
+   "n_atoms_within_3A": 3,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3oe4",
+   "n_metals": 1,
+   "min_dist_A": 2.11,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3oe5",
+   "n_metals": 1,
+   "min_dist_A": 2.12,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3ozs",
+   "n_metals": 1,
+   "min_dist_A": 2.15,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3ozt",
+   "n_metals": 1,
+   "min_dist_A": 2.17,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3qqs",
+   "n_metals": 2,
+   "min_dist_A": 13.97,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3r88",
+   "n_metals": 4,
+   "min_dist_A": 14.9,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3rr4",
+   "n_metals": 2,
+   "min_dist_A": 25.07,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3ryj",
+   "n_metals": 1,
+   "min_dist_A": 2.0,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "3tsk",
+   "n_metals": 5,
+   "min_dist_A": 6.41,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3twp",
+   "n_metals": 2,
+   "min_dist_A": 15.27,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3udh",
+   "n_metals": 1,
+   "min_dist_A": 30.29,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3ui7",
+   "n_metals": 2,
+   "min_dist_A": 6.18,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "3uuo",
+   "n_metals": 2,
+   "min_dist_A": 6.51,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4abg",
+   "n_metals": 1,
+   "min_dist_A": 24.29,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4agn",
+   "n_metals": 1,
+   "min_dist_A": 34.8,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4agp",
+   "n_metals": 1,
+   "min_dist_A": 34.67,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4agq",
+   "n_metals": 1,
+   "min_dist_A": 34.61,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4bkt",
+   "n_metals": 2,
+   "min_dist_A": 16.04,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4ea2",
+   "n_metals": 1,
+   "min_dist_A": 7.24,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4f9w",
+   "n_metals": 1,
+   "min_dist_A": 16.67,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4gkm",
+   "n_metals": 4,
+   "min_dist_A": 14.74,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4gr0",
+   "n_metals": 5,
+   "min_dist_A": 1.92,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "4ih7",
+   "n_metals": 1,
+   "min_dist_A": 36.64,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4j21",
+   "n_metals": 1,
+   "min_dist_A": 19.5,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4j3l",
+   "n_metals": 1,
+   "min_dist_A": 19.24,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4jsz",
+   "n_metals": 1,
+   "min_dist_A": 16.9,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4kzq",
+   "n_metals": 1,
+   "min_dist_A": 19.7,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4kzu",
+   "n_metals": 1,
+   "min_dist_A": 19.82,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4owm",
+   "n_metals": 4,
+   "min_dist_A": 16.01,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4tmn",
+   "n_metals": 10,
+   "min_dist_A": 2.17,
+   "n_atoms_within_3A": 2,
+   "verdict": "METAL_CHELATOR"
+  },
+  {
+   "code": "4w9c",
+   "n_metals": 3,
+   "min_dist_A": 10.49,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4w9h",
+   "n_metals": 4,
+   "min_dist_A": 10.29,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4w9i",
+   "n_metals": 3,
+   "min_dist_A": 10.43,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "4w9l",
+   "n_metals": 3,
+   "min_dist_A": 10.3,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "5a7b",
+   "n_metals": 1,
+   "min_dist_A": 34.89,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "5aba",
+   "n_metals": 1,
+   "min_dist_A": 34.83,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "5c28",
+   "n_metals": 2,
+   "min_dist_A": 7.01,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "5c2h",
+   "n_metals": 2,
+   "min_dist_A": 7.12,
+   "n_atoms_within_3A": 0,
+   "verdict": "METAL_FAR"
+  },
+  {
+   "code": "5tmn",
+   "n_metals": 10,
+   "min_dist_A": 2.08,
+   "n_atoms_within_3A": 1,
+   "verdict": "METAL_CHELATOR"
+  }
+ ]
+}

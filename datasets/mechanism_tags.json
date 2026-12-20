@@ -1,0 +1,6262 @@
+{
+ "n": 195,
+ "definitions": {
+  "value_none_means": "需要位姿/参考集才能判定；不得当作 False",
+  "tags": [
+   "PAINS",
+   "AGLYCONE_DRIVEN",
+   "COVALENT",
+   "SALT_BRIDGE",
+   "METAL_CHELATING"
+  ]
+ },
+ "molecules": [
+  {
+   "name": "quercetin",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "kaempferol",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "luteolin",
+   "category": "flavone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "apigenin",
+   "category": "flavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "baicalein",
+   "category": "flavone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "baicalin",
+   "category": "flavone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "wogonin",
+   "category": "flavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "naringenin",
+   "category": "flavanone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "hesperetin",
+   "category": "flavanone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "hesperidin",
+   "category": "flavanone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "rutin",
+   "category": "flavonol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "hyperoside",
+   "category": "flavonol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "isorhamnetin",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "myricetin",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "fisetin",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "galangin",
+   "category": "flavonol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "puerarin",
+   "category": "isoflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "daidzein",
+   "category": "isoflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "genistein",
+   "category": "isoflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "formononetin",
+   "category": "isoflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "calycosin",
+   "category": "isoflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "icariin",
+   "category": "flavonol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "epimedin C",
+   "category": "flavonol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "silybin",
+   "category": "flavonolignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "silymarin",
+   "category": "flavonolignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "ginkgetin",
+   "category": "biflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "amentoflavone",
+   "category": "biflavone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "vitexin",
+   "category": "flavone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "isovitexin",
+   "category": "flavone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "orientin",
+   "category": "flavone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "swertisin",
+   "category": "flavone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "berberine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "palmatine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "jatrorrhizine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "coptisine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "epiberberine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "matrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "oxymatrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "sophoridine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "tetrahydropalmatine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "corydaline",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "stachydrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "leonurine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "higenamine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "aconitine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "mesaconitine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "hypaconitine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "sinomenine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "ligustrazine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "evodiamine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "dyes5A(27);indol_3yl_alk(461)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "rutaecarpine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "indol_3yl_alk(461)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "camptothecin",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "vinblastine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "vincristine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "colchicine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "sanguinarine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "chelerythrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "ephedrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "pseudoephedrine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "arecoline",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "harmine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "harmaline",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "indol_3yl_alk(461)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "caffeine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "theophylline",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "theobromine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "nicotine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "betaine",
+   "category": "alkaloid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "artemisinin",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "dihydroartemisinin",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "artesunate",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "ginkgolide B",
+   "category": "diterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "bilobalide",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "tanshinone IIA",
+   "category": "diterpene_quinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "imine_one_A(321);quinone_D(2)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "cryptotanshinone",
+   "category": "diterpene_quinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "imine_one_A(321);quinone_D(2)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "tanshinone I",
+   "category": "diterpene_quinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "imine_one_A(321);quinone_D(2)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "salvianolic acid B",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "ginsenoside Rb1",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "ginsenoside Rg1",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "ginsenoside Rg3",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "ginsenoside Rd",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "notoginsenoside R1",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "astragaloside IV",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "glycyrrhizin",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "glycyrrhetinic acid",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "saikosaponin A",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "saikosaponin D",
+   "category": "triterpene_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "dioscin",
+   "category": "steroidal_saponin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "diosgenin",
+   "category": "steroidal_sapogenin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "oleanolic acid",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "ursolic acid",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "betulinic acid",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "lupeol",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "paeoniflorin",
+   "category": "monoterpene_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "albiflorin",
+   "category": "monoterpene_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "paeonol",
+   "category": "phenolic_ketone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "catalpol",
+   "category": "iridoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "epoxide",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "aucubin",
+   "category": "iridoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "geniposide",
+   "category": "iridoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "genipin",
+   "category": "iridoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "andrographolide",
+   "category": "diterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "parthenolide",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor;epoxide",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "costunolide",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "dehydrocostus lactone",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "atractylenolide I",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "atractylenolide III",
+   "category": "sesquiterpene_lactone",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "curcumol",
+   "category": "sesquiterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "beta-elemene",
+   "category": "sesquiterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "menthol",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "camphor",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "borneol",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "limonene",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "myrcene",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "linalool",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "1,8-cineole",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "alpha-pinene",
+   "category": "monoterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "beta-caryophyllene",
+   "category": "sesquiterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "farnesol",
+   "category": "sesquiterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "squalene",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "emodin",
+   "category": "anthraquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "aloe-emodin",
+   "category": "anthraquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "rhein",
+   "category": "anthraquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "chrysophanol",
+   "category": "anthraquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "physcion",
+   "category": "anthraquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PAINS_CAVEAT"
+  },
+  {
+   "name": "sennoside A",
+   "category": "anthraquinone_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "shikonin",
+   "category": "naphthoquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "ene_one_D(1);quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "alkannin",
+   "category": "naphthoquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "ene_one_D(1);quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "plumbagin",
+   "category": "naphthoquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "ene_one_D(1);quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "thymoquinone",
+   "category": "benzoquinone",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "quinone_A(370)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor;quinone",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "ferulic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "caffeic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "chlorogenic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "gallic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "ellagic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "protocatechuic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "vanillic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "p-coumaric acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "cinnamic acid",
+   "category": "phenolic_acid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "cinnamaldehyde",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "eugenol",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "isoeugenol",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "anethole",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "estragole",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "safrole",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "myristicin",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "apiol",
+   "category": "phenylpropanoid",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "coumarin",
+   "category": "coumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "psoralen",
+   "category": "furanocoumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "isopsoralen",
+   "category": "furanocoumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "imperatorin",
+   "category": "furanocoumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "osthole",
+   "category": "coumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "scopoletin",
+   "category": "coumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "esculin",
+   "category": "coumarin_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "fraxin",
+   "category": "coumarin_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "umbelliferone",
+   "category": "coumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "bergenin",
+   "category": "coumarin",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "podophyllotoxin",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "schisandrin",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "schisandrin B",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "deoxyschizandrin",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "honokiol",
+   "category": "neolignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "magnolol",
+   "category": "neolignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "arctigenin",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "secoisolariciresinol",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "pinoresinol",
+   "category": "lignan",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "resveratrol",
+   "category": "stilbene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "piceatannol",
+   "category": "stilbene",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "EGCG",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "EGC",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "ECG",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "epicatechin",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "catechin",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "gallocatechin gallate",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "theaflavin",
+   "category": "catechin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "procyanidin B2",
+   "category": "proanthocyanidin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "tannic acid",
+   "category": "tannin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "punicalagin",
+   "category": "tannin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "corilagin",
+   "category": "tannin",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "CHECK_METAL_COORDINATION"
+  },
+  {
+   "name": "beta-sitosterol",
+   "category": "phytosterol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "stigmasterol",
+   "category": "phytosterol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "campesterol",
+   "category": "phytosterol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "daucosterol",
+   "category": "phytosterol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "ergosterol",
+   "category": "phytosterol",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "withaferin A",
+   "category": "withanolide",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor;epoxide",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "withanolide D",
+   "category": "withanolide",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor;epoxide",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "cucurbitacin B",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "cucurbitacin E",
+   "category": "triterpene",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "salidroside",
+   "category": "phenolic_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "rhodiolin",
+   "category": "phenolic_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": null,
+     "evidence": "非糖苷",
+     "action": "无需处理"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "NONE"
+  },
+  {
+   "name": "gastrodin",
+   "category": "phenolic_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "syringin",
+   "category": "phenylpropanoid_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "eleutheroside E",
+   "category": "lignan_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "icariside II",
+   "category": "flavonol_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  },
+  {
+   "name": "verbascoside",
+   "category": "phenolic_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "echinacoside",
+   "category": "phenolic_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": true,
+     "evidence": "catechol_A(92)",
+     "action": "子类型为 catechol_A 时优先做氧化/假阳性对照；A/B 类可保留但须标注，C 类仅提示"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": true,
+     "evidence": "michael_acceptor",
+     "action": "REQUIRES_COVALENT_DOCKING；须算 Cys-S 到亲电碳距离，≤4 Å 转共价评估"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": true,
+     "evidence": "catechol",
+     "action": "若靶点含金属离子（如 MMP、HDAC、碳酸酐酶）须单独评估配位；非金属靶点仅作提示"
+    }
+   },
+   "priority_action": "COVALENT_ROUTE_FIRST"
+  },
+  {
+   "name": "piceid",
+   "category": "stilbene_glycoside",
+   "tags": {
+    "PAINS": {
+     "value": false,
+     "evidence": "no PAINS alert",
+     "action": "常规推进"
+    },
+    "AGLYCONE_DRIVEN": {
+     "value": "glycoside_present",
+     "evidence": "库内为糖苷：剥糖后 ECFP4 是否显著提升需参考集计算",
+     "action": "完整分子与苷元同时测（β-葡萄糖苷酶预处理对照）；不得只用苷元分数排序"
+    },
+    "COVALENT": {
+     "value": false,
+     "evidence": "no electrophilic warhead",
+     "action": "按非共价处理"
+    },
+    "SALT_BRIDGE": {
+     "value": null,
+     "evidence": "需对接位姿与盐敏感性计算（filter_pipeline 的 salt_sensitivity）",
+     "action": "拿到位姿后评估；>2.0 标 SALT_BRIDGE_DRIVEN 并人工复核"
+    },
+    "METAL_CHELATING": {
+     "value": false,
+     "evidence": "no bidentate motif",
+     "action": "常规推进"
+    }
+   },
+   "priority_action": "PK_NOTE_ONLY"
+  }
+ ],
+ "priority_summary": {
+  "CHECK_METAL_COORDINATION": 25,
+  "NONE": 98,
+  "PK_NOTE_ONLY": 31,
+  "COVALENT_ROUTE_FIRST": 31,
+  "PAINS_CAVEAT": 10
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "targets": {
+  "EGFR": {
+   "loo_ci_lo": 0.7723,
+   "ef5_ci_lo": 0.3,
+   "n_pos": 8,
+   "n_positive_scaffolds": 5,
+   "max_scaffold_fraction": 0.5
+  },
+  "VEGFR2": {
+   "loo_ci_lo": 0.8487,
+   "ef5_ci_lo": 0.3,
+   "n_pos": 7,
+   "n_positive_scaffolds": 4,
+   "max_scaffold_fraction": 0.571
+  },
+  "CDK2": {
+   "loo_ci_lo": 0.8918,
+   "ef5_ci_lo": 0.3,
+   "n_pos": 6,
+   "n_positive_scaffolds": 3,
+   "max_scaffold_fraction": 0.667
+  }
+ },
+ "by_threshold": {
+  "0.7": {
+   "EGFR": "PROBE",
+   "VEGFR2": "PROBE",
+   "CDK2": "PROBE"
+  },
+  "0.75": {
+   "EGFR": "PROBE",
+   "VEGFR2": "PROBE",
+   "CDK2": "PROBE"
+  },
+  "0.8": {
+   "EGFR": "RELATIVE",
+   "VEGFR2": "PROBE",
+   "CDK2": "PROBE"
+  },
+  "0.85": {
+   "EGFR": "RELATIVE",
+   "VEGFR2": "RELATIVE",
+   "CDK2": "PROBE"
+  },
+  "0.9": {
+   "EGFR": "RELATIVE",
+   "VEGFR2": "RELATIVE",
+   "CDK2": "RELATIVE"
+  }
+ },
+ "verdict": "决策在 0.75→0.80, 0.80→0.85, 0.85→0.90 发生变化 → **0.80 是经验阈值，论文必须写明决策对阈值敏感**，并报告本表。"
+}

@@ -1,0 +1,85 @@
+{
+ "EGFR": {
+  "n_pos_all": 8,
+  "n_pos_clean": 4,
+  "tau_abs_all": -0.821,
+  "hits_all": [
+   8,
+   8,
+   7,
+   7,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tau_abs_clean": -0.679,
+  "hits_clean": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2
+  ]
+ },
+ "VEGFR2": {
+  "n_pos_all": 7,
+  "n_pos_clean": 4,
+  "tau_abs_all": -0.679,
+  "hits_all": [
+   7,
+   7,
+   7,
+   7,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tau_abs_clean": -0.679,
+  "hits_clean": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2
+  ]
+ },
+ "CDK2": {
+  "n_pos_all": 6,
+  "n_pos_clean": 4,
+  "tau_abs_all": -0.679,
+  "hits_all": [
+   6,
+   6,
+   6,
+   6,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tau_abs_clean": -0.679,
+  "hits_clean": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2
+  ]
+ },
+ "_design": {
+  "bins": "frozen 9 absolute cut-points, 167 decoys per bin",
+  "positives": "natural-product literature actives in TCM library",
+  "pains": "RDKit PAINS A+B+C"
+ }
+}

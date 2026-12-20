@@ -1,0 +1,27 @@
+{
+ "data_sources": {
+  "NPASS": "HTTP 502（本机网络/代理不可达）",
+  "COCONUT": "/api/molecules 与 /api/molecules/search 均返回 SPA HTML（含 CSRF token），无法直接取 JSON；需要浏览器会话",
+  "ChEMBL natural_product flag": "可用，作为内部对照"
+ },
+ "chembl_scale": {
+  "n_molecules_total": 2921148,
+  "n_natural_products": 98989,
+  "natural_product_share": 0.0339,
+  "n_egfr_ic50_activities": 26600
+ },
+ "observed": {
+  "n_structures_scanned_on_egfr": 6000,
+  "n_flavonoids_found": 3,
+  "flavonoid_hit_rate": 0.0005,
+  "library_flavonoid_share": 0.1282
+ },
+ "order_of_magnitude": {
+  "expected_flavonoids_if_library_like": 769.2,
+  "fold_lower_than_expected": 256.4,
+  "note": "用中药库的黄酮占比（25/195）作为参照，若 EGFR 结构与库成分同样富含黄酮，6,000 个结构里应有约 769 个；实测 3 个，低约 256 倍。这是量级估计，不是统计检验——它的作用是说明差异不可能由抽样波动造成。"
+ },
+ "verdict": "NOT_A_COLLECTION_BIAS",
+ "verdict_text": "ChEMBL 收录天然产物 98,989 个（占全库 3.4%），**不存在排斥天然产物的收录偏差**。在此前提下，EGFR 的 6000 个结构中仅 3 个黄酮，比按库内黄酮占比推算的 769 个低约 256 倍 → 「公开数据补不出黄酮阳性」是**活性数据本身的稀缺**，不是数据库偏见。",
+ "limitation": "① NPASS/COCONUT 未能取数（见 data_sources），本条为 ChEMBL 内部对照，不是跨库验证；② 量级估算假设「EGFR 结构与中药库同样富含黄酮」，该假设本身可被质疑（EGFR 抑制剂以嘧啶/喹唑啉为主），因此倍数只作量级参考；③ 若日后能访问 NPASS，应以其 target-activity 表直接复核。"
+}

@@ -1,0 +1,53 @@
+{
+ "spearman_ecfp4": 0.929,
+ "p_ecfp4": 0.0025,
+ "pearson_ecfp4": 0.705,
+ "p_pearson": 0.077,
+ "spearman_cnn": 0.286,
+ "p_cnn": 0.5345,
+ "data": [
+  {
+   "target": "1e66",
+   "ref_diversity": 0.25,
+   "ecfp4_auc": 0.932,
+   "cnn_auc": 0.989
+  },
+  {
+   "target": "1mq6",
+   "ref_diversity": 0.129,
+   "ecfp4_auc": 0.803,
+   "cnn_auc": 0.768
+  },
+  {
+   "target": "1nvq",
+   "ref_diversity": 0.109,
+   "ecfp4_auc": 0.678,
+   "cnn_auc": 0.889
+  },
+  {
+   "target": "1o3f",
+   "ref_diversity": 0.136,
+   "ecfp4_auc": 0.949,
+   "cnn_auc": 0.783
+  },
+  {
+   "target": "1u1b",
+   "ref_diversity": 0.384,
+   "ecfp4_auc": 0.989,
+   "cnn_auc": 0.872
+  },
+  {
+   "target": "2al5",
+   "ref_diversity": 0.112,
+   "ecfp4_auc": 0.806,
+   "cnn_auc": 0.732
+  },
+  {
+   "target": "2cet",
+   "ref_diversity": 0.133,
+   "ecfp4_auc": 0.87,
+   "cnn_auc": 0.236
+  }
+ ],
+ "interpretation": "参考集内部多样性越低(数值越小=越异质)，ECFP4 AUC 越低 → 其效力依赖拓扑近邻"
+}

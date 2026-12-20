@@ -1,0 +1,246 @@
+{
+ "purpose": "Round-21/22 statistical reconciliation on n_decoy>=10 bins",
+ "design": {
+  "bin_inclusion": "bins with n_decoy_actual >= 10 (all filled bins; min 44, BACE1 8 bins -> 8!)",
+  "tau_rounding": "unrounded observed and permuted tau",
+  "null_resamples": 10000,
+  "independent_draws": 20000,
+  "seed": 2026
+ },
+ "exhaustive": {
+  "EGFR": {
+   "n_bins": 8,
+   "n_perm": 40320,
+   "tau_obs": -0.8214,
+   "tau_count": 24,
+   "tau_p": 0.00062,
+   "rho_obs": -0.9636,
+   "rho_count": 24,
+   "rho_p": 0.00062,
+   "floor": 2.48e-05
+  },
+  "VEGFR2": {
+   "n_bins": 8,
+   "n_perm": 40320,
+   "tau_obs": -0.6786,
+   "tau_count": 144,
+   "tau_p": 0.003596,
+   "rho_obs": -0.9129,
+   "rho_count": 144,
+   "rho_p": 0.003596,
+   "floor": 2.48e-05
+  },
+  "CDK2": {
+   "n_bins": 8,
+   "n_perm": 40320,
+   "tau_obs": -0.6786,
+   "tau_count": 144,
+   "tau_p": 0.003596,
+   "rho_obs": -0.9129,
+   "rho_count": 144,
+   "rho_p": 0.003596,
+   "floor": 2.48e-05
+  },
+  "AChE": {
+   "n_bins": 8,
+   "n_perm": 40320,
+   "tau_obs": -0.8571,
+   "tau_count": 12,
+   "tau_p": 0.000322,
+   "rho_obs": -0.9698,
+   "rho_count": 12,
+   "rho_p": 0.000322,
+   "floor": 2.48e-05
+  },
+  "DPP4": {
+   "n_bins": 8,
+   "n_perm": 40320,
+   "tau_obs": -0.75,
+   "tau_count": 48,
+   "tau_p": 0.001215,
+   "rho_obs": -0.9322,
+   "rho_count": 48,
+   "rho_p": 0.001215,
+   "floor": 2.48e-05
+  },
+  "BACE1": {
+   "n_bins": 9,
+   "n_perm": 362880,
+   "tau_obs": -0.8889,
+   "tau_count": 16,
+   "tau_p": 4.7e-05,
+   "rho_obs": -0.9832,
+   "rho_count": 16,
+   "rho_p": 4.7e-05,
+   "floor": 2.76e-06
+  }
+ },
+ "joint_sync": {
+  "targets": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "n_bins": 8,
+  "n_perm": 40320,
+  "obs_sum_tau": -2.1786,
+  "count_le_obs": 24,
+  "p_one_sided": 0.00062,
+  "note": "same bin permutation applied to all three targets (one shared construction)"
+ },
+ "joint_independent": {
+  "targets": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "n_bins": 8,
+  "n_draws": 20000,
+  "count_le_obs": 0,
+  "p_one_sided": 5e-05,
+  "floor": 5e-05,
+  "note": "independent per-target permutations; contrast to synchronous"
+ },
+ "mechanical_null": {
+  "EGFR": {
+   "p_empirical": 0.0002,
+   "count_le_obs": 1,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.714,
+   "chance_range": [
+    0.0595,
+    0.1923
+   ],
+   "obs_tau": -0.762,
+   "z": -3.26,
+   "null_sd_degenerate": false
+  },
+  "VEGFR2": {
+   "p_empirical": 0.0018,
+   "count_le_obs": 17,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.714,
+   "chance_range": [
+    0.0595,
+    0.2222
+   ],
+   "obs_tau": -0.571,
+   "z": -2.17,
+   "null_sd_degenerate": false
+  },
+  "CDK2": {
+   "p_empirical": 0.0033,
+   "count_le_obs": 32,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.714,
+   "chance_range": [
+    0.0595,
+    0.2222
+   ],
+   "obs_tau": -0.571,
+   "z": -2.12,
+   "null_sd_degenerate": false
+  },
+  "AChE": {
+   "p_empirical": 0.0001,
+   "count_le_obs": 0,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.286,
+   "chance_range": [
+    0.0595,
+    0.1
+   ],
+   "obs_tau": -0.857,
+   "z": null,
+   "null_sd_degenerate": true
+  },
+  "DPP4": {
+   "p_empirical": 0.0001,
+   "count_le_obs": 0,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.286,
+   "chance_range": [
+    0.0595,
+    0.1754
+   ],
+   "obs_tau": -0.81,
+   "z": null,
+   "null_sd_degenerate": true
+  },
+  "BACE1": {
+   "p_empirical": 0.0001,
+   "count_le_obs": 0,
+   "floor": 0.0001,
+   "chance_only_expected_tau": 0.571,
+   "chance_range": [
+    0.0595,
+    0.1099
+   ],
+   "obs_tau": -0.893,
+   "z": -58.3,
+   "null_sd_degenerate": false
+  }
+ },
+ "chance_corrected_tau": {
+  "EGFR": -0.929,
+  "VEGFR2": -0.786,
+  "CDK2": -0.786,
+  "AChE": -0.857,
+  "DPP4": -0.75,
+  "BACE1": -0.917
+ },
+ "naive_baseline": {
+  "n_pools_13": 13,
+  "constant_mae_13": 0.2765,
+  "primary_mae_13": 0.2758,
+  "four_input_mae": 0.436,
+  "n_targets_8_p90": 8,
+  "constant_mae_8": 0.2891,
+  "primary_mae_8": 0.3987,
+  "secondary_mae_8": 0.3626,
+  "median_abs_err_primary_8": 0.3615,
+  "note": "constant predictor returns mean measured efficiency; 8-target P90 validation primary is worse than a constant"
+ },
+ "tau_sets_check": {
+  "50pos_per_active": {
+   "AChE": -0.944,
+   "DPP4": -0.972,
+   "BACE1": -0.972
+  },
+  "full_library_N30": {
+   "EGFR": -0.833,
+   "VEGFR2": -0.722,
+   "CDK2": -0.75,
+   "AChE": -0.972,
+   "DPP4": -0.972,
+   "BACE1": -0.972
+  },
+  "full_library_N60": {
+   "EGFR": -0.833,
+   "VEGFR2": -0.75,
+   "CDK2": -0.75,
+   "AChE": -0.944,
+   "DPP4": -0.972,
+   "BACE1": -0.972
+  },
+  "full_library_N90": {
+   "EGFR": -0.833,
+   "VEGFR2": -0.75,
+   "CDK2": -0.75,
+   "AChE": -0.944,
+   "DPP4": -0.972,
+   "BACE1": -0.972
+  },
+  "full_library_300x30k": {
+   "AChE": -0.972,
+   "DPP4": -0.944,
+   "BACE1": -0.972
+  },
+  "distinct_sources": [
+   "gradient_expanded_positives.json",
+   "fixed_n_scale_chembl37.json",
+   "full_library_grid.json"
+  ],
+  "note": "different frozen files and different per-bin hit counts; tau takes a small discrete set near -1 when saturated"
+ }
+}

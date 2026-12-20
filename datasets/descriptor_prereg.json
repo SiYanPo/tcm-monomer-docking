@@ -1,0 +1,78 @@
+{
+ "created_utc": "2026-12-08T17:01:46+00:00",
+ "purpose": "检验 v5.53 的 cohesion 线索是否为『同一化学型』的真实结构效应，而不是 ECFP4 度量与效率之间的同义反复：改用不含指纹两两相似度的结构描述符重做预注册验证。",
+ "features": {
+  "scaffold_entropy": "Murcko 骨架分布的归一化 Shannon 熵",
+  "descriptor_spread": "阳性集在 7 维标准化物性空间的平均两两欧氏距离；每维除以冻结的全局 SD",
+  "fg_entropy": "12 类官能团分布的归一化 Shannon 熵",
+  "dominant_scaffold_share": "最常见骨架占阳性的比例（诊断用，不进模型）",
+  "p90": "decoy 对阳性的 90 分位最大 ECFP4 相似度（decoy 侧轴，沿用）",
+  "cohesion": "阳性两两平均 ECFP4 Tanimoto（仅作对照模型，不进 primary）"
+ },
+ "descriptor_columns": [
+  "MW",
+  "MolLogP",
+  "TPSA",
+  "HBD",
+  "HBA",
+  "RotB",
+  "AromRings"
+ ],
+ "global_sd": {
+  "n_molecules": 14126,
+  "sd": [
+   127.9228,
+   1.8844,
+   40.8518,
+   1.5911,
+   2.6426,
+   3.5612,
+   1.2455
+  ],
+  "columns": [
+   "MW",
+   "MolLogP",
+   "TPSA",
+   "HBD",
+   "HBA",
+   "RotB",
+   "AromRings"
+  ]
+ },
+ "targets": {
+  "tcm": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "chembl": [
+   "CHEMBL1973",
+   "CHEMBL220",
+   "CHEMBL221",
+   "CHEMBL230",
+   "CHEMBL235",
+   "CHEMBL284",
+   "CHEMBL4822",
+   "CHEMBL3833502"
+  ],
+  "dude": [
+   "pparg",
+   "dpp4"
+  ],
+  "n_pools": 13,
+  "note": "与 v5.53 完全相同的 13 个池；n_pos≤25、decoy=167、seed=2026"
+ },
+ "models": {
+  "primary": "a + b*scaffold_entropy + c*descriptor_spread + d*fg_entropy + e*p90",
+  "comparator_structure_only": "a + b*scaffold_entropy + c*descriptor_spread + d*fg_entropy",
+  "comparator_cohesion": "a + b*cohesion + c*p90"
+ },
+ "pass_rule": {
+  "mae_le": 0.2,
+  "frac_within_tol_ge": 0.6,
+  "must_beat": "primary MAE 严格小于 comparator_cohesion MAE",
+  "statement": "MAE ≤ 0.2 且 ≥60% 在 ±0.2，且优于 v5.53 的 cohesion 模型"
+ },
+ "optimism_caveat": "靶点池与 v5.53 相同，属乐观偏倚的内部检验；通过只表示『值得做前瞻性 Stage 2』，不表示效率可预测。",
+ "script_sha256_16": "f1b0b6012c29d4af"
+}

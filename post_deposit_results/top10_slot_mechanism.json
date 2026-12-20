@@ -1,0 +1,413 @@
+{
+ "purpose": "Top-10 非阳性槽位的身份分解：骨架类似物 vs 骨架无关分子，用来把『骨架互认』从重叠比例升级为机制陈述。",
+ "design": {
+  "n_bins": 5,
+  "topn": 10,
+  "binning": "非阳性按 ECFP4 与阳性的 max Tanimoto 分位分箱",
+  "scaffold_rule": "Murcko 骨架与任一阳性完全相同 = scaffold_same"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_decoy": 187,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 54,
+     "decoy_sim_median": 0.079,
+     "decoy_sim_p90": 0.094,
+     "holdout_efficiency": 1.0,
+     "hits10": 8,
+     "nonpos_slots": 2,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 2,
+     "n_decoy": 47,
+     "decoy_sim_median": 0.115,
+     "decoy_sim_p90": 0.14,
+     "holdout_efficiency": 1.0,
+     "hits10": 8,
+     "nonpos_slots": 2,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 3,
+     "n_decoy": 23,
+     "decoy_sim_median": 0.179,
+     "decoy_sim_p90": 0.196,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 4,
+     "n_decoy": 15,
+     "decoy_sim_median": 0.208,
+     "decoy_sim_p90": 0.246,
+     "holdout_efficiency": 0.85,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 5,
+     "n_decoy": 6,
+     "decoy_sim_median": 0.281,
+     "decoy_sim_p90": 0.291,
+     "holdout_efficiency": 0.725,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 6,
+     "n_decoy": 14,
+     "decoy_sim_median": 0.333,
+     "decoy_sim_p90": 0.389,
+     "holdout_efficiency": 0.625,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 2,
+     "scaffold_same_fraction": 0.4,
+     "scaffold_same_names": [
+      "aloe-emodin",
+      "rhein"
+     ]
+    },
+    {
+     "bin": 7,
+     "n_decoy": 12,
+     "decoy_sim_median": 0.453,
+     "decoy_sim_p90": 0.48,
+     "holdout_efficiency": 0.625,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 1,
+     "scaffold_same_fraction": 0.2,
+     "scaffold_same_names": [
+      "calycosin"
+     ]
+    },
+    {
+     "bin": 8,
+     "n_decoy": 11,
+     "decoy_sim_median": 0.632,
+     "decoy_sim_p90": 0.689,
+     "holdout_efficiency": 0.55,
+     "hits10": 4,
+     "nonpos_slots": 6,
+     "scaffold_same_slots": 5,
+     "scaffold_same_fraction": 0.833,
+     "scaffold_same_names": [
+      "physcion",
+      "chrysophanol",
+      "fisetin",
+      "piceatannol",
+      "daidzein"
+     ]
+    },
+    {
+     "bin": 9,
+     "n_decoy": 5,
+     "decoy_sim_median": 0.806,
+     "decoy_sim_p90": 0.942,
+     "holdout_efficiency": 0.675,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 4,
+     "scaffold_same_fraction": 0.8,
+     "scaffold_same_names": [
+      "ECG",
+      "galangin",
+      "myricetin",
+      "isorhamnetin"
+     ]
+    }
+   ],
+   "frac_same_first": 0.0,
+   "frac_same_last": 0.8,
+   "peak_bin": 8,
+   "rises_with_similarity": true,
+   "mechanism_supported": true,
+   "testable_prediction": "不按骨架控制的 Top-5 采购中，假阳性应主要是**骨架类似物**（与已知阳性同 Murcko 骨架），而非骨架无关分子；因此『强制覆盖 ≥3 骨架』应显著降低假阳性率。"
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_decoy": 188,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 72,
+     "decoy_sim_median": 0.07,
+     "decoy_sim_p90": 0.091,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 2,
+     "n_decoy": 31,
+     "decoy_sim_median": 0.109,
+     "decoy_sim_p90": 0.138,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 3,
+     "n_decoy": 28,
+     "decoy_sim_median": 0.178,
+     "decoy_sim_p90": 0.194,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 4,
+     "n_decoy": 16,
+     "decoy_sim_median": 0.212,
+     "decoy_sim_p90": 0.237,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 5,
+     "n_decoy": 9,
+     "decoy_sim_median": 0.279,
+     "decoy_sim_p90": 0.29,
+     "holdout_efficiency": 0.825,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 6,
+     "n_decoy": 10,
+     "decoy_sim_median": 0.35,
+     "decoy_sim_p90": 0.39,
+     "holdout_efficiency": 0.775,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 2,
+     "scaffold_same_fraction": 0.4,
+     "scaffold_same_names": [
+      "aloe-emodin",
+      "rhein"
+     ]
+    },
+    {
+     "bin": 7,
+     "n_decoy": 9,
+     "decoy_sim_median": 0.446,
+     "decoy_sim_p90": 0.481,
+     "holdout_efficiency": 0.775,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 1,
+     "scaffold_same_fraction": 0.2,
+     "scaffold_same_names": [
+      "calycosin"
+     ]
+    },
+    {
+     "bin": 8,
+     "n_decoy": 10,
+     "decoy_sim_median": 0.636,
+     "decoy_sim_p90": 0.69,
+     "holdout_efficiency": 0.7,
+     "hits10": 4,
+     "nonpos_slots": 6,
+     "scaffold_same_slots": 5,
+     "scaffold_same_fraction": 0.833,
+     "scaffold_same_names": [
+      "physcion",
+      "chrysophanol",
+      "fisetin",
+      "piceatannol",
+      "daidzein"
+     ]
+    },
+    {
+     "bin": 9,
+     "n_decoy": 3,
+     "decoy_sim_median": 0.757,
+     "decoy_sim_p90": 0.796,
+     "holdout_efficiency": 1.0,
+     "hits10": 7,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 3,
+     "scaffold_same_fraction": 1.0,
+     "scaffold_same_names": [
+      "galangin",
+      "myricetin",
+      "isorhamnetin"
+     ]
+    }
+   ],
+   "frac_same_first": 0.0,
+   "frac_same_last": 1.0,
+   "peak_bin": 9,
+   "rises_with_similarity": true,
+   "mechanism_supported": true,
+   "testable_prediction": "不按骨架控制的 Top-5 采购中，假阳性应主要是**骨架类似物**（与已知阳性同 Murcko 骨架），而非骨架无关分子；因此『强制覆盖 ≥3 骨架』应显著降低假阳性率。"
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_decoy": 189,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 82,
+     "decoy_sim_median": 0.065,
+     "decoy_sim_p90": 0.089,
+     "holdout_efficiency": 1.0,
+     "hits10": 6,
+     "nonpos_slots": 4,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 2,
+     "n_decoy": 26,
+     "decoy_sim_median": 0.112,
+     "decoy_sim_p90": 0.141,
+     "holdout_efficiency": 1.0,
+     "hits10": 6,
+     "nonpos_slots": 4,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 3,
+     "n_decoy": 27,
+     "decoy_sim_median": 0.18,
+     "decoy_sim_p90": 0.194,
+     "holdout_efficiency": 1.0,
+     "hits10": 6,
+     "nonpos_slots": 4,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 4,
+     "n_decoy": 18,
+     "decoy_sim_median": 0.211,
+     "decoy_sim_p90": 0.238,
+     "holdout_efficiency": 1.0,
+     "hits10": 6,
+     "nonpos_slots": 4,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 5,
+     "n_decoy": 8,
+     "decoy_sim_median": 0.274,
+     "decoy_sim_p90": 0.285,
+     "holdout_efficiency": 0.85,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 6,
+     "n_decoy": 8,
+     "decoy_sim_median": 0.338,
+     "decoy_sim_p90": 0.369,
+     "holdout_efficiency": 0.875,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 0,
+     "scaffold_same_fraction": 0.0,
+     "scaffold_same_names": []
+    },
+    {
+     "bin": 7,
+     "n_decoy": 9,
+     "decoy_sim_median": 0.446,
+     "decoy_sim_p90": 0.481,
+     "holdout_efficiency": 0.85,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 1,
+     "scaffold_same_fraction": 0.2,
+     "scaffold_same_names": [
+      "calycosin"
+     ]
+    },
+    {
+     "bin": 8,
+     "n_decoy": 8,
+     "decoy_sim_median": 0.584,
+     "decoy_sim_p90": 0.668,
+     "holdout_efficiency": 0.85,
+     "hits10": 5,
+     "nonpos_slots": 5,
+     "scaffold_same_slots": 4,
+     "scaffold_same_fraction": 0.8,
+     "scaffold_same_names": [
+      "fisetin",
+      "piceatannol",
+      "daidzein",
+      "baicalein"
+     ]
+    },
+    {
+     "bin": 9,
+     "n_decoy": 3,
+     "decoy_sim_median": 0.757,
+     "decoy_sim_p90": 0.796,
+     "holdout_efficiency": 1.0,
+     "hits10": 6,
+     "nonpos_slots": 3,
+     "scaffold_same_slots": 3,
+     "scaffold_same_fraction": 1.0,
+     "scaffold_same_names": [
+      "galangin",
+      "myricetin",
+      "isorhamnetin"
+     ]
+    }
+   ],
+   "frac_same_first": 0.0,
+   "frac_same_last": 1.0,
+   "peak_bin": 9,
+   "rises_with_similarity": true,
+   "mechanism_supported": true,
+   "testable_prediction": "不按骨架控制的 Top-5 采购中，假阳性应主要是**骨架类似物**（与已知阳性同 Murcko 骨架），而非骨架无关分子；因此『强制覆盖 ≥3 骨架』应显著降低假阳性率。"
+  }
+ }
+}

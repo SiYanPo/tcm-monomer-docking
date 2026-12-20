@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "code": "1a30",
+   "n_pockets": 10,
+   "top_score": null,
+   "d_top_to_ligand": 22.95,
+   "d_best_to_ligand": 5.72,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1bcu",
+   "n_pockets": 13,
+   "top_score": null,
+   "d_top_to_ligand": 31.13,
+   "d_best_to_ligand": 2.15,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1bzc",
+   "n_pockets": 19,
+   "top_score": null,
+   "d_top_to_ligand": 15.0,
+   "d_best_to_ligand": 3.95,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1c5z",
+   "n_pockets": 14,
+   "top_score": null,
+   "d_top_to_ligand": 18.65,
+   "d_best_to_ligand": 1.23,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1e66",
+   "n_pockets": 54,
+   "top_score": null,
+   "d_top_to_ligand": 30.22,
+   "d_best_to_ligand": 2.4,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1eby",
+   "n_pockets": 8,
+   "top_score": null,
+   "d_top_to_ligand": 0.73,
+   "d_best_to_ligand": 0.73,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1g2k",
+   "n_pockets": 8,
+   "top_score": null,
+   "d_top_to_ligand": 1.51,
+   "d_best_to_ligand": 1.51,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1gpk",
+   "n_pockets": 26,
+   "top_score": null,
+   "d_top_to_ligand": 25.42,
+   "d_best_to_ligand": 0.86,
+   "n_pockets_within_8A": 2
+  },
+  {
+   "code": "1gpn",
+   "n_pockets": 22,
+   "top_score": null,
+   "d_top_to_ligand": 21.29,
+   "d_best_to_ligand": 3.09,
+   "n_pockets_within_8A": 1
+  },
+  {
+   "code": "1h22",
+   "n_pockets": 23,
+   "top_score": null,
+   "d_top_to_ligand": 35.27,
+   "d_best_to_ligand": 2.56,
+   "n_pockets_within_8A": 1
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "n": 3,
+ "cutoff_A": 4.0,
+ "rows": [
+  {
+   "code": "1a30",
+   "verdict": "COVALENT_NO_ELECTROPHILE"
+  },
+  {
+   "code": "2r58",
+   "verdict": "COVALENT_NO_ELECTROPHILE"
+  },
+  {
+   "code": "4dld",
+   "verdict": "COVALENT_NO_ELECTROPHILE"
+  }
+ ]
+}

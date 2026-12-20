@@ -1,0 +1,14 @@
+{
+ "per_cluster": {
+  "10317": 0.0,
+  "10788": 0.0,
+  "11009": 0.0,
+  "11167": 0.0,
+  "11324": 0.0,
+  "1145": 0.0,
+  "1485": 0.0
+ },
+ "pooled_auc": 0.0,
+ "decoy_source": "CASF-2007 decoy_sdf",
+ "pose_source": "RDKit ETKDG (Vina-free)"
+}

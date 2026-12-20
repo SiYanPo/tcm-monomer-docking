@@ -1,0 +1,111 @@
+{
+ "target": "EGFR",
+ "mode": "degraded_demo",
+ "scenario": "只保留 Top10 的主导骨架（模拟库里只有一类骨架）",
+ "top10": [
+  {
+   "name": "gallocatechin gallate",
+   "scaf": "O=C(O[C@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+   "score": 1.0,
+   "tpsa": 197.4,
+   "logp": 2.23,
+   "mw": 458.38
+  },
+  {
+   "name": "ECG",
+   "scaf": "O=C(O[C@@H]1Cc2ccccc2O[C@@H]1c1ccccc1)c1ccccc1",
+   "score": 0.8542,
+   "tpsa": 177.1,
+   "logp": 2.53,
+   "mw": 442.38
+  },
+  {
+   "name": "galangin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.8056,
+   "tpsa": 90.9,
+   "logp": 2.58,
+   "mw": 270.24
+  },
+  {
+   "name": "kaempferol",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7838,
+   "tpsa": 111.1,
+   "logp": 2.28,
+   "mw": 286.24
+  },
+  {
+   "name": "quercetin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7838,
+   "tpsa": 131.4,
+   "logp": 1.99,
+   "mw": 302.24
+  },
+  {
+   "name": "apigenin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7778,
+   "tpsa": 90.9,
+   "logp": 2.58,
+   "mw": 270.24
+  },
+  {
+   "name": "luteolin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7778,
+   "tpsa": 111.1,
+   "logp": 2.28,
+   "mw": 286.24
+  },
+  {
+   "name": "myricetin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7568,
+   "tpsa": 151.6,
+   "logp": 1.69,
+   "mw": 318.24
+  },
+  {
+   "name": "isorhamnetin",
+   "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "score": 0.7209,
+   "tpsa": 120.4,
+   "logp": 2.29,
+   "mw": 316.26
+  },
+  {
+   "name": "physcion",
+   "scaf": "O=C1c2ccccc2C(=O)c2ccccc21",
+   "score": 0.697,
+   "tpsa": 83.8,
+   "logp": 2.19,
+   "mw": 284.27
+  }
+ ],
+ "pick_a": {
+  "name": "galangin",
+  "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "score": 0.8056,
+  "tpsa": 90.9,
+  "logp": 2.58,
+  "mw": 270.24
+ },
+ "pick_b": {
+  "name": "kaempferol",
+  "scaf": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "score": 0.7838,
+  "tpsa": 111.1,
+  "logp": 2.28,
+  "mw": 286.24
+ },
+ "reason": {
+  "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "n_members": 7,
+  "d_tpsa": 20.2,
+  "d_logp": 0.3,
+  "d_mw": 16.0,
+  "rule": "TPSA>=20 或 logP>=1.0 或 MW>=80"
+ }
+}

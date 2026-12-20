@@ -1,0 +1,41 @@
+{
+ "purpose": "diagnostic-layer worked example on published pools",
+ "topn": 10,
+ "pools": {
+  "Gu_O00329_inactives": {
+   "source": "Zenodo 10.5281/zenodo.13684010, VSDS_VD.rar",
+   "target": "O00329",
+   "n_pos": 46,
+   "n_decoy": 1876,
+   "similarity_to_positives": {
+    "median": 0.227,
+    "p90": 0.398,
+    "p95": 0.462,
+    "frac_above_0.7": 0.0
+   },
+   "ceiling_full_set": 0.217,
+   "archive_check": {
+    "DTEBV_D_vs_DRSM_D_inactives_identical": true,
+    "note": "两个目录在 O00329/O14965/O60341/P00734 的 inactives.sdf 与 active_decoys.smi 哈希相同；归档不能复原 TrueDecoy/RandomDecoy 划分。",
+    "implication": "诊断层在该归档上只输出分布与 ceiling，不输出方法排名翻转的预测；paper 的 5.69/43.5 来自另一套集合定义（Supplementary Data）。"
+   }
+  },
+  "TCM_EGFR_vs_ChEMBL_cache": {
+   "n_pos": 8,
+   "n_decoy": 13931,
+   "similarity_to_positives": {
+    "median": 0.105,
+    "p90": 0.159,
+    "p95": 0.194,
+    "frac_above_0.7": 0.001
+   },
+   "ceiling_full_set": 1.0
+  },
+  "DUD_E_PPARG": {
+   "n_pos": 25,
+   "ceiling_full_set": 0.4,
+   "note": "25 positives; ceiling < 1 only when evaluated over the full set"
+  }
+ },
+ "decision_rule": "No numeric threshold is proposed. The layer reports the similarity distribution and the ceiling; a reader decides whether a pool is comparable to another."
+}

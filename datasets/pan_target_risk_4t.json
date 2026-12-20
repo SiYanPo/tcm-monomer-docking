@@ -1,0 +1,456 @@
+{
+ "n_lib": 195,
+ "pan_target_risk": [
+  {
+   "name": "quercetin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "kaempferol",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "luteolin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "apigenin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "genistein",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "resveratrol",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "galangin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.806,
+   "is_known_active": false
+  },
+  {
+   "name": "myricetin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.757,
+   "is_known_active": false
+  },
+  {
+   "name": "isorhamnetin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.721,
+   "is_known_active": false
+  },
+  {
+   "name": "amentoflavone",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.689,
+   "is_known_active": false
+  },
+  {
+   "name": "fisetin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.659,
+   "is_known_active": false
+  },
+  {
+   "name": "piceatannol",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.64,
+   "is_known_active": false
+  },
+  {
+   "name": "daidzein",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.632,
+   "is_known_active": false
+  },
+  {
+   "name": "baicalein",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.537,
+   "is_known_active": true
+  },
+  {
+   "name": "hyperoside",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.526,
+   "is_known_active": false
+  },
+  {
+   "name": "ginkgetin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.519,
+   "is_known_active": false
+  },
+  {
+   "name": "isovitexin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.481,
+   "is_known_active": false
+  },
+  {
+   "name": "p-coumaric acid",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.481,
+   "is_known_active": false
+  },
+  {
+   "name": "rutin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.462,
+   "is_known_active": false
+  },
+  {
+   "name": "orientin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.446,
+   "is_known_active": false
+  },
+  {
+   "name": "vitexin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.444,
+   "is_known_active": false
+  },
+  {
+   "name": "piceid",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.429,
+   "is_known_active": false
+  },
+  {
+   "name": "wogonin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.417,
+   "is_known_active": true
+  },
+  {
+   "name": "swertisin",
+   "n_targets": 4,
+   "top20_frac": 1.0,
+   "median_sim": 0.417,
+   "is_known_active": false
+  },
+  {
+   "name": "emodin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 1.0,
+   "is_known_active": true
+  },
+  {
+   "name": "physcion",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.697,
+   "is_known_active": false
+  },
+  {
+   "name": "chrysophanol",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.667,
+   "is_known_active": false
+  },
+  {
+   "name": "formononetin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.5,
+   "is_known_active": false
+  },
+  {
+   "name": "calycosin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.469,
+   "is_known_active": false
+  },
+  {
+   "name": "aloe-emodin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.39,
+   "is_known_active": false
+  },
+  {
+   "name": "rhein",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.39,
+   "is_known_active": false
+  },
+  {
+   "name": "rhodiolin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.385,
+   "is_known_active": false
+  },
+  {
+   "name": "baicalin",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.35,
+   "is_known_active": true
+  },
+  {
+   "name": "umbelliferone",
+   "n_targets": 4,
+   "top20_frac": 0.75,
+   "median_sim": 0.35,
+   "is_known_active": false
+  }
+ ],
+ "selective": [
+  {
+   "name": "EGCG",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.194,
+   "is_known_active": true
+  },
+  {
+   "name": "gallocatechin gallate",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.194,
+   "is_known_active": false
+  },
+  {
+   "name": "ECG",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.25,
+   "is_known_active": false
+  },
+  {
+   "name": "EGC",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.204,
+   "is_known_active": false
+  },
+  {
+   "name": "theaflavin",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.234,
+   "is_known_active": false
+  },
+  {
+   "name": "hesperetin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.259,
+   "is_known_active": false
+  },
+  {
+   "name": "corilagin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.18,
+   "is_known_active": false
+  },
+  {
+   "name": "procyanidin B2",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.227,
+   "is_known_active": false
+  },
+  {
+   "name": "tannic acid",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.155,
+   "is_known_active": false
+  },
+  {
+   "name": "plumbagin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.293,
+   "is_known_active": false
+  },
+  {
+   "name": "ferulic acid",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.289,
+   "is_known_active": false
+  },
+  {
+   "name": "gallic acid",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.226,
+   "is_known_active": false
+  },
+  {
+   "name": "ellagic acid",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.279,
+   "is_known_active": false
+  },
+  {
+   "name": "protocatechuic acid",
+   "n_targets": 4,
+   "top20_frac": 0.25,
+   "median_sim": 0.268,
+   "is_known_active": false
+  },
+  {
+   "name": "cinnamic acid",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.267,
+   "is_known_active": false
+  },
+  {
+   "name": "silybin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.213,
+   "is_known_active": false
+  },
+  {
+   "name": "silymarin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.213,
+   "is_known_active": false
+  },
+  {
+   "name": "scopoletin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.245,
+   "is_known_active": false
+  },
+  {
+   "name": "icariside II",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.24,
+   "is_known_active": false
+  },
+  {
+   "name": "cinnamaldehyde",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.233,
+   "is_known_active": false
+  },
+  {
+   "name": "paeonol",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.222,
+   "is_known_active": false
+  },
+  {
+   "name": "icariin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.217,
+   "is_known_active": false
+  },
+  {
+   "name": "chlorogenic acid",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.208,
+   "is_known_active": false
+  },
+  {
+   "name": "eugenol",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.205,
+   "is_known_active": false
+  },
+  {
+   "name": "higenamine",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.205,
+   "is_known_active": false
+  },
+  {
+   "name": "hesperidin",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.175,
+   "is_known_active": false
+  },
+  {
+   "name": "epimedin C",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.2,
+   "is_known_active": false
+  },
+  {
+   "name": "magnolol",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.2,
+   "is_known_active": false
+  },
+  {
+   "name": "pinoresinol",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.194,
+   "is_known_active": false
+  },
+  {
+   "name": "salidroside",
+   "n_targets": 4,
+   "top20_frac": 0.0,
+   "median_sim": 0.2,
+   "is_known_active": false
+  }
+ ],
+ "criterion": "4 靶点（EGFR/COX-2/VEGFR2/CDK2），≥75% 靶点排前 20% 记为 PAN_TARGET_RISK"
+}

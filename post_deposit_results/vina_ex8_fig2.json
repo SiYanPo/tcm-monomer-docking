@@ -1,0 +1,305 @@
+{
+ "purpose": "Fig 2 的 Vina 序列改用 ex=8 分数",
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_scored_decoys": 177,
+   "kendall_tau_sim_vs_fill": -0.1,
+   "tau5_bootstrap": {
+    "tau5": -0.1,
+    "bootstrap_ci95": [
+     -0.8,
+     0.6
+    ],
+    "n_boot": 10000
+   },
+   "rows": [
+    {
+     "bin": 1,
+     "n_scored": 39,
+     "decoy_sim_median": 0.066,
+     "hits10": 2,
+     "fill": 0.25,
+     "chance_hits": 2.05,
+     "ratio_vs_chance": 0.98,
+     "wilson_fill_ci95": [
+      0.071,
+      0.591
+     ],
+     "wilson_ratio_ci95": [
+      0.331,
+      1.0
+     ]
+    },
+    {
+     "bin": 2,
+     "n_scored": 43,
+     "decoy_sim_median": 0.1,
+     "hits10": 2,
+     "fill": 0.25,
+     "chance_hits": 1.86,
+     "ratio_vs_chance": 1.07,
+     "wilson_fill_ci95": [
+      0.071,
+      0.591
+     ],
+     "wilson_ratio_ci95": [
+      0.378,
+      0.997
+     ]
+    },
+    {
+     "bin": 3,
+     "n_scored": 41,
+     "decoy_sim_median": 0.138,
+     "hits10": 6,
+     "fill": 0.75,
+     "chance_hits": 1.95,
+     "ratio_vs_chance": 3.08,
+     "wilson_fill_ci95": [
+      0.409,
+      0.929
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 4,
+     "n_scored": 41,
+     "decoy_sim_median": 0.208,
+     "hits10": 3,
+     "fill": 0.375,
+     "chance_hits": 1.95,
+     "ratio_vs_chance": 1.54,
+     "wilson_fill_ci95": [
+      0.137,
+      0.694
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 5,
+     "n_scored": 45,
+     "decoy_sim_median": 0.469,
+     "hits10": 1,
+     "fill": 0.125,
+     "chance_hits": 1.78,
+     "ratio_vs_chance": 0.56,
+     "wilson_fill_ci95": [
+      0.022,
+      0.471
+     ],
+     "wilson_ratio_ci95": [
+      0.107,
+      0.932
+     ]
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_scored_decoys": 180,
+   "kendall_tau_sim_vs_fill": -0.3,
+   "tau5_bootstrap": {
+    "tau5": -0.3,
+    "bootstrap_ci95": [
+     -0.8,
+     0.6
+    ],
+    "n_boot": 10000
+   },
+   "rows": [
+    {
+     "bin": 1,
+     "n_scored": 37,
+     "decoy_sim_median": 0.055,
+     "hits10": 6,
+     "fill": 0.857,
+     "chance_hits": 1.89,
+     "ratio_vs_chance": 3.17,
+     "wilson_fill_ci95": [
+      0.487,
+      0.974
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 2,
+     "n_scored": 45,
+     "decoy_sim_median": 0.086,
+     "hits10": 6,
+     "fill": 0.857,
+     "chance_hits": 1.56,
+     "ratio_vs_chance": 3.86,
+     "wilson_fill_ci95": [
+      0.487,
+      0.974
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 3,
+     "n_scored": 41,
+     "decoy_sim_median": 0.118,
+     "hits10": 7,
+     "fill": 1.0,
+     "chance_hits": 1.71,
+     "ratio_vs_chance": 4.1,
+     "wilson_fill_ci95": [
+      0.646,
+      1.0
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 4,
+     "n_scored": 41,
+     "decoy_sim_median": 0.2,
+     "hits10": 6,
+     "fill": 0.857,
+     "chance_hits": 1.71,
+     "ratio_vs_chance": 3.51,
+     "wilson_fill_ci95": [
+      0.487,
+      0.974
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 5,
+     "n_scored": 44,
+     "decoy_sim_median": 0.444,
+     "hits10": 2,
+     "fill": 0.286,
+     "chance_hits": 1.59,
+     "ratio_vs_chance": 1.26,
+     "wilson_fill_ci95": [
+      0.082,
+      0.641
+     ],
+     "wilson_ratio_ci95": [
+      0.481,
+      0.963
+     ]
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_scored_decoys": 178,
+   "kendall_tau_sim_vs_fill": -0.2,
+   "tau5_bootstrap": {
+    "tau5": -0.2,
+    "bootstrap_ci95": [
+     -0.6,
+     0.6
+    ],
+    "n_boot": 10000
+   },
+   "rows": [
+    {
+     "bin": 1,
+     "n_scored": 36,
+     "decoy_sim_median": 0.051,
+     "hits10": 3,
+     "fill": 0.5,
+     "chance_hits": 1.67,
+     "ratio_vs_chance": 1.8,
+     "wilson_fill_ci95": [
+      0.188,
+      0.812
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 2,
+     "n_scored": 43,
+     "decoy_sim_median": 0.076,
+     "hits10": 1,
+     "fill": 0.167,
+     "chance_hits": 1.4,
+     "ratio_vs_chance": 0.72,
+     "wilson_fill_ci95": [
+      0.03,
+      0.564
+     ],
+     "wilson_ratio_ci95": [
+      0.14,
+      0.975
+     ]
+    },
+    {
+     "bin": 3,
+     "n_scored": 40,
+     "decoy_sim_median": 0.112,
+     "hits10": 3,
+     "fill": 0.5,
+     "chance_hits": 1.5,
+     "ratio_vs_chance": 2.0,
+     "wilson_fill_ci95": [
+      0.188,
+      0.812
+     ],
+     "wilson_ratio_ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "bin": 4,
+     "n_scored": 40,
+     "decoy_sim_median": 0.195,
+     "hits10": 2,
+     "fill": 0.333,
+     "chance_hits": 1.5,
+     "ratio_vs_chance": 1.33,
+     "wilson_fill_ci95": [
+      0.097,
+      0.7
+     ],
+     "wilson_ratio_ci95": [
+      0.535,
+      0.933
+     ]
+    },
+    {
+     "bin": 5,
+     "n_scored": 43,
+     "decoy_sim_median": 0.417,
+     "hits10": 2,
+     "fill": 0.333,
+     "chance_hits": 1.4,
+     "ratio_vs_chance": 1.43,
+     "wilson_fill_ci95": [
+      0.097,
+      0.7
+     ],
+     "wilson_ratio_ci95": [
+      0.634,
+      0.863
+     ]
+    }
+   ]
+  }
+ }
+}

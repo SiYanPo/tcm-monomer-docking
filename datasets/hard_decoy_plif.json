@@ -1,0 +1,12 @@
+{
+ "shape_only": 0.373,
+ "hbond_only": 0.55,
+ "pipi_only": 0.438,
+ "hydro_only": 0.473,
+ "shape_plus_hbond_rank": 0.438,
+ "fpr90_shape": 1.0,
+ "fpr90_hbond": 0.897,
+ "fpr90_shape+hbond": 0.971,
+ "n_actives": 35,
+ "n_hard_decoys": 68
+}

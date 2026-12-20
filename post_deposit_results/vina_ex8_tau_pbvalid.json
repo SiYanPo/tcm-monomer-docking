@@ -1,0 +1,396 @@
+{
+ "purpose": "Vina exhaustiveness 2 → 8 的 τ₅ 对照：只改搜索强度，分箱边界、阳性集合与富集口径保持不变。",
+ "design": {
+  "n_bins": 5,
+  "topn": 10,
+  "binning": "非阳性按 ECFP4 对阳性的 max Tanimoto 五等分",
+  "metric": "池内 top-10 阳性数 / min(10, n_pos)",
+  "matched": "ex2_matched 与 ex8 使用同一批分子（ex8 成功者）"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pb_valid": 167,
+   "n_pos": 8,
+   "n_lib": 195,
+   "n_ex2_scored": 184,
+   "n_ex8_ok": 159,
+   "frac_ex8_ok": 0.85,
+   "tau": {
+    "ex2_full": -0.3,
+    "ex2_matched": -0.1,
+    "ex8": -0.1
+   },
+   "rows": {
+    "ex2_full": [
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 37,
+      "sim_median": 0.066,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 38,
+      "sim_median": 0.1,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 37,
+      "sim_median": 0.138,
+      "hits10": 5,
+      "fill": 0.625
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 35,
+      "sim_median": 0.208,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 37,
+      "sim_median": 0.469,
+      "hits10": 1,
+      "fill": 0.125
+     }
+    ],
+    "ex2_matched": [
+     {
+      "bin_n_decoy": 28,
+      "bin_n_scored": 28,
+      "sim_median": 0.07,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 31,
+      "bin_n_scored": 31,
+      "sim_median": 0.104,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 33,
+      "bin_n_scored": 33,
+      "sim_median": 0.135,
+      "hits10": 6,
+      "fill": 0.75
+     },
+     {
+      "bin_n_decoy": 32,
+      "bin_n_scored": 32,
+      "sim_median": 0.22,
+      "hits10": 3,
+      "fill": 0.375
+     },
+     {
+      "bin_n_decoy": 35,
+      "bin_n_scored": 35,
+      "sim_median": 0.469,
+      "hits10": 1,
+      "fill": 0.125
+     }
+    ],
+    "ex8": [
+     {
+      "bin_n_decoy": 28,
+      "bin_n_scored": 28,
+      "sim_median": 0.07,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 31,
+      "bin_n_scored": 31,
+      "sim_median": 0.104,
+      "hits10": 2,
+      "fill": 0.25
+     },
+     {
+      "bin_n_decoy": 33,
+      "bin_n_scored": 33,
+      "sim_median": 0.135,
+      "hits10": 6,
+      "fill": 0.75
+     },
+     {
+      "bin_n_decoy": 32,
+      "bin_n_scored": 32,
+      "sim_median": 0.22,
+      "hits10": 3,
+      "fill": 0.375
+     },
+     {
+      "bin_n_decoy": 35,
+      "bin_n_scored": 35,
+      "sim_median": 0.469,
+      "hits10": 1,
+      "fill": 0.125
+     }
+    ]
+   },
+   "all_negative_ex8": true,
+   "pb_valid_only": true
+  },
+  "VEGFR2": {
+   "n_pb_valid": 134,
+   "n_pos": 7,
+   "n_lib": 195,
+   "n_ex2_scored": 185,
+   "n_ex8_ok": 127,
+   "frac_ex8_ok": 0.676,
+   "tau": {
+    "ex2_full": -0.4,
+    "ex2_matched": -0.3,
+    "ex8": -0.3
+   },
+   "rows": {
+    "ex2_full": [
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 37,
+      "sim_median": 0.055,
+      "hits10": 5,
+      "fill": 0.714
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 38,
+      "sim_median": 0.086,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 36,
+      "sim_median": 0.118,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 37,
+      "sim_median": 0.2,
+      "hits10": 5,
+      "fill": 0.714
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 37,
+      "sim_median": 0.444,
+      "hits10": 2,
+      "fill": 0.286
+     }
+    ],
+    "ex2_matched": [
+     {
+      "bin_n_decoy": 17,
+      "bin_n_scored": 17,
+      "sim_median": 0.056,
+      "hits10": 5,
+      "fill": 0.714
+     },
+     {
+      "bin_n_decoy": 23,
+      "bin_n_scored": 23,
+      "sim_median": 0.091,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 30,
+      "bin_n_scored": 30,
+      "sim_median": 0.112,
+      "hits10": 7,
+      "fill": 1.0
+     },
+     {
+      "bin_n_decoy": 28,
+      "bin_n_scored": 28,
+      "sim_median": 0.196,
+      "hits10": 5,
+      "fill": 0.714
+     },
+     {
+      "bin_n_decoy": 29,
+      "bin_n_scored": 29,
+      "sim_median": 0.444,
+      "hits10": 3,
+      "fill": 0.429
+     }
+    ],
+    "ex8": [
+     {
+      "bin_n_decoy": 17,
+      "bin_n_scored": 17,
+      "sim_median": 0.056,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 23,
+      "bin_n_scored": 23,
+      "sim_median": 0.091,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 30,
+      "bin_n_scored": 30,
+      "sim_median": 0.112,
+      "hits10": 7,
+      "fill": 1.0
+     },
+     {
+      "bin_n_decoy": 28,
+      "bin_n_scored": 28,
+      "sim_median": 0.196,
+      "hits10": 6,
+      "fill": 0.857
+     },
+     {
+      "bin_n_decoy": 29,
+      "bin_n_scored": 29,
+      "sim_median": 0.444,
+      "hits10": 3,
+      "fill": 0.429
+     }
+    ]
+   },
+   "all_negative_ex8": true,
+   "pb_valid_only": true
+  },
+  "CDK2": {
+   "n_pb_valid": 165,
+   "n_pos": 6,
+   "n_lib": 195,
+   "n_ex2_scored": 186,
+   "n_ex8_ok": 159,
+   "frac_ex8_ok": 0.841,
+   "tau": {
+    "ex2_full": -0.3,
+    "ex2_matched": -0.5,
+    "ex8": -0.2
+   },
+   "rows": {
+    "ex2_full": [
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 37,
+      "sim_median": 0.051,
+      "hits10": 4,
+      "fill": 0.667
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 38,
+      "sim_median": 0.076,
+      "hits10": 1,
+      "fill": 0.167
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 37,
+      "sim_median": 0.112,
+      "hits10": 3,
+      "fill": 0.5
+     },
+     {
+      "bin_n_decoy": 38,
+      "bin_n_scored": 37,
+      "sim_median": 0.195,
+      "hits10": 1,
+      "fill": 0.167
+     },
+     {
+      "bin_n_decoy": 37,
+      "bin_n_scored": 37,
+      "sim_median": 0.417,
+      "hits10": 2,
+      "fill": 0.333
+     }
+    ],
+    "ex2_matched": [
+     {
+      "bin_n_decoy": 24,
+      "bin_n_scored": 24,
+      "sim_median": 0.051,
+      "hits10": 4,
+      "fill": 0.667
+     },
+     {
+      "bin_n_decoy": 32,
+      "bin_n_scored": 32,
+      "sim_median": 0.076,
+      "hits10": 2,
+      "fill": 0.333
+     },
+     {
+      "bin_n_decoy": 34,
+      "bin_n_scored": 34,
+      "sim_median": 0.11,
+      "hits10": 3,
+      "fill": 0.5
+     },
+     {
+      "bin_n_decoy": 33,
+      "bin_n_scored": 33,
+      "sim_median": 0.195,
+      "hits10": 2,
+      "fill": 0.333
+     },
+     {
+      "bin_n_decoy": 36,
+      "bin_n_scored": 36,
+      "sim_median": 0.417,
+      "hits10": 2,
+      "fill": 0.333
+     }
+    ],
+    "ex8": [
+     {
+      "bin_n_decoy": 24,
+      "bin_n_scored": 24,
+      "sim_median": 0.051,
+      "hits10": 3,
+      "fill": 0.5
+     },
+     {
+      "bin_n_decoy": 32,
+      "bin_n_scored": 32,
+      "sim_median": 0.076,
+      "hits10": 1,
+      "fill": 0.167
+     },
+     {
+      "bin_n_decoy": 34,
+      "bin_n_scored": 34,
+      "sim_median": 0.11,
+      "hits10": 3,
+      "fill": 0.5
+     },
+     {
+      "bin_n_decoy": 33,
+      "bin_n_scored": 33,
+      "sim_median": 0.195,
+      "hits10": 2,
+      "fill": 0.333
+     },
+     {
+      "bin_n_decoy": 36,
+      "bin_n_scored": 36,
+      "sim_median": 0.417,
+      "hits10": 2,
+      "fill": 0.333
+     }
+    ]
+   },
+   "all_negative_ex8": true,
+   "pb_valid_only": true
+  }
+ }
+}

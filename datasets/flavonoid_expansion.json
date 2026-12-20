@@ -1,0 +1,33 @@
+{
+ "target": "CHEMBL203",
+ "n_molecules_with_ic50": 10851,
+ "n_candidates_scanned": 6000,
+ "n_smiles_fetched": 5991,
+ "n_flavonoid_found": 3,
+ "flavonoids": [
+  {
+   "chembl_id": "CHEMBL601625",
+   "smiles": "CCCCCCCCCCCCCCCCNC(=O)COc1cc(O)c2c(=O)cc(-c3ccccc3)oc2c1",
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "ic50_nM": 35.0,
+   "pIC50": 7.456
+  },
+  {
+   "chembl_id": "CHEMBL598307",
+   "smiles": "CCCCCCCCCCCCCCCCOC(=O)COc1cc(O)c2c(=O)cc(-c3ccccc3)oc2c1",
+   "scaffold": "O=c1cc(-c2ccccc2)oc2ccccc12",
+   "ic50_nM": 48.0,
+   "pIC50": 7.319
+  },
+  {
+   "chembl_id": "CHEMBL5618083",
+   "smiles": "COc1cc(/C=C/C(=O)c2ccc(OCCCCCC(=O)NO)cc2)cc(OC)c1OC",
+   "scaffold": "O=C(/C=C/c1ccccc1)c1ccccc1",
+   "ic50_nM": 63.0,
+   "pIC50": 7.201
+  }
+ ],
+ "verdict": "INSUFFICIENT_PUBLIC_DATA",
+ "verdict_text": "CHEMBL203 上共 10851 个分子有 IC50、扫描 6000 个结构，仅检出 3 个黄酮类（且已排除库内 5 个）。不足以做参考/测试分离 → **公开数据无法支撑「补 10–20 个同靶点黄酮阳性」**。原因：中药黄酮的靶点活性多以提取物/混合物形式报道，纯单体 IC50 极少被收录。替代：改用库内黄酮做系列内留一（within_series_loo.py），或用湿实验补活性标签。",
+ "caveat": "只扫了 IC50<=20μM 的前 N 个分子；低活性区可能有更多黄酮，但活性标签意义弱。"
+}

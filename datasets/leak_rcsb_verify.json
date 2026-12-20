@@ -1,0 +1,90 @@
+{
+ "n_checked": 7,
+ "n_reproduced": 7,
+ "all_reproduced": true,
+ "results": [
+  {
+   "molecule": "resveratrol",
+   "ligand_code": "STL",
+   "pdb": "4qer",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "emodin",
+   "ligand_code": "EMO",
+   "pdb": "3bqc",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "quercetin",
+   "ligand_code": "QUE",
+   "pdb": "3cf8",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "luteolin",
+   "ligand_code": "LU2",
+   "pdb": "5ii2",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "apigenin",
+   "ligand_code": "AGI",
+   "pdb": "4der",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "kaempferol",
+   "ligand_code": "KMP",
+   "pdb": "4det",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "genistein",
+   "ligand_code": "GEN",
+   "pdb": "3kgu",
+   "tanimoto_pdbbind": 1.0,
+   "tanimoto_rcsb_public": 1.0,
+   "reproduced": true
+  },
+  {
+   "molecule": "baicalein",
+   "ligand_code": "57D",
+   "skipped": "非同一分子（max_sim<0.99）或无有效配体码"
+  },
+  {
+   "molecule": "wogonin",
+   "ligand_code": "LLP",
+   "skipped": "非同一分子（max_sim<0.99）或无有效配体码"
+  },
+  {
+   "molecule": "baicalin",
+   "ligand_code": "57D",
+   "skipped": "非同一分子（max_sim<0.99）或无有效配体码"
+  },
+  {
+   "molecule": "berberine",
+   "ligand_code": "CTI",
+   "skipped": "非同一分子（max_sim<0.99）或无有效配体码"
+  },
+  {
+   "molecule": "EGCG",
+   "ligand_code": "NAR",
+   "skipped": "非同一分子（max_sim<0.99）或无有效配体码"
+  }
+ ],
+ "note": "公开路径：RCSB ideal.sdf（无需登录） vs 库内分子（PubChem 结构）；ECFP4 Morgan r=2, 2048 bit。若全部 reproduced=True，则「训练集含同一分子」这一最强主张可脱离 PDBbind 复核。",
+ "limitation": "0.70–0.99 的近邻判定仍需要完整 PDBbind 集合，因为要扫描 5,314 个配体才能确定最大相似度；本脚本只验证 max_sim≈1.0 的『同一分子』情形。"
+}

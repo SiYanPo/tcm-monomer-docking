@@ -1,0 +1,45 @@
+{
+ "created_utc": "2026-12-08T14:15:51+00:00",
+ "stage": 1,
+ "stage1_scope": "留一靶点交叉验证（LOTO-CV）。靶点集正是 cohesion 假设的来源，因此本阶段存在已知的乐观偏倚，**不构成对外结论**；它只决定是否值得做 Stage 2 的前瞻性验证。",
+ "stage2_scope": "在 ≥8 个从未使用的靶点上前瞻性验证；Stage 2 通过前，效率不得写成可预测量。",
+ "targets": {
+  "tcm": [
+   "EGFR",
+   "VEGFR2",
+   "CDK2"
+  ],
+  "chembl": [
+   "CHEMBL1973",
+   "CHEMBL220",
+   "CHEMBL221",
+   "CHEMBL230",
+   "CHEMBL235",
+   "CHEMBL284",
+   "CHEMBL4822",
+   "CHEMBL3833502"
+  ],
+  "dude": [
+   "pparg",
+   "dpp4"
+  ]
+ },
+ "features": {
+  "cohesion": "阳性两两平均 ECFP4 Tanimoto",
+  "p90": "decoy 对阳性的 90 分位最大相似度"
+ },
+ "models": {
+  "primary": "a + b*cohesion + c*p90",
+  "comparator_cohesion": "a + b*cohesion",
+  "comparator_p90": "a + b*p90"
+ },
+ "evaluation": "LOTO-CV，误差 = |预测 − 实测效率|",
+ "pass_rule": {
+  "mae_le": 0.2,
+  "frac_within_tol_ge": 0.6,
+  "statement": "Stage 1：MAE ≤ 0.2 且 ≥60% 靶点 |Δ| ≤ 0.2"
+ },
+ "interpretation_if_pass": "仅说明『值得做 Stage 2』；不得写成效率可预测。",
+ "interpretation_if_fail": "关闭该线：效率只能作池内描述统计，不再尝试预测。",
+ "script_sha256_16": "7955673c70b0c064"
+}

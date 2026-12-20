@@ -1,0 +1,89 @@
+{
+ "EGFR": {
+  "same_family": {
+   "n_runs": 200,
+   "ef5_median": 18.8,
+   "ef5_ci": [
+    0.0,
+    18.8
+   ],
+   "pct_median": 0.974,
+   "pct_ci": [
+    0.732,
+    0.99
+   ]
+  },
+  "cross_family": {
+   "n_runs": 200,
+   "ef5_median": 0.0,
+   "ef5_ci": [
+    0.0,
+    0.0
+   ],
+   "pct_median": 0.789,
+   "pct_ci": [
+    0.784,
+    0.789
+   ]
+  },
+  "pct_gap": 0.185
+ },
+ "VEGFR2": {
+  "same_family": {
+   "n_runs": 200,
+   "ef5_median": 18.9,
+   "ef5_ci": [
+    18.9,
+    18.9
+   ],
+   "pct_median": 0.985,
+   "pct_ci": [
+    0.954,
+    1.0
+   ]
+  },
+  "cross_family": {
+   "n_runs": 200,
+   "ef5_median": 0.0,
+   "ef5_ci": [
+    0.0,
+    0.0
+   ],
+   "pct_median": 0.835,
+   "pct_ci": [
+    0.83,
+    0.835
+   ]
+  },
+  "pct_gap": 0.15
+ },
+ "CDK2": {
+  "same_family": {
+   "n_runs": 200,
+   "ef5_median": 19.0,
+   "ef5_ci": [
+    19.0,
+    19.0
+   ],
+   "pct_median": 0.985,
+   "pct_ci": [
+    0.954,
+    1.0
+   ]
+  },
+  "cross_family": {
+   "n_runs": 200,
+   "ef5_median": 0.0,
+   "ef5_ci": [
+    0.0,
+    0.0
+   ],
+   "pct_median": 0.83,
+   "pct_ci": [
+    0.83,
+    0.83
+   ]
+  },
+  "pct_gap": 0.155
+ }
+}

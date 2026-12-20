@@ -1,0 +1,43 @@
+{
+ "per_target": {
+  "1e66": {
+   "shape_auc": 0.734,
+   "vina_auc": 0.834,
+   "n": 96
+  },
+  "1mq6": {
+   "shape_auc": 0.945,
+   "vina_auc": 0.705,
+   "n": 100
+  },
+  "1nvq": {
+   "shape_auc": 0.954,
+   "vina_auc": 0.758,
+   "n": 97
+  },
+  "1o3f": {
+   "shape_auc": 0.902,
+   "vina_auc": 0.337,
+   "n": 99
+  },
+  "1u1b": {
+   "shape_auc": 0.704,
+   "vina_auc": 0.715,
+   "n": 97
+  },
+  "2al5": {
+   "shape_auc": 0.994,
+   "vina_auc": 0.188,
+   "n": 99
+  },
+  "2cet": {
+   "shape_auc": 0.783,
+   "vina_auc": 0.277,
+   "n": 99
+  }
+ },
+ "pooled_auc_shape": 0.857,
+ "mean_auc_shape": 0.859,
+ "mean_auc_vina_same_subset": 0.545,
+ "verdict": "usable_shape_signal"
+}

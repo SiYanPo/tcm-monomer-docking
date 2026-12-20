@@ -1,0 +1,35 @@
+{
+ "EGFR": {
+  "ecfp_pct": 0.807,
+  "fused_pct": 0.848,
+  "delta": 0.04,
+  "ci95": [
+   0.005,
+   0.08
+  ],
+  "n_non_flav": 2,
+  "significant": true
+ },
+ "VEGFR2": {
+  "ecfp_pct": 0.856,
+  "fused_pct": 0.894,
+  "delta": 0.037,
+  "ci95": [
+   0.0,
+   0.074
+  ],
+  "n_non_flav": 2,
+  "significant": false
+ },
+ "CDK2": {
+  "ecfp_pct": 0.852,
+  "fused_pct": 0.899,
+  "delta": 0.048,
+  "ci95": [
+   0.011,
+   0.085
+  ],
+  "n_non_flav": 1,
+  "significant": true
+ }
+}

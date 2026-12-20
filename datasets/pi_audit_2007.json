@@ -1,0 +1,22 @@
+{
+ "label": "CASF2007",
+ "n": 155,
+ "calibration_source": 270,
+ "pi95": {
+  "median_width_log": 6.923,
+  "q25_width_log": 6.919,
+  "q75_width_log": 6.936,
+  "median_fold_spread": 2894.7,
+  "min_width_log": 6.917,
+  "max_width_log": 7.077
+ },
+ "coverage": {
+  "0.5": 0.523,
+  "0.8": 0.761,
+  "0.9": 0.884,
+  "0.95": 0.923,
+  "0.99": 0.974
+ },
+ "coverage_error_at_95": -0.027,
+ "verdict": "calibrated"
+}

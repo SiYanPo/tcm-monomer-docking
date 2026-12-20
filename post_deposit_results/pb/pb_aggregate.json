@@ -1,0 +1,51 @@
+{
+ "tool": "posebusters 0.6.5",
+ "config": "dock",
+ "modules": "flatness excluded (18→15 modules; 19 tests reported)",
+ "conversion": "graph-isomorphic coordinate transfer onto library bond order (poses_to_sdf.py)",
+ "hydrogen_placement": "idealised (AddHs addCoords=True); can only ease internal checks",
+ "targets": {
+  "EGFR": {
+   "n_pose": 170,
+   "n_pass": 167,
+   "pass_rate": 0.982,
+   "fail_items": {
+    "internal_energy": 3
+   }
+  },
+  "VEGFR2": {
+   "n_pose": 173,
+   "n_pass": 134,
+   "pass_rate": 0.775,
+   "fail_items": {
+    "minimum_distance_to_protein": 39,
+    "volume_overlap_with_protein": 3,
+    "internal_energy": 2
+   }
+  },
+  "CDK2": {
+   "n_pose": 171,
+   "n_pass": 165,
+   "pass_rate": 0.965,
+   "fail_items": {
+    "minimum_distance_to_protein": 5,
+    "internal_energy": 2
+   }
+  }
+ },
+ "total": {
+  "n_pose": 514,
+  "n_pass": 466,
+  "pass_rate": 0.907
+ },
+ "tau_with_valid_only": {
+  "EGFR": -0.1,
+  "VEGFR2": -0.3,
+  "CDK2": -0.2
+ },
+ "tau_unfiltered": {
+  "EGFR": -0.1,
+  "VEGFR2": -0.3,
+  "CDK2": -0.2
+ }
+}

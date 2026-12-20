@@ -1,0 +1,123 @@
+{
+ "available": {
+  "EGFR": {
+   "n_pool_molecules": 192,
+   "n_pool_scaffolds": 124,
+   "pool_scaffold_ratio": 0.646,
+   "n_real_pos": 8,
+   "positive_fraction": 0.0417,
+   "n_real_scaffolds": 5,
+   "threshold_n_ci_lower_ge_1": 12,
+   "threshold_n_promise_80": 12,
+   "pessimistic_never_reaches_1": true,
+   "curve_ci_lower_median": {
+    "8": 0.348,
+    "10": 0.8,
+    "12": 1.395,
+    "15": 2.0,
+    "20": 1.895,
+    "25": 2.0,
+    "30": 2.0
+   }
+  },
+  "VEGFR2": {
+   "n_pool_molecules": 192,
+   "n_pool_scaffolds": 124,
+   "pool_scaffold_ratio": 0.646,
+   "n_real_pos": 7,
+   "positive_fraction": 0.0365,
+   "n_real_scaffolds": 4,
+   "threshold_n_ci_lower_ge_1": 12,
+   "threshold_n_promise_80": 12,
+   "pessimistic_never_reaches_1": true,
+   "curve_ci_lower_median": {
+    "8": 0.495,
+    "10": 0.948,
+    "12": 1.0,
+    "15": 1.0,
+    "20": 1.0,
+    "25": 1.295,
+    "30": 2.0
+   }
+  },
+  "CDK2": {
+   "n_pool_molecules": 192,
+   "n_pool_scaffolds": 124,
+   "pool_scaffold_ratio": 0.646,
+   "n_real_pos": 6,
+   "positive_fraction": 0.0312,
+   "n_real_scaffolds": 3,
+   "threshold_n_ci_lower_ge_1": 12,
+   "threshold_n_promise_80": 12,
+   "pessimistic_never_reaches_1": true,
+   "curve_ci_lower_median": {
+    "8": 0.6,
+    "10": 0.974,
+    "12": 1.0,
+    "15": 1.0,
+    "20": 1.19,
+    "25": 2.0,
+    "30": 2.0
+   }
+  },
+  "EGFR_pool120": {
+   "n_pool_molecules": 120,
+   "n_pool_scaffolds": 89,
+   "pool_scaffold_ratio": 0.742,
+   "n_real_pos": 8,
+   "positive_fraction": 0.0667,
+   "n_real_scaffolds": 5,
+   "threshold_n_ci_lower_ge_1": 10,
+   "threshold_n_promise_80": 10,
+   "pessimistic_never_reaches_1": true,
+   "curve_ci_lower_median": {
+    "8": 0.549,
+    "10": 1.492,
+    "12": 1.995,
+    "15": 2.0,
+    "20": 2.487,
+    "25": 3.0,
+    "30": 3.0
+   }
+  }
+ },
+ "missing": [],
+ "test_1_same_library_different_positives": {
+  "thresholds": {
+   "EGFR": 12,
+   "VEGFR2": 12,
+   "CDK2": 12
+  },
+  "spread": 0,
+  "verdict": "STABLE_TO_POSITIVE_COMPOSITION"
+ },
+ "test_2_same_target_different_pool": {
+  "threshold_full_pool": 12,
+  "threshold_pool_120": 10,
+  "shift": 2,
+  "pool_120_positive_fraction": 0.0667,
+  "full_pool_positive_fraction": 0.0417,
+  "verdict": "POOL_DEPENDENT"
+ },
+ "mechanism": "EF5_div = hits × scaffolds@10 / 10。缩池实测（EGFR，seed 11 单次抽样）：hits 仍为 4，但 scaffolds@10 由 4 升到 6（全池里挤进 Top10 的同骨架类似物在缩池后被抽走），EF5_div 由 1.6 升到 2.4 → 门槛降到 10。**注意裸 EF 反而从 9.6 降到 6.0**（分母 topn/N 变了）。所以门槛依赖的是「Top10 里能拿到几个不同骨架」，即库的骨架可及性，不是裸 EF。",
+ "decomposition_note": {
+  "method": "EGFR，seed=11，单次缩池示例（仅用于解释机制，不是功效分析的输入）",
+  "full_pool": {
+   "N": 192,
+   "hits10": 4,
+   "scaffolds10": 4,
+   "EF5": 9.6,
+   "EF5_div": 1.6
+  },
+  "pool_120": {
+   "N": 120,
+   "hits10": 4,
+   "scaffolds10": 6,
+   "EF5": 6.0,
+   "EF5_div": 2.4
+  },
+  "reading": "hits 相同 → EF5_div 的差异全部来自 scaffolds@10；这也说明 EF5_div 对「Top10 里混进多少同骨架类似物」高度敏感，因此它必须与骨架数一起报，不能单独当富集指标。"
+ },
+ "verdict": "POSITIVE_COMPOSITION_ROBUST_POOL_DEPENDENT",
+ "verdict_text": "同一库、只换阳性集（8/7/6 个，门槛均为 [12, 12, 12]）→ **对阳性组成稳健**；但把池从 192 缩到 120（阳性占比 4.2%→6.7%），门槛由 12 降到 10→ **对池的骨架可及性敏感**（缩池后 Top10 里同骨架类似物变少，scaffolds@10 由 4 升到 6）。可对外表述为「约 10–12 个阳性是一个量级参考」，并明确要求「换库必须重跑，因为 scaffolds@10 的上限随库的骨架组成变化」。"
+}

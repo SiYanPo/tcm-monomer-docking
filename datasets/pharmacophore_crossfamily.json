@@ -1,0 +1,39 @@
+{
+ "EGFR": {
+  "ECFP4": {
+   "same_family_pct": 0.943,
+   "cross_family_pct": 0.807,
+   "gap": 0.136
+  },
+  "Pharm2D": {
+   "same_family_pct": 0.943,
+   "cross_family_pct": 0.854,
+   "gap": 0.088
+  }
+ },
+ "VEGFR2": {
+  "ECFP4": {
+   "same_family_pct": 0.992,
+   "cross_family_pct": 0.855,
+   "gap": 0.136
+  },
+  "Pharm2D": {
+   "same_family_pct": 0.971,
+   "cross_family_pct": 0.876,
+   "gap": 0.094
+  }
+ },
+ "CDK2": {
+  "ECFP4": {
+   "same_family_pct": 0.992,
+   "cross_family_pct": 0.853,
+   "gap": 0.139
+  },
+  "Pharm2D": {
+   "same_family_pct": 0.971,
+   "cross_family_pct": 0.9,
+   "gap": 0.071
+  }
+ },
+ "verdict": "NO_GAIN"
+}

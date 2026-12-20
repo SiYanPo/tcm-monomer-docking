@@ -1,0 +1,162 @@
+{
+ "metric": "Vina (negated affinity, lower kcal/mol = better)",
+ "caveat": "------------\n- 阳性来自 `tcm_target_enrichment.TARGET_MAP`（文献报道，非确证活性）；\n- 库内其余分子假定非活性 → EF 会被低估（若其中有未知活性物）；\n- 三靶点阳性高度重叠（quercetin 等），**不可据此做「靶点选择性」结论**，\n  本脚本只检验「Vina 打分与活性的排序一致性」这一件事。\n\n用法：python vina_multitarget_nullity.py",
+ "targets": {
+  "EGFR": {
+   "n_pool": 192,
+   "n_pos": 8,
+   "actives_present": [
+    "quercetin",
+    "luteolin",
+    "resveratrol",
+    "EGCG",
+    "emodin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "actives_missing": [],
+   "auc": 0.6936,
+   "ef5": {
+    "topn": 10,
+    "hits": 0,
+    "ef": 0.0
+   },
+   "ef10": {
+    "topn": 20,
+    "hits": 0,
+    "ef": 0.0
+   },
+   "bedroc20": 0.0198,
+   "top10_profile": {
+    "names": [
+     "amentoflavone",
+     "diosgenin",
+     "silymarin",
+     "sanguinarine",
+     "withanolide_d",
+     "ginsenoside_rg1",
+     "orientin",
+     "swertisin",
+     "evodiamine",
+     "silybin"
+    ],
+    "median_logP": 2.83,
+    "median_mw": 459.5,
+    "frac_logP_gt5": 0.2,
+    "frac_mw_gt500": 0.2
+   },
+   "pool_profile": {
+    "median_logP": 2.23,
+    "median_mw": 304.8
+   },
+   "ef5_prob": 0.653,
+   "ef5_direction": "no_enrichment",
+   "ef5_note": "前 10 名命中 0 个，基线期望 0.42 个；随机下出现 0 命中的概率 0.653（不罕见，故'0 命中'不能证明 Vina 比随机更差，只能说没有富集）"
+  },
+  "VEGFR2": {
+   "n_pool": 192,
+   "n_pos": 7,
+   "actives_present": [
+    "quercetin",
+    "emodin",
+    "resveratrol",
+    "luteolin",
+    "apigenin",
+    "kaempferol",
+    "genistein"
+   ],
+   "actives_missing": [],
+   "auc": 0.8865,
+   "ef5": {
+    "topn": 10,
+    "hits": 1,
+    "ef": 2.743
+   },
+   "ef10": {
+    "topn": 20,
+    "hits": 3,
+    "ef": 4.114
+   },
+   "bedroc20": 0.2085,
+   "top10_profile": {
+    "names": [
+     "squalene",
+     "coptisine",
+     "daidzein",
+     "formononetin",
+     "piceatannol",
+     "honokiol",
+     "piceid",
+     "catechin",
+     "arctigenin",
+     "resveratrol"
+    ],
+    "median_logP": 2.92,
+    "median_mw": 279.3,
+    "frac_logP_gt5": 0.1,
+    "frac_mw_gt500": 0.0
+   },
+   "pool_profile": {
+    "median_logP": 2.23,
+    "median_mw": 304.8
+   },
+   "ef5_prob": 0.31,
+   "ef5_direction": "enrichment",
+   "ef5_note": "前 10 名命中 1 个，基线期望 0.36 个；P(>= 1) = 0.310（n=1 的命中无法称富集）"
+  },
+  "CDK2": {
+   "n_pool": 192,
+   "n_pos": 6,
+   "actives_present": [
+    "quercetin",
+    "luteolin",
+    "apigenin",
+    "kaempferol",
+    "genistein",
+    "resveratrol"
+   ],
+   "actives_missing": [],
+   "auc": 0.6765,
+   "ef5": {
+    "topn": 10,
+    "hits": 0,
+    "ef": 0.0
+   },
+   "ef10": {
+    "topn": 20,
+    "hits": 0,
+    "ef": 0.0
+   },
+   "bedroc20": 0.0157,
+   "top10_profile": {
+    "names": [
+     "amentoflavone",
+     "withaferin_a",
+     "rutaecarpine",
+     "tanshinone_iia",
+     "icariside_ii",
+     "coptisine",
+     "cryptotanshinone",
+     "evodiamine",
+     "epiberberine",
+     "sanguinarine"
+    ],
+    "median_logP": 3.33,
+    "median_mw": 326.3,
+    "frac_logP_gt5": 0.1,
+    "frac_mw_gt500": 0.2
+   },
+   "pool_profile": {
+    "median_logP": 2.23,
+    "median_mw": 304.8
+   },
+   "ef5_prob": 0.728,
+   "ef5_direction": "no_enrichment",
+   "ef5_note": "前 10 名命中 0 个，基线期望 0.31 个；随机下出现 0 命中的概率 0.728（不罕见，故'0 命中'不能证明 Vina 比随机更差，只能说没有富集）"
+  }
+ },
+ "n_targets_ef5_zero": 2,
+ "verdict": "TWO_OF_THREE",
+ "verdict_text": "3 个靶点中 2 个 EF5=0；非零靶点（VEGFR2=2.743）的命中数均为 1，二项检验不显著（见 ef5_prob）→ 「Vina 顶部无稳定富集」成立，但**不能写成三个靶点全为 0**；约束应表述为「不得只买 Vina Top10」，而非「Vina 完全不能排序」（VEGFR2 全局 AUC 0.887，中段仍有信号）。"
+}

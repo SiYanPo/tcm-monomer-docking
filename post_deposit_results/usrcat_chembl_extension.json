@@ -1,0 +1,142 @@
+{
+ "design": {
+  "scorer": "USRCAT cosine, one ETKDG/MMFF conformer (same as main cross-scorer arm)",
+  "binning": "ECFP4 max Tanimoto to positives; five equal-count bins",
+  "decoys_per_bin": 100,
+  "source": "complete ChEMBL 37 reservoir"
+ },
+ "targets": {
+  "AChE": {
+   "n_pos": 8,
+   "n_decoy": 900,
+   "n_pos_conformers": 8,
+   "n_decoy_conformers": 893,
+   "tau5": -0.7,
+   "rows": [
+    {
+     "bin": 0,
+     "sim_median": 0.093,
+     "n": 178,
+     "hits10_per_active": 0.625,
+     "chance": 0.056
+    },
+    {
+     "bin": 1,
+     "sim_median": 0.15,
+     "n": 179,
+     "hits10_per_active": 0.625,
+     "chance": 0.056
+    },
+    {
+     "bin": 2,
+     "sim_median": 0.191,
+     "n": 178,
+     "hits10_per_active": 0.625,
+     "chance": 0.056
+    },
+    {
+     "bin": 3,
+     "sim_median": 0.247,
+     "n": 179,
+     "hits10_per_active": 0.375,
+     "chance": 0.056
+    },
+    {
+     "bin": 4,
+     "sim_median": 0.405,
+     "n": 179,
+     "hits10_per_active": 0.125,
+     "chance": 0.056
+    }
+   ]
+  },
+  "DPP4": {
+   "n_pos": 8,
+   "n_decoy": 900,
+   "n_pos_conformers": 8,
+   "n_decoy_conformers": 891,
+   "tau5": -0.7,
+   "rows": [
+    {
+     "bin": 0,
+     "sim_median": 0.092,
+     "n": 178,
+     "hits10_per_active": 0.625,
+     "chance": 0.056
+    },
+    {
+     "bin": 1,
+     "sim_median": 0.148,
+     "n": 178,
+     "hits10_per_active": 0.375,
+     "chance": 0.056
+    },
+    {
+     "bin": 2,
+     "sim_median": 0.182,
+     "n": 178,
+     "hits10_per_active": 0.375,
+     "chance": 0.056
+    },
+    {
+     "bin": 3,
+     "sim_median": 0.221,
+     "n": 178,
+     "hits10_per_active": 0.375,
+     "chance": 0.056
+    },
+    {
+     "bin": 4,
+     "sim_median": 0.297,
+     "n": 179,
+     "hits10_per_active": 0.125,
+     "chance": 0.056
+    }
+   ]
+  },
+  "BACE1": {
+   "n_pos": 8,
+   "n_decoy": 900,
+   "n_pos_conformers": 8,
+   "n_decoy_conformers": 877,
+   "tau5": -1.0,
+   "rows": [
+    {
+     "bin": 0,
+     "sim_median": 0.09,
+     "n": 175,
+     "hits10_per_active": 0.875,
+     "chance": 0.057
+    },
+    {
+     "bin": 1,
+     "sim_median": 0.138,
+     "n": 175,
+     "hits10_per_active": 0.75,
+     "chance": 0.057
+    },
+    {
+     "bin": 2,
+     "sim_median": 0.173,
+     "n": 176,
+     "hits10_per_active": 0.625,
+     "chance": 0.056
+    },
+    {
+     "bin": 3,
+     "sim_median": 0.228,
+     "n": 175,
+     "hits10_per_active": 0.5,
+     "chance": 0.057
+    },
+    {
+     "bin": 4,
+     "sim_median": 0.42,
+     "n": 176,
+     "hits10_per_active": 0.375,
+     "chance": 0.056
+    }
+   ]
+  }
+ }
+}

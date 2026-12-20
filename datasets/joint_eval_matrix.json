@@ -1,0 +1,97 @@
+{
+ "metric_note": "EF/BEDROC 用各靶点文献阳性（非确证活性）；ECFP4 为留一法（参考集排除自身），Vina 为对接分数取负。Top10 骨架数 = Murcko 骨架去重计数，衡量购买清单的实际多样性。",
+ "targets": {
+  "EGFR": {
+   "n_pool": 192,
+   "n_pos": 8,
+   "signals": {
+    "ECFP4_LOO": {
+     "auc": 0.8753,
+     "ef5": 9.6,
+     "ef5_hits": 4,
+     "ef5_topn": 10,
+     "ef10": 6.0,
+     "bedroc20": 0.4756,
+     "top10_scaffolds": 4,
+     "top10_max_share": 0.7,
+     "top10_novel_scaffolds": 1
+    },
+    "Vina": {
+     "auc": 0.6936,
+     "ef5": 0.0,
+     "ef5_hits": 0,
+     "ef5_topn": 10,
+     "ef10": 0.0,
+     "bedroc20": 0.0198,
+     "top10_scaffolds": 10,
+     "top10_max_share": 0.1,
+     "top10_novel_scaffolds": 10
+    }
+   }
+  },
+  "VEGFR2": {
+   "n_pool": 192,
+   "n_pos": 7,
+   "signals": {
+    "ECFP4_LOO": {
+     "auc": 0.9286,
+     "ef5": 10.971,
+     "ef5_hits": 4,
+     "ef5_topn": 10,
+     "ef10": 6.857,
+     "bedroc20": 0.6458,
+     "top10_scaffolds": 3,
+     "top10_max_share": 0.7,
+     "top10_novel_scaffolds": 1
+    },
+    "Vina": {
+     "auc": 0.8865,
+     "ef5": 2.743,
+     "ef5_hits": 1,
+     "ef5_topn": 10,
+     "ef10": 4.114,
+     "bedroc20": 0.2085,
+     "top10_scaffolds": 8,
+     "top10_max_share": 0.2,
+     "top10_novel_scaffolds": 6
+    }
+   }
+  },
+  "CDK2": {
+   "n_pool": 192,
+   "n_pos": 6,
+   "signals": {
+    "ECFP4_LOO": {
+     "auc": 0.9583,
+     "ef5": 12.8,
+     "ef5_hits": 4,
+     "ef5_topn": 10,
+     "ef10": 8.0,
+     "bedroc20": 0.7313,
+     "top10_scaffolds": 3,
+     "top10_max_share": 0.8,
+     "top10_novel_scaffolds": 1
+    },
+    "Vina": {
+     "auc": 0.6765,
+     "ef5": 0.0,
+     "ef5_hits": 0,
+     "ef5_topn": 10,
+     "ef10": 0.0,
+     "bedroc20": 0.0157,
+     "top10_scaffolds": 10,
+     "top10_max_share": 0.1,
+     "top10_novel_scaffolds": 10
+    }
+   }
+  }
+ },
+ "findings": [
+  "EGFR: ECFP4 EF5=9.6 但 Top10 仅 4 个骨架（最大占 70%）→ 买 10 个≈买 1 类",
+  "EGFR: Vina Top10 有 10 个骨架但 EF5=0.0→ 多样性来自随机性，不是识别力",
+  "VEGFR2: ECFP4 EF5=10.971 但 Top10 仅 3 个骨架（最大占 70%）→ 买 10 个≈买 1 类",
+  "CDK2: ECFP4 EF5=12.8 但 Top10 仅 3 个骨架（最大占 80%）→ 买 10 个≈买 1 类",
+  "CDK2: Vina Top10 有 10 个骨架但 EF5=0.0→ 多样性来自随机性，不是识别力"
+ ],
+ "verdict": "EF5 与骨架数必须并列报告：本矩阵中同时存在「高 EF5 低多样性」与「高多样性零 EF5」两类，单看任一维度都会误导购买决策。"
+}

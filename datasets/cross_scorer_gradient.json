@@ -1,0 +1,530 @@
+{
+ "purpose": "同一批分子、同一个池、只换排序函数：检验『池构造决定富集』是不是 2D 指纹特有的性质。",
+ "scorers": {
+  "ECFP4": "2D 指纹最大 Tanimoto（skill 默认）",
+  "USRCAT": "3D 形状描述符（ETKDG 单构象 + MMFF 快优化；余弦相似度，非 Tanimoto）",
+  "VINA": "3D 物理打分（已有对接分数，取 -affinity）"
+ },
+ "design": {
+  "n_bins": 5,
+  "topn": 10,
+  "binning": "非阳性按 ECFP4 与阳性的 max Tanimoto 分位分箱",
+  "metric": "hits@10 与 fill = hits/min(topn,n_pos)",
+  "note": "Vina/USRCAT 无 holdout（分子已全部对接/算完，无独立划分）。"
+ },
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_pool": 195,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.036,
+      0.088
+     ],
+     "decoy_sim_median": 0.066,
+     "ECFP4": {
+      "hits10": 8,
+      "fill": 1.0,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 4.6,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 8,
+      "fill": 1.0,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 4.6,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 2,
+      "fill": 0.25,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 1.15,
+      "median_pos_rank": 15
+     }
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.089,
+      0.111
+     ],
+     "decoy_sim_median": 0.1,
+     "ECFP4": {
+      "hits10": 8,
+      "fill": 1.0,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 4.6,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 8,
+      "fill": 1.0,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 4.6,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 2,
+      "fill": 0.25,
+      "chance_hits": 1.74,
+      "ratio_vs_chance": 1.15,
+      "median_pos_rank": 13
+     }
+    },
+    {
+     "bin": 3,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.113,
+      0.179
+     ],
+     "decoy_sim_median": 0.138,
+     "ECFP4": {
+      "hits10": 8,
+      "fill": 1.0,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 6,
+      "fill": 0.75,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 3.38,
+      "median_pos_rank": 4
+     },
+     "VINA": {
+      "hits10": 5,
+      "fill": 0.625,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 2.81,
+      "median_pos_rank": 7
+     }
+    },
+    {
+     "bin": 4,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.18,
+      0.324
+     ],
+     "decoy_sim_median": 0.208,
+     "ECFP4": {
+      "hits10": 5,
+      "fill": 0.625,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 2.81,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.5,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 2.25,
+      "median_pos_rank": 7
+     },
+     "VINA": {
+      "hits10": 2,
+      "fill": 0.25,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 1.12,
+      "median_pos_rank": 11
+     }
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.327,
+      1.0
+     ],
+     "decoy_sim_median": 0.469,
+     "ECFP4": {
+      "hits10": 4,
+      "fill": 0.5,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 2.25,
+      "median_pos_rank": 11
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.5,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 2.25,
+      "median_pos_rank": 11
+     },
+     "VINA": {
+      "hits10": 1,
+      "fill": 0.125,
+      "chance_hits": 1.78,
+      "ratio_vs_chance": 0.56,
+      "median_pos_rank": 23
+     }
+    }
+   ],
+   "kendall_tau_sim_vs_fill": {
+    "ECFP4": -0.7,
+    "USRCAT": -0.8,
+    "VINA": -0.3
+   },
+   "max_enrichment_vs_chance": {
+    "ECFP4": 4.6,
+    "USRCAT": 4.6,
+    "VINA": 2.81
+   },
+   "direction_consistent": true,
+   "magnitude_consistent": false,
+   "cross_scorer_same_direction": false
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_pool": 195,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.029,
+      0.071
+     ],
+     "decoy_sim_median": 0.055,
+     "ECFP4": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 5,
+      "fill": 0.714,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 3.21,
+      "median_pos_rank": 6
+     }
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.071,
+      0.102
+     ],
+     "decoy_sim_median": 0.086,
+     "ECFP4": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 6,
+      "fill": 0.857,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 3.86,
+      "median_pos_rank": 4
+     }
+    },
+    {
+     "bin": 3,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.104,
+      0.172
+     ],
+     "decoy_sim_median": 0.118,
+     "ECFP4": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 7,
+      "fill": 1.0,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 4.5,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 6,
+      "fill": 0.857,
+      "chance_hits": 1.56,
+      "ratio_vs_chance": 3.86,
+      "median_pos_rank": 3
+     }
+    },
+    {
+     "bin": 4,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.173,
+      0.268
+     ],
+     "decoy_sim_median": 0.2,
+     "ECFP4": {
+      "hits10": 6,
+      "fill": 0.857,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 3.77,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.571,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 2.51,
+      "median_pos_rank": 3
+     },
+     "VINA": {
+      "hits10": 5,
+      "fill": 0.714,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 3.14,
+      "median_pos_rank": 5
+     }
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.279,
+      0.806
+     ],
+     "decoy_sim_median": 0.444,
+     "ECFP4": {
+      "hits10": 4,
+      "fill": 0.571,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 2.51,
+      "median_pos_rank": 4
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.571,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 2.51,
+      "median_pos_rank": 6
+     },
+     "VINA": {
+      "hits10": 2,
+      "fill": 0.286,
+      "chance_hits": 1.59,
+      "ratio_vs_chance": 1.26,
+      "median_pos_rank": 14
+     }
+    }
+   ],
+   "kendall_tau_sim_vs_fill": {
+    "ECFP4": -0.7,
+    "USRCAT": -0.6,
+    "VINA": -0.4
+   },
+   "max_enrichment_vs_chance": {
+    "ECFP4": 4.5,
+    "USRCAT": 4.5,
+    "VINA": 3.86
+   },
+   "direction_consistent": true,
+   "magnitude_consistent": false,
+   "cross_scorer_same_direction": false
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_pool": 195,
+   "rows": [
+    {
+     "bin": 1,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.016,
+      0.063
+     ],
+     "decoy_sim_median": 0.051,
+     "ECFP4": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "USRCAT": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "VINA": {
+      "hits10": 4,
+      "fill": 0.667,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 2.93,
+      "median_pos_rank": 7
+     }
+    },
+    {
+     "bin": 2,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.064,
+      0.09
+     ],
+     "decoy_sim_median": 0.076,
+     "ECFP4": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "USRCAT": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "VINA": {
+      "hits10": 1,
+      "fill": 0.167,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 0.73,
+      "median_pos_rank": 14
+     }
+    },
+    {
+     "bin": 3,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.091,
+      0.163
+     ],
+     "decoy_sim_median": 0.112,
+     "ECFP4": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "USRCAT": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "VINA": {
+      "hits10": 3,
+      "fill": 0.5,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 2.2,
+      "median_pos_rank": 11
+     }
+    },
+    {
+     "bin": 4,
+     "n_decoy": 38,
+     "decoy_sim_range": [
+      0.164,
+      0.24
+     ],
+     "decoy_sim_median": 0.195,
+     "ECFP4": {
+      "hits10": 6,
+      "fill": 1.0,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 4.4,
+      "median_pos_rank": 2
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.667,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 2.93,
+      "median_pos_rank": 2
+     },
+     "VINA": {
+      "hits10": 1,
+      "fill": 0.167,
+      "chance_hits": 1.36,
+      "ratio_vs_chance": 0.73,
+      "median_pos_rank": 16
+     }
+    },
+    {
+     "bin": 5,
+     "n_decoy": 37,
+     "decoy_sim_range": [
+      0.245,
+      0.806
+     ],
+     "decoy_sim_median": 0.417,
+     "ECFP4": {
+      "hits10": 4,
+      "fill": 0.667,
+      "chance_hits": 1.4,
+      "ratio_vs_chance": 2.87,
+      "median_pos_rank": 3
+     },
+     "USRCAT": {
+      "hits10": 4,
+      "fill": 0.667,
+      "chance_hits": 1.4,
+      "ratio_vs_chance": 2.87,
+      "median_pos_rank": 5
+     },
+     "VINA": {
+      "hits10": 2,
+      "fill": 0.333,
+      "chance_hits": 1.4,
+      "ratio_vs_chance": 1.43,
+      "median_pos_rank": 19
+     }
+    }
+   ],
+   "kendall_tau_sim_vs_fill": {
+    "ECFP4": -0.4,
+    "USRCAT": -0.6,
+    "VINA": -0.3
+   },
+   "max_enrichment_vs_chance": {
+    "ECFP4": 4.4,
+    "USRCAT": 4.4,
+    "VINA": 2.93
+   },
+   "direction_consistent": true,
+   "magnitude_consistent": false,
+   "cross_scorer_same_direction": false
+  }
+ },
+ "verdict": {
+  "all_targets_direction_consistent": true,
+  "all_targets_magnitude_consistent": false,
+  "statement_allowed": "池构造效应在三个打分器家族上**方向一致**（τ 全为负），但幅度不同：相似度类（ECFP4/USRCAT）约 4.5×→2.3×，物理打分器更弱且更噪。因此只能写『方向可外推、幅度不可外推』，并须按打分器家族分别给出效率刻度。",
+  "must_report": "不得把 ECFP4 的曲线写成 3D 打分器也成立的曲线；物理打分器在相似 decoy 箱上掉到随机水平（比值≈1）时，正确结论是『该打分器本身没有富集』，不是『池构造解释了它』。"
+ }
+}

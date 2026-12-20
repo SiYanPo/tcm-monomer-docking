@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this analysis pipeline in academic work, please cite the Zenodo deposit below."
+title: "tcm-monomer-docking: leakage-audit CLI and analysis pipeline for virtual-screening enrichment diagnostics"
+abstract: >-
+  Reproducible analysis pipeline for diagnosing how benchmark-pool construction determines
+  reported virtual-screening enrichment: decoy–positive similarity gradients, ceiling-normalised
+  efficiency, cross-scorer comparisons, pre-registered validation records and a retraction log.
+type: software
+version: 1.2.0-methods
+date-released: "2026-12-21"
+license: MIT
+keywords:
+  - virtual screening
+  - benchmarking
+  - enrichment factor
+  - decoy bias
+  - reproducibility
+authors:
+  - name: "tcm-monomer-docking contributors"
+repository-code: "https://github.com/SiYanPo/tcm-monomer-docking"
+repository-artifact: "https://zenodo.org/records/24939278"
+doi: 10.5281/zenodo.24982420
+preferred-citation:
+  type: article
+  title: "Reported enrichment in virtual screening is a property of the benchmark pool, not the scoring function"
+  status: in-preparation
+  note: "Manuscript under initial submission to Nature Machine Intelligence; do not cite as published."

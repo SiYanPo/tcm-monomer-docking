@@ -1,0 +1,30 @@
+{
+ "method": "template mapping: library mol (bond orders) + MODEL 1 heavy-atom coordinates",
+ "hydrogen_placement": "AddHs(addCoords=True) — 非极性氢按重原子几何理想化",
+ "targets": {
+  "EGFR": {
+   "csv_ok": 177,
+   "written": 170,
+   "skip_missing_library": 0,
+   "skip_mapping_failed": 0,
+   "skip_reasons": {},
+   "sdf": "C:\\casf_run\\pb_poses\\EGFR_ex8_poses.sdf"
+  },
+  "VEGFR2": {
+   "csv_ok": 180,
+   "written": 173,
+   "skip_missing_library": 0,
+   "skip_mapping_failed": 0,
+   "skip_reasons": {},
+   "sdf": "C:\\casf_run\\pb_poses\\VEGFR2_ex8_poses.sdf"
+  },
+  "CDK2": {
+   "csv_ok": 178,
+   "written": 171,
+   "skip_missing_library": 0,
+   "skip_mapping_failed": 0,
+   "skip_reasons": {},
+   "sdf": "C:\\casf_run\\pb_poses\\CDK2_ex8_poses.sdf"
+  }
+ }
+}

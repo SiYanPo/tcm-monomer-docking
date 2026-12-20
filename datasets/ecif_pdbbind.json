@@ -1,0 +1,11 @@
+{
+ "train_n": 4914,
+ "cv_r_mean": 0.609,
+ "cv_r_sd": 0.019,
+ "test_n": 687,
+ "auc_pdbbind_trained": 0.511,
+ "shuffle_mean": 0.497,
+ "shuffle_p95": 0.584,
+ "baseline_small_train_auc": 0.528,
+ "usrcat_shape_auc": 0.785
+}

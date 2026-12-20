@@ -1,0 +1,30 @@
+{
+ "COX-2": {
+  "auc_all": 0.816,
+  "auc_no_pains": 0.836,
+  "delta": 0.021,
+  "n_pains_in_active": 5,
+  "n_active": 9
+ },
+ "EGFR": {
+  "auc_all": 0.87,
+  "auc_no_pains": 0.917,
+  "delta": 0.047,
+  "n_pains_in_active": 4,
+  "n_active": 8
+ },
+ "PI3K-Akt": {
+  "auc_all": 0.534,
+  "auc_no_pains": 0.552,
+  "delta": 0.019,
+  "n_pains_in_active": 3,
+  "n_active": 6
+ },
+ "NF-kB": {
+  "auc_all": 0.595,
+  "auc_no_pains": 0.62,
+  "delta": 0.024,
+  "n_pains_in_active": 3,
+  "n_active": 7
+ }
+}
