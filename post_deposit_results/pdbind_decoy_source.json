@@ -1,0 +1,756 @@
+{
+ "purpose": "third decoy-source test: PDBbind v2020 refined-set ligands (5,314) as decoy pool; same positives/bins/scoring as the six-target gradient",
+ "source": "C:/casf_run/pdbbind_v2020/ecfp4_cache.npz (codes, smiles, fps); PDBbind v2020 refined set",
+ "design": {
+  "fp": "ECFP4 Morgan r=2 2048",
+  "cuts": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.4,
+   0.5,
+   0.7,
+   1.01
+  ],
+  "n_decoy_per_bin": 167,
+  "seed": 2026,
+  "topn": 10,
+  "pos_cap": 8,
+  "statistic": "in-sample hits@10 (LOO max Tanimoto to other positives); tau over bins with n_decoy>=10"
+ },
+ "created_utc": "2026-12-20T18:18:00+00:00",
+ "targets": {
+  "EGFR": {
+   "n_pos": 8,
+   "n_candidate_decoys": 5303,
+   "n_bins": 6,
+   "tau_n10": -0.8,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 2570,
+     "n_decoy": 167,
+     "sim_median": 0.077,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 2270,
+     "n_decoy": 167,
+     "sim_median": 0.117,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 306,
+     "n_decoy": 167,
+     "sim_median": 0.162,
+     "hits10": 7,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 74,
+     "n_decoy": 74,
+     "sim_median": 0.217,
+     "hits10": 7,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 52,
+     "n_decoy": 52,
+     "sim_median": 0.272,
+     "hits10": 5,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 17,
+     "n_decoy": 17,
+     "sim_median": 0.316,
+     "hits10": 5,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.467,
+     "hits10": 5,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 4,
+     "n_decoy": 4,
+     "sim_median": 0.549,
+     "hits10": 6,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.757,
+     "hits10": 5,
+     "n_pos": 8,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "VEGFR2": {
+   "n_pos": 7,
+   "n_candidate_decoys": 5303,
+   "n_bins": 6,
+   "tau_n10": -0.533,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 3147,
+     "n_decoy": 167,
+     "sim_median": 0.073,
+     "hits10": 7,
+     "n_pos": 7,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 1758,
+     "n_decoy": 167,
+     "sim_median": 0.117,
+     "hits10": 7,
+     "n_pos": 7,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 249,
+     "n_decoy": 167,
+     "sim_median": 0.164,
+     "hits10": 7,
+     "n_pos": 7,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 66,
+     "n_decoy": 66,
+     "sim_median": 0.216,
+     "hits10": 7,
+     "n_pos": 7,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 53,
+     "n_decoy": 53,
+     "sim_median": 0.273,
+     "hits10": 5,
+     "n_pos": 7,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 16,
+     "n_decoy": 16,
+     "sim_median": 0.318,
+     "hits10": 5,
+     "n_pos": 7,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.467,
+     "hits10": 5,
+     "n_pos": 7,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 4,
+     "n_decoy": 4,
+     "sim_median": 0.549,
+     "hits10": 6,
+     "n_pos": 7,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.757,
+     "hits10": 5,
+     "n_pos": 7,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "CDK2": {
+   "n_pos": 6,
+   "n_candidate_decoys": 5305,
+   "n_bins": 6,
+   "tau_n10": -0.533,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 3557,
+     "n_decoy": 167,
+     "sim_median": 0.074,
+     "hits10": 6,
+     "n_pos": 6,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 1431,
+     "n_decoy": 167,
+     "sim_median": 0.111,
+     "hits10": 6,
+     "n_pos": 6,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 188,
+     "n_decoy": 167,
+     "sim_median": 0.164,
+     "hits10": 6,
+     "n_pos": 6,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 54,
+     "n_decoy": 54,
+     "sim_median": 0.214,
+     "hits10": 6,
+     "n_pos": 6,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 47,
+     "n_decoy": 47,
+     "sim_median": 0.273,
+     "hits10": 5,
+     "n_pos": 6,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 14,
+     "n_decoy": 14,
+     "sim_median": 0.323,
+     "hits10": 5,
+     "n_pos": 6,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.467,
+     "hits10": 5,
+     "n_pos": 6,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 4,
+     "n_decoy": 4,
+     "sim_median": 0.549,
+     "hits10": 6,
+     "n_pos": 6,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 5,
+     "n_decoy": 5,
+     "sim_median": 0.757,
+     "hits10": 5,
+     "n_pos": 6,
+     "status": "LOW_N"
+    }
+   ]
+  },
+  "AChE": {
+   "n_pos": 8,
+   "n_candidate_decoys": 5314,
+   "n_bins": 6,
+   "tau_n10": -0.8,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 1203,
+     "n_decoy": 167,
+     "sim_median": 0.083,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 1915,
+     "n_decoy": 167,
+     "sim_median": 0.122,
+     "hits10": 6,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 1665,
+     "n_decoy": 167,
+     "sim_median": 0.173,
+     "hits10": 4,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 452,
+     "n_decoy": 167,
+     "sim_median": 0.213,
+     "hits10": 4,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 56,
+     "n_decoy": 56,
+     "sim_median": 0.265,
+     "hits10": 4,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 21,
+     "n_decoy": 21,
+     "sim_median": 0.323,
+     "hits10": 2,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 1,
+     "n_decoy": 1,
+     "sim_median": 0.429,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 1,
+     "n_decoy": 1,
+     "sim_median": 0.562,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    }
+   ]
+  },
+  "DPP4": {
+   "n_pos": 8,
+   "n_candidate_decoys": 5314,
+   "n_bins": 5,
+   "tau_n10": -0.9,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 839,
+     "n_decoy": 167,
+     "sim_median": 0.086,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 2701,
+     "n_decoy": 167,
+     "sim_median": 0.128,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 1430,
+     "n_decoy": 167,
+     "sim_median": 0.168,
+     "hits10": 7,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 302,
+     "n_decoy": 167,
+     "sim_median": 0.217,
+     "hits10": 4,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 36,
+     "n_decoy": 36,
+     "sim_median": 0.26,
+     "hits10": 0,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 6,
+     "n_decoy": 6,
+     "sim_median": 0.34,
+     "hits10": 4,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    }
+   ]
+  },
+  "BACE1": {
+   "n_pos": 8,
+   "n_candidate_decoys": 5314,
+   "n_bins": 5,
+   "tau_n10": -0.8,
+   "rows": [
+    {
+     "bin": 0,
+     "range": [
+      0.0,
+      0.1
+     ],
+     "n_available": 1069,
+     "n_decoy": 167,
+     "sim_median": 0.085,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 1,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "n_available": 2755,
+     "n_decoy": 167,
+     "sim_median": 0.128,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 2,
+     "range": [
+      0.15,
+      0.2
+     ],
+     "n_available": 1216,
+     "n_decoy": 167,
+     "sim_median": 0.165,
+     "hits10": 6,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 3,
+     "range": [
+      0.2,
+      0.25
+     ],
+     "n_available": 237,
+     "n_decoy": 167,
+     "sim_median": 0.215,
+     "hits10": 6,
+     "n_pos": 8,
+     "status": "OK"
+    },
+    {
+     "bin": 4,
+     "range": [
+      0.25,
+      0.3
+     ],
+     "n_available": 36,
+     "n_decoy": 36,
+     "sim_median": 0.258,
+     "hits10": 5,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 5,
+     "range": [
+      0.3,
+      0.4
+     ],
+     "n_available": 1,
+     "n_decoy": 1,
+     "sim_median": 0.329,
+     "hits10": 8,
+     "n_pos": 8,
+     "status": "LOW_N"
+    },
+    {
+     "bin": 6,
+     "range": [
+      0.4,
+      0.5
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    },
+    {
+     "bin": 7,
+     "range": [
+      0.5,
+      0.7
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    },
+    {
+     "bin": 8,
+     "range": [
+      0.7,
+      1.01
+     ],
+     "n_available": 0,
+     "status": "EMPTY_BIN"
+    }
+   ]
+  }
+ },
+ "n_targets": 6,
+ "n_negative": 6,
+ "median_tau": -0.8,
+ "range_tau": [
+  -0.9,
+  -0.533
+ ]
+}
