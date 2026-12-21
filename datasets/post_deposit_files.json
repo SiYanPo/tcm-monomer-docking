@@ -1,0 +1,289 @@
+{
+ "n": 55,
+ "files": [
+  {
+   "file": "binning_sensitivity.json",
+   "sha16": "f6578242dc3c58d8",
+   "script": null
+  },
+  {
+   "file": "cohesion_p90_validation.json",
+   "sha16": "f41c2b95ac94d56a",
+   "script": null
+  },
+  {
+   "file": "cohesion_prereg.json",
+   "sha16": "245a46251a07091a",
+   "script": null
+  },
+  {
+   "file": "cross_scorer_gradient.json",
+   "sha16": "2de178b3bbcede8b",
+   "script": null
+  },
+  {
+   "file": "decoy_library_census.json",
+   "sha16": "47890e2e34535734",
+   "script": null
+  },
+  {
+   "file": "descriptor_prereg.json",
+   "sha16": "0f91a898c8e46fde",
+   "script": null
+  },
+  {
+   "file": "descriptor_validation.json",
+   "sha16": "19f5e8159bdbb7b1",
+   "script": null
+  },
+  {
+   "file": "dude_within_pool_gradient.json",
+   "sha16": "f3e15680e04346ef",
+   "script": null
+  },
+  {
+   "file": "enrichment_report_bundle.json",
+   "sha16": "92ce864d579cf778",
+   "script": null
+  },
+  {
+   "file": "environment_audit.json",
+   "sha16": "9bbebb9c84dd5cf5",
+   "script": null
+  },
+  {
+   "file": "fixed_decoy_census.json",
+   "sha16": "1cf6c0f8c872629d",
+   "script": null
+  },
+  {
+   "file": "gradient_expanded_positives.json",
+   "sha16": "713aedbb5c470f2e",
+   "script": "gradient_expanded.py"
+  },
+  {
+   "file": "gradient_expanded_saturated.json",
+   "sha16": "88eb716b5e469b52",
+   "script": null
+  },
+  {
+   "file": "gradient_multi_prereg.json",
+   "sha16": "156bcb11152abe9d",
+   "script": null
+  },
+  {
+   "file": "gradient_multi_target.json",
+   "sha16": "6b05a43c2fcb3b7b",
+   "script": null
+  },
+  {
+   "file": "gu_worked_example.json",
+   "sha16": "7f8996e92562ed5a",
+   "script": null
+  },
+  {
+   "file": "lit_pcba_leakage_control.json",
+   "sha16": "3b7781688afbb589",
+   "script": null
+  },
+  {
+   "file": "lit_pcba_multi_pool.json",
+   "sha16": "b5b1029e0abd3e9c",
+   "script": null
+  },
+  {
+   "file": "mechanical_overlap.json",
+   "sha16": "387806943fd75bd8",
+   "script": null
+  },
+  {
+   "file": "ml_fixed_n30_all.json",
+   "sha16": "729beb9ab9a919b7",
+   "script": "ml_fixed_n.py"
+  },
+  {
+   "file": "ml_fixed_n30_tcm.json",
+   "sha16": "2a0c61ca17d98387",
+   "script": null
+  },
+  {
+   "file": "ml_scorer_expanded.json",
+   "sha16": "c74ed81fbef95489",
+   "script": "ml_scorer_expanded.py"
+  },
+  {
+   "file": "ml_scorer_gradient.json",
+   "sha16": "df5561b265c57a88",
+   "script": "ml_scorer_gradient.py"
+  },
+  {
+   "file": "p90_prereg.json",
+   "sha16": "8596bd62881f2c80",
+   "script": null
+  },
+  {
+   "file": "p90_validation.json",
+   "sha16": "08cb8c3489887051",
+   "script": null
+  },
+  {
+   "file": "pos_redraw_sensitivity.json",
+   "sha16": "3490249e8759ed15",
+   "script": null
+  },
+  {
+   "file": "poses_to_sdf_report.json",
+   "sha16": "7d24b5a4c3a0aaa6",
+   "script": null
+  },
+  {
+   "file": "ratio_1to100.json",
+   "sha16": "4871d1df62ce21a4",
+   "script": null
+  },
+  {
+   "file": "top10_slot_mechanism.json",
+   "sha16": "510c75c277c44634",
+   "script": null
+  },
+  {
+   "file": "usrcat_chembl_extension.json",
+   "sha16": "66684c53a8dc3bbb",
+   "script": null
+  },
+  {
+   "file": "vina_ex8_tau.json",
+   "sha16": "941155e77b840379",
+   "script": null
+  },
+  {
+   "file": "vina_ex8_tau_pbvalid.json",
+   "sha16": "a33f3ee8814f28aa",
+   "script": null
+  },
+  {
+   "file": "pb/EGFR_pb_detail.csv",
+   "sha16": "4804f6eeb770a9ea",
+   "script": "posebusters_check.py"
+  },
+  {
+   "file": "pb/VEGFR2_pb_detail.csv",
+   "sha16": "877a05aa3456836e",
+   "script": "posebusters_check.py"
+  },
+  {
+   "file": "pb/CDK2_pb_detail.csv",
+   "sha16": "34d8f7a53f71472c",
+   "script": "posebusters_check.py"
+  },
+  {
+   "file": "pb/pb_aggregate.json",
+   "sha16": "d91a995927fc2065",
+   "script": "posebusters_check.py"
+  },
+  {
+   "file": "chembl_assay_provenance.json",
+   "sha16": "81d770bbe9409d92",
+   "script": "chembl_assay_provenance.py"
+  },
+  {
+   "file": "dude_pool_profile.json",
+   "sha16": "c7584b86f56b592b",
+   "script": "dude_pool_profile.py"
+  },
+  {
+   "file": "full_scale_grid.json",
+   "sha16": "f905f4d82daa97f4",
+   "script": "full_scale_grid.py"
+  },
+  {
+   "file": "full_scale_positives.json",
+   "sha16": "bfd0542c8da21cea",
+   "script": "build_full_scale_positives.py"
+  },
+  {
+   "file": "label_permutation_exact.json",
+   "sha16": "bca806921dd6b57a",
+   "script": "within_target_label_permutation.py"
+  },
+  {
+   "file": "label_permutation_crosscheck.json",
+   "sha16": "f0863e2d53d81f13",
+   "script": null
+  },
+  {
+   "file": "label_permutation_joint.json",
+   "sha16": "f19ade5e30d31ec6",
+   "script": null
+  },
+  {
+   "file": "pains_sensitivity_abs.json",
+   "sha16": "01ccf95f54081763",
+   "script": null
+  },
+  {
+   "file": "positive_side_audit.json",
+   "sha16": "266a70fd6a4853a9",
+   "script": null
+  },
+  {
+   "file": "usrcat_ensemble.json",
+   "sha16": "471785c2fc7a1a3b",
+   "script": null
+  },
+  {
+   "file": "vina_chembl_extension.json",
+   "sha16": "ecf3a913819f48f1",
+   "script": "vina_chembl_extension.py"
+  },
+  {
+   "file": "vina_ex8_fig2.json",
+   "sha16": "34b3e4c6f4fe9388",
+   "script": "make_fig2_vina_ex8.py"
+  },
+  {
+   "file": "seventh_target_check.json",
+   "sha16": "7a326f222fe6daf3",
+   "script": "seventh_target_validation.py"
+  },
+  {
+   "file": "statistical_upgrade.json",
+   "sha16": "f3ed889287aa47c6",
+   "script": "statistical_upgrade.py"
+  },
+  {
+   "file": "full_library_grid.json",
+   "sha16": "716b34e9ee03ec85",
+   "script": "full_library_grid.py"
+  },
+  {
+   "file": "external_pool_check/external_pool_bundle.json",
+   "sha16": "24907f1f8c1f639c",
+   "script": "enrichment_report_check.py"
+  },
+  {
+   "file": "gu_archive_audit.json",
+   "sha16": "e6dcab1e9b34b401",
+   "script": "gu_archive_audit (manual hash freeze)"
+  },
+  {
+   "file": "gu_pool_gradient.json",
+   "sha16": "b7241338364feb63",
+   "script": "gu_pool_gradient.py"
+  },
+  {
+   "file": "pdbind_decoy_source.json",
+   "sha16": "5a9f26fd4f6486c3",
+   "script": "pdbind_decoy_source.py"
+  }
+ ],
+ "deposited_earlier": [
+  "decoy_library_census_full.json",
+  "fixed_n30_chembl37.json",
+  "fixed_n_scale_chembl37.json",
+  "gradient_multi_target_pos.json",
+  "gradient_multi_target_unfiltered.json",
+  "identity_filter_impact.json",
+  "small_sample_stats.json"
+ ]
+}
